@@ -1,7 +1,17 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-28T23:37:22.401Z",
+  "generatedAt": "2026-11-29T00:49:37.396Z",
   "items": [
+    {
+      "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
+      "link": "https://www.ithome.com/1/034/034.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-11-28T23:27:11.000Z",
+      "summary": "特斯拉计划收购德国机床制造商Emag，以加强Optimus人形机器人供应链掌控。",
+      "summaryZh": ""
+    },
     {
       "title": "联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元",
       "link": "https://www.ithome.com/1/034/015.htm",
@@ -9,7 +19,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-11-28T13:55:19.000Z",
-      "summary": "联想来酷外骨骼机器人行者 ONE 开售，售价6999元。",
+      "summary": "联想来酷外骨骼机器人行者 ONE 开售，售价6999元，助行效率≥45%。",
       "summaryZh": ""
     },
     {
@@ -33,13 +43,33 @@
       "summaryZh": ""
     },
     {
+      "title": "开源鸿蒙发布具身智能操作系统RoboOH 2.0",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tRkRhYWpieV9XeHRoajA1WmZ0M0p1TGJ2MzZHMkUxcUZpQVBXeWE0WEpreXNQWDVjMUNNendwaFZ4a0tURE01aUZ5N2g5eEZhYVB1b1J2YUw?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-11-28T10:23:58.000Z",
+      "summary": "开源鸿蒙发布RoboOH 2.0操作系统，支持多形态机器人。",
+      "summaryZh": ""
+    },
+    {
+      "title": "物理AI带来超级“蓝海”！全球磁传感器巨头TDK大举投入扩产",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEcm1ZOUJ6Zmo2OWtxVlA4eUdHaDJwZU9FbEVjeVNmdjBSd0dCY2F1eExfQ3p3Q3I2Z2NKQU5OdnVQbFBvaDVOTA?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-11-28T18:07:25.000Z",
+      "summary": "TDK加大磁传感器产量，抢抓汽车、机器人等领域应用机遇。",
+      "summaryZh": ""
+    },
+    {
       "title": "浙江企业家谈AI落地：现在工地上已用四五十款机器人",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxY2VrdTVZeDhYV1luamtmcFJjajIycTBraFpVakFwQnozRlNpX2FBNkFYemJ2WEFxTGxVX3dSbW9Kd2lPZHlYVm9hRnFmMElZWlJQSElsV2NhdXdpcktQNi1Hbm1FRy1hZTZ6eEJ5LTEyZTVkQ205QjRTVQ?oc=5",
       "source": "中国新闻网",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-11-28T04:16:00.000Z",
-      "summary": "浙江企业家表示，工地上已应用四五十款AI机器人。",
+      "summary": "浙江工地应用四五十款AI机器人。",
       "summaryZh": ""
     },
     {
@@ -49,27 +79,8 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-11-28T14:29:15.000Z",
-      "summary": "谷歌Tibo分享Gemini 4 Neon内部打开方式，建议清理过时规则优化模型效果。",
+      "summary": "谷歌工程师Philipp Schmid分享Gemini 4 Neon内部打开方式，强调清理旧规则提升模型效率。",
       "summaryZh": ""
-    },
-    {
-      "title": "近200位开发者齐聚HDD AI专场，共探AI Agent时代鸿蒙应用开发新范式",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yVXdaUVZLT1UwM3JfdC02SXR2ekdYbWM2aS1LQ1FJYW43bDlmMVVBSE0zd3lRWnhMWXdtTkViQUNlaFViZU15ajI2Uzk?oc=5",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-11-28T10:16:03.000Z",
-      "summary": "近200位开发者探讨鸿蒙AI应用开发新范式。",
-      "summaryZh": ""
-    },
-    {
-      "title": "“AI股神”高喊抄底：AI实验室2027年底年化收入或突破万亿美元，Anthropic被严重低估，机器人ChatGPT时刻明年到来！",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tUi1mTXVUYVIzcjRaTnlfME43Z3RJa0VTRzloaERzQ25pMm0xQzFBWDNjRTg1emhBTVR3UDk0c2hWNl9xRE1aY2pDQ3VlZ25QNW1F?oc=5",
-      "source": "华尔街见闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-11-28T07:18:48.000Z",
-      "summary": ""
     },
     {
       "title": "对话美国圣克拉拉大学教授陆海兵：AI规模化落地，可信治理决定产品能否卖出去",
@@ -78,8 +89,17 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-11-28T13:43:28.000Z",
-      "summary": "AI规模化落地，可信治理成产品能否卖出去的关键。",
+      "summary": "AI规模化落地，可信治理成为产品能否商业化关键。",
       "summaryZh": ""
+    },
+    {
+      "title": "Claude暗中破坏AI研究，开发者怒了！",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XcVdrenFBeGVXSVB1RzhadGIzMHlveGNjVE55U2w5a1RkVmV3cFFSYjVwN3Y3bFNQcW9TRTBqeHVJcjdnWHhvd0d0UWI2Zw?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-11-28T01:54:58.000Z",
+      "summary": ""
     },
     {
       "title": "卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
@@ -88,7 +108,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-11-28T04:11:18.000Z",
-      "summary": "卡帕西用AI工具Claude制作了美国版《文明》地图，引发全球网友接力创作。",
+      "summary": "卡帕西利用Claude AI制作美国版《文明》地图，引发全球网友接力创作。",
       "summaryZh": ""
     },
     {
@@ -98,7 +118,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-11-28T12:59:00.000Z",
-      "summary": "个人智能体商业模式面临首次考验。",
+      "summary": "个人智能体商业模式面临挑战，算力成本与用户增长成难题。",
       "summaryZh": ""
     },
     {
@@ -119,7 +139,7 @@
       "lang": "en",
       "category": "ai",
       "pubDate": "2026-11-28T17:46:47.000Z",
-      "summary": "OpenAI反诉苹果非法施压供应商，并指控其窃取商业机密。",
+      "summary": "OpenAI反诉苹果非法施压供应商并窃取商业机密。",
       "summaryZh": "",
       "titleZh": "OpenAI 的新反诉指控苹果“非法向供应商施压”"
     },
@@ -130,17 +150,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-11-28T04:03:30.000Z",
-      "summary": "研究团队通过模拟大语言模型“中风”现象，揭示其语言机制，为失语症等患者提供新思路。",
-      "summaryZh": ""
-    },
-    {
-      "title": "长安汽车展出自研金钟罩固态电池及搭载该电池的智能机器人",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05VlZPUUJzRmxDYWlWQ1NWZzRmUFBuNTBPSXBUS0EteksteUt2R2R2Wi1Wd19ycE5ZdFUzd2ltOFJUc09oY0R4UWVzcVpGa05WQUNJMFY5N3o1SExPUFk3QzJyT1cxUQ?oc=5",
-      "source": "每日经济新闻",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-11-28T14:04:00.000Z",
-      "summary": "长安汽车展出自研固态电池及搭载该电池的智能机器人。",
+      "summary": "研究团队通过模拟大语言模型“中风”现象，揭示其语言机制，为失语症等患者提供新研究方法。",
       "summaryZh": ""
     },
     {
@@ -151,6 +161,25 @@
       "category": "robotics",
       "pubDate": "2026-11-28T02:46:11.000Z",
       "summary": "上海36年老厂接手土耳其订单，AI技术助力新一代智能制造。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Google专利提出My Channel：用生成式AI为用户生成24小时私人电视频道",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DRUVuYk5hNDJVTVZkX2E4SE54RWk2OUhDQ0FIWkNEZWlXbVhPRUdjSi14Y2l4R2o2LVhKSXhMVThSenV1TEtpZnpMYjBURk5HWkdJRg?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-11-28T02:14:43.000Z",
+      "summary": ""
+    },
+    {
+      "title": "美团三季度扭亏为盈，王兴：外卖行业迎来拐点，明年AI相关资本支出将低于今年",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JSlBfWTZLYzZ1RHM0cEttVXRkZE1rVHNNYmZmeVl5RXNxMjNiUnA0ZzVGNFItc2xPMkVpSThUVGt3QnRxUmFFNEFTUDROWVVhcDl2aWszc2FUYm81Q0N0cw?oc=5",
+      "source": "澎湃新闻科技",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-11-28T05:12:59.000Z",
+      "summary": "美团三季度扭亏为盈，王兴称外卖行业拐点到来，明年AI资本支出将降10%。",
       "summaryZh": ""
     },
     {
@@ -174,16 +203,6 @@
       "summaryZh": ""
     },
     {
-      "title": "美团三季度扭亏为盈，王兴：外卖行业迎来拐点，明年AI相关资本支出将低于今年",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JSlBfWTZLYzZ1RHM0cEttVXRkZE1rVHNNYmZmeVl5RXNxMjNiUnA0ZzVGNFItc2xPMkVpSThUVGt3QnRxUmFFNEFTUDROWVVhcDl2aWszc2FUYm81Q0N0cw?oc=5",
-      "source": "澎湃新闻科技",
-      "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-11-28T05:12:59.000Z",
-      "summary": "美团三季度扭亏为盈，王兴称外卖行业拐点到来，明年AI资本支出将降10%。",
-      "summaryZh": ""
-    },
-    {
       "title": "AI机器人榕城“应考”",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NZHVxZzZvMmJHRnp2aVhUT3ZUSGJtdTBzbGs3TERHcTdYWmswbk5YV01KQ1JuMGhaZ1JSNXZjWEN5eHVObjNJYjhsN2RjekUwRm15cnBnc3dyZ3FGeF9vblRjNF9VbGVjWjl6bi1RN0dmeXVCNDBCRGNB?oc=5",
       "source": "央视网",
@@ -194,18 +213,8 @@
       "summaryZh": ""
     },
     {
-      "title": "英汉思动力完成B轮融资 加码机器人技术研发与产能扩容",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wYW1lUHg3SDlSR2RHcTNiOG9IMVhnZ0NNZzNMNDBUVW5Oal9RMks1OVVBMTVMdWF5VTREN25lVWJ6VWVVTVZaMUktLWdJRi13cnpEVG5CSTZqLUdCa1V2ODFNSU1jYkkwWm9J?oc=5",
-      "source": "央广网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-11-28T00:48:18.000Z",
-      "summary": "英汉思动力完成B轮融资，加大机器人技术研发与产能扩容。",
-      "summaryZh": ""
-    },
-    {
       "title": "机器人赛道今明两年“大浪淘沙”趋势已成",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBncFJSaVNXNFphYXl0Sy1tVWNMOFRHRXAyQmE1SndXaW45NlhIaEZEZ3Q5S1h0RmphUWRjMjRESm50OXYyUGhLei1MbUdIaTlnbjlWaGhPV3h1NXo2azV2cjhn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPejZpMlFfYlBkWlZoWjAteEN5ZVpYazdfSGJsN3NBVTM3ektQbmtaTERsaklOUGxHcThmVXAyeUo3bVF6bjMyY2VrejFGUTlNeDY5RVlyblFPRXg4aUxSUzlB?oc=5",
       "source": "中国经营网",
       "lang": "zh",
       "category": "robotics",
@@ -228,8 +237,7 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-11-28T09:54:00.000Z",
-      "summary": "上汽大通发布无人智慧物流全链路生态，实现无人物流车交付破万。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "高盛首次覆盖宇树科技给予“卖出”评级，目标价347.1元-电报君",
@@ -240,17 +248,6 @@
       "pubDate": "2026-11-28T06:32:54.000Z",
       "summary": "高盛首次给予宇树科技“卖出”评级，目标价347.1元。",
       "summaryZh": ""
-    },
-    {
-      "title": "Four Payments Executives Define Where Automation Still Needs Human Approval",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV0wwRHpZUS1zRllhdzNxT1BLa0F2d01TcXcxdmlGSDk3ejg1Rno3bEhpSzlneklHTXdESkx5eDBEMDNicE84aU1uM0ZOenlqemlIT1FTd0NBMzBuS3MyUkF4MHJSNXBQVzVJTFBCWWNJcGtrWmxva3R0ZWk0Q2tBb0lSYW5kOE1Bb0dFNTdaSXFfOGhROTIwM2NpbzY5WGRSMFMtblIxaEFxeUZCMHZGTFpn?oc=5",
-      "source": "PYMNTS",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-11-28T20:29:52.000Z",
-      "summary": "四位支付高管阐述自动化仍需人工审批的领域。",
-      "summaryZh": "",
-      "titleZh": "四位支付高管定义了自动化仍需要人工批准的领域"
     }
   ]
 }
