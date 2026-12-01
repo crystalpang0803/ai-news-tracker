@@ -1,25 +1,16 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T09:59:24.860Z",
+  "generatedAt": "2026-12-01T11:13:18.767Z",
   "items": [
     {
-      "title": "机器人出口限令，哪些公司会受到影响？",
-      "link": "https://www.tmtpost.com/8223844.html",
-      "source": "钛媒体",
+      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+      "link": "https://www.qbitai.com/2026/12/514038.html",
+      "source": "量子位",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-01T02:35:06.000Z",
-      "summary": "机器人出口限令涉及多项技术和软件，影响行业级机型及部分机器人公司。",
+      "pubDate": "2026-12-01T00:40:23.000Z",
+      "summary": "自变量举办第二届具身智能黑客松，30支队伍48小时极限开发，机器人展示高难度任务。",
       "summaryZh": ""
-    },
-    {
-      "title": "百川医疗增强大模型接入“山东省医疗健康人工智能服务平台”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2dUV1bFhYc0d6QUxYRkRKNUNtUGV1T0NZVERlNlpsNG1IeXJwODdnZmo1WlBYQ0xITmFaWkhmZk5uLUdsSmtvdkJPUXplYlU3aG9OeG1FeEVsZWc?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-01T03:55:50.000Z",
-      "summary": ""
     },
     {
       "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
@@ -28,7 +19,57 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-01T03:45:57.000Z",
-      "summary": "亿脑万象工业大模型在联合国全球首发，标志着中国AI从“语义生成”迈向“物理推演”。",
+      "summary": "亿脑万象工业大模型在联合国全球首发，标志着中国AI在物理推演领域迈出重要一步。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
+      "link": "http://www.geekpark.net/news/374731",
+      "source": "极客公园",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-01T05:58:59.000Z",
+      "summary": "ChatGPT发布四周年，引领AI技术加速发展，用户规模和商业化落地均创新高。",
+      "summaryZh": ""
+    },
+    {
+      "title": "英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位",
+      "link": "https://www.ithome.com/1/035/218.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-01T10:07:11.000Z",
+      "summary": "英伟达计划在美国生产5000亿美元算力基础设施，提供超30万个岗位。",
+      "summaryZh": ""
+    },
+    {
+      "title": "英伟达推出 GeoNeMo 地理空间开源工具包，利用 AI 智能体加速卫星数据分析速度",
+      "link": "https://www.ithome.com/1/035/209.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-01T10:06:58.000Z",
+      "summary": "英伟达推出GeoNeMo工具包，加速卫星数据分析，助力地理空间AI应用。",
+      "summaryZh": ""
+    },
+    {
+      "title": "发布“地球最强”模型仅几天后 OpenAI首席科学家发长文呼吁放慢AI开发",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtOWJ1NTJ1WnRiUW5vbE82MzVDMVJoY2l4NjdtS0VTQWh3d0E0TmpRSENCYllLemw3NFprbUdyRzF1QmRmaF9ReA?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-01T04:24:27.000Z",
+      "summary": "OpenAI首席科学家呼吁放慢AI开发步伐，担忧机器智能快速崛起后果。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI或贡献微软过半AI收入：罕见披露背后，微软在帮其IPO铺路？",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jT2lXa1BuT2tfZVpIcGhIVHUtNzdHc21VNG0taUpiX1pxQWhHQ0xUbU15cVZMME5PM3BrNllpVTlVRnNtR19pTA?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-01T04:07:39.000Z",
+      "summary": "微软2026财年从OpenAI获得241亿美元营收，占比或超半数。",
       "summaryZh": ""
     },
     {
@@ -42,6 +83,16 @@
       "summaryZh": ""
     },
     {
+      "title": "钶锐锶：2025年AI服务器、半导体、机器人领域数控机床收入占数控机床销售收入17.54%",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VMkF1Z2otNzRxV2k4dnI4aUZzZlp1WVpZcUVPUjdoWmcxUzRLaHE3VC1GRzJXT1ZsVThzQ2lSVzRLZW52d0JNNm1rc2JSblZiVjBNNHhxTXhjUQ?oc=5",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-01T10:21:00.000Z",
+      "summary": "2025年AI服务器、半导体、机器人领域数控机床收入占比17.54%。",
+      "summaryZh": ""
+    },
+    {
       "title": "奕境汽车与宇树科技签署战略合作协议",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45OVFXYUt4cFBDbVlWNjFaZVJmR21jaC1vNzFJbVE3UHN2YU85bHBCU01NWmtwb0Rxdnl4eXdDbVJFNFQ2VkNONEpsQmVvVm5MeHQ4?oc=5",
       "source": "第一财经",
@@ -52,54 +103,22 @@
       "summaryZh": ""
     },
     {
-      "title": "中美具身智能路线分化下，人形机器人硬件一站式CNC加工如何构建供应链优势？",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53TFByNnJRRXVlblhGUlhvUGZ4b1RRNlptRTRFSTNqU1lOb3ZuNm00TXR0YlJZbHlFYTROcUJIVUdFTFR4TVoyZ0VZNHVOZW9ScWVra0tRNA?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-01T08:26:15.000Z",
-      "summary": "人形机器人硬件CNC加工供应链优势构建探讨。",
-      "summaryZh": ""
-    },
-    {
       "title": "联想AI主机产品负责人孙科：联想AI主机P7：本地千亿大模型，专业AI生产力中心",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNEYtd3BZRHk3VFBUZmQxUmd4QzhFTkdIT2ZqeDg1X0pWdzdBYjIxUXVhNENXRV9pdFVpRTY5dEtHM2JnRnNxTkRndmZMTVpT?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DY3IzYTluRzVtbEIxNU5TUk1RU3kySkJENnk4REYwMjh2ajIydXI2cENzcVNUZUREMm1rczVNdDNjazFwWFlUckF3RnpNdw?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-01T09:56:44.000Z",
-      "summary": "联想发布AI主机P7，本地运行千亿大模型，打造专业AI生产力中心。",
-      "summaryZh": ""
+      "pubDate": "2026-11-30T17:55:00.000Z",
+      "summary": ""
     },
     {
-      "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0Sl8weGhVYl9VZkx5RW5LNDRObWtpUDI3ZmV4N1RicEZTZGFyVlpCek1iZGw2dkExTGY3ME9mNC0zR1VvUUxxeWxKc3o?oc=5",
-      "source": "极客公园",
+      "title": "ChatGPT 4岁了，一张时间轴回顾全球AI这4年",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83Tk1yNEdoalY4bFozU2w2cGwzUWpXdTRuOXVfUUJkdWM5dlQ4UG1TNmpwalBGbHVEUFd2Mm1QVF9kQ19waWUtOWhRRnRsUQ?oc=5",
+      "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-01T05:59:06.000Z",
-      "summary": "ChatGPT发布四周年，标志着人类历史上最快技术加速的起点。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Anthropic 之后，OpenAI 也呼吁放缓人工智能发展节奏",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tejlVWWdkZEVEdzZWZ092XzQ1NWdLTW9hVldjZDIwaGx3N3JTdWlpajZHZ1pUT25YVE5BaUFyQlJOWkRiejhmeGNOSVk?oc=5",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-11-30T22:45:15.000Z",
-      "summary": "OpenAI 首席执行官呼吁放缓人工智能发展节奏，提议设置动态上限。",
-      "summaryZh": ""
-    },
-    {
-      "title": "宇树王兴兴：AI 越强数据和算力越关键，大规模提升芯片产能是产业发展的迫切需求",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RY1hYbWhXRGdvdDdYMWEzbHBPRXhXNS16amlheUdIYS1LUXVITWZlNkNoc2s2clo3VHFnSTRCV1BPQ2Y0d2wzb0g0R3I?oc=5",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-11-30T14:15:13.000Z",
-      "summary": "AI发展需大规模提升芯片产能。",
-      "summaryZh": ""
+      "pubDate": "2026-11-30T15:49:00.000Z",
+      "summary": ""
     },
     {
       "title": "银河证券：人工智能仍为2027年通信行业投资主线",
@@ -112,72 +131,85 @@
       "summaryZh": ""
     },
     {
-      "title": "思科携手AWS推出AI智能体安全运营解决方案",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yUmIyWExRR2F4dlNWTnAxX3NNUzVXRmIzSUp3amVMVWwxT0lTQk95NVN6QVFVaXYzSlZ0Z2ZxNWNYcHRpRi0wMHQwYzhxNDBqN0w1cUhBVHc?oc=5",
+      "title": "下游厂商加大比重采用国产芯片，AI人工智能ETF平安(512930)备受关注",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tT1RKbEt3WEVONENuTUVYcmw1UDFtRWNfSFpPSGxibU9ocDI5TjNYcGhJY2tOZmdyNmI2aUxQRko0MkVJNUVLdzZVcDRvRGo3aVM3Y0E3eDU?oc=5",
       "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-11-30T23:55:12.000Z",
-      "summary": "思科与AWS合作推出AI智能体安全运营解决方案，提升网络安全防护能力。",
+      "pubDate": "2026-12-01T01:33:00.000Z",
+      "summary": "下游厂商增采国产芯片，AI人工智能ETF平安受关注。",
       "summaryZh": ""
     },
     {
-      "title": "王兴兴最新判断：家庭机器人是下一站，模型泛化、算力与数据是关键卡点",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uMmVMMTNXV012NUU2QzVUcFZ3WV9pM3MyaHhsSDNsQWxuY2xPSTdES05fVHFZZGxsZElSS1lGZ2pkWHZVeFVFWA?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-11-30T12:05:00.000Z",
-      "summary": "王兴兴认为家庭机器人是未来趋势，模型泛化、算力与数据是关键挑战。",
-      "summaryZh": ""
-    },
-    {
-      "title": "英伟达(NVDA.US)深化以色列AI算力布局 拟2030年前部署超20万颗GPU",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KS05vY2l1VlQ5VXpFR093WnV2blp1WVh0RHd2cS1UUEdZSXp4QzNuZnFINUFDbXBZOFpvN3JLSUdVSE5MSzV0V2l1al9aMUZKLTlrWUc3Y3dUcktfa0JGQ3FUWnpnQQ?oc=5",
+      "title": "中国大模型押注AI4S背后，数据交给Claude太危险",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPNlkxR1l4dGNuaHJqQ3dIMHBPUHNzbjQ1TllnZzJ5cGd0ZVVPS20zSUF1b2VWUUZmQWZLTHRKWU1Cck15REVEQm9KZ1ladTRlNnEyYXk1VEpaNVE0TUR6LUtjYw?oc=5",
       "source": "金融界",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-11-30T22:54:15.000Z",
-      "summary": "英伟达计划2030年前在以色列部署超20万颗GPU，深化AI算力布局。",
+      "pubDate": "2026-12-01T10:37:10.000Z",
+      "summary": "中国AI4S领域资本涌入，大模型公司押注科研场景，但数据安全引担忧。",
       "summaryZh": ""
     },
     {
-      "title": "晶晨股份：高算力通用AI端侧平台芯片已在商显、机器人、AI NAS等场景推进商业化落地",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NRUlrQTdFRTZJNnVYUzZ4eXVJX3VRWWFlMThORjJqNFdHNTlSbVJwaEdZV3d3MWJ6XzNTS3ByUjU4cXhkU2lmNmdNM3hPQkw1cnNPbGNrWk52djIyRjlCT05R?oc=5",
-      "source": "同花顺财经",
+      "title": "具身智能挤了一年泡沫，还剩什么？",
+      "link": "https://www.tmtpost.com/8224024.html",
+      "source": "钛媒体",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-01T07:46:57.000Z",
-      "summary": ""
+      "category": "robotics",
+      "pubDate": "2026-12-01T10:51:44.000Z",
+      "summary": "具身智能行业经历泡沫后，多家公司破产解散。",
+      "summaryZh": ""
     },
     {
-      "title": "三星电子首款人形机器人原型机内部演示，计划2027年CES首秀并推进2030年AI自主工厂",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fYjd5ZjNIRmU5T0QybWlhS2ZqVEdPdEhiMnZpU0hJbTRqcTU2YVJXa2hSN1V2eWZYRGVHU091X2FyQWpENkpLWG44UjhzNEZvbGpUTw?oc=5",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-11-30T22:07:30.000Z",
+      "summary": "中国新出口规则可能阻断美国获取机器人硬件。",
+      "summaryZh": "",
+      "titleZh": "中国的新出口规则可能会阻止美国获得机器人硬件"
+    },
+    {
+      "title": "How Generative Bionics built a humanoid robot in six months",
+      "link": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-01T05:34:29.000Z",
+      "summary": "Generative Bionics六个月内成功研发出类人形机器人。",
+      "summaryZh": "",
+      "titleZh": "Generative Bionics 如何在六个月内打造出人形机器人"
+    },
+    {
+      "title": "China imposes export controls on robotics",
+      "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-11-30T21:04:29.000Z",
+      "summary": "中国宣布对部分高性能机器人及其相关软硬件实施出口管制。",
+      "summaryZh": "",
+      "titleZh": "中国对机器人实施出口管制"
+    },
+    {
+      "title": "六位投资人复盘AI投资：中美脱钩、具身智能洗牌与周期折叠",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aUEFBYnBqRThmZ1BIWGNwWFNlUmMzVWtmdUpyYlBOd001d1FUNDgyX096NHBmTTNvYnVDZkJweF81VzRmRGhYcnllbmRlUlY2QVNTTQ?oc=5",
       "source": "虎嗅",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-01T03:53:23.000Z",
-      "summary": "三星首款自研人形机器人原型机亮相，计划2027年CES首秀并推进2030年AI自主工厂。",
-      "summaryZh": ""
+      "pubDate": "2026-12-01T01:47:46.000Z",
+      "summary": ""
     },
     {
-      "title": "大寰机器人与匠芯创达成深度合作联合发布机器人末端控制器方案_视频",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQWFR1TWtQSUVkZEFneS1GYl84a3Q5cTBwSHR4ODd1WUpGNm5OdU1FS25nNVRJRFFVaE85Zk5ZbnFTY1VCNk90THF6VGtad0pSdVI5Tw?oc=5",
+      "title": "车企造机器人，鸿沟比想象的大",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pVWQ3bjlDdklxZU5ZN0NUVzFQZ3lHbncxaE9XeUhFMHNyYUw1MkFNQTdJVWt1akRzWUZTZ2M3RDBYMWd5ek1BWHllWUpldDJ3bUFDeWdtUQ?oc=5",
       "source": "与非网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-01T03:21:09.000Z",
-      "summary": "大寰机器人与匠芯创联合发布机器人末端控制器方案。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI观察局丨教机器人干活，这门生意谁来买单？",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tbjl6bWU2NFR2b1pxd1lEbkxfRkk3dlp2QWtlSzZjbnRkOU5GSmlCOHVpcFBqVnBoUkdDZWp5ZXJkb09Palotc2JUa2JRcWJsMzA0NS1BTGc3aXJSSEVuZHJLSk1Tc3pJZ2lvR1puSXJKbXBi?oc=5",
-      "source": "央视网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-11-30T11:48:00.000Z",
-      "summary": "具身智能产业兴起，数据采集与交易新生意兴起。",
+      "pubDate": "2026-12-01T03:20:19.000Z",
+      "summary": "车企造机器人面临巨大技术鸿沟。",
       "summaryZh": ""
     },
     {
@@ -187,37 +219,7 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-11-30T14:10:53.000Z",
-      "summary": "本地生活商家广泛应用AI技术，从单点服务拓展至经营全链路。",
-      "summaryZh": ""
-    },
-    {
-      "title": "苏州科达等新设智能科技公司 含AI及机器人业务",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aT2FQN0pBUnZ4VDNlRGJzcmFpM1U0Q1B0cjhHWFlfQ2oyZnBLeFpFckhmam5wZWNSQzBCdC0zVWhCVnBIaXdVQ19YQ3FFaU02?oc=5",
-      "source": "凤凰财经",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-01T08:47:57.000Z",
-      "summary": "苏州科达等共同投资成立上海易胜和智能科技公司，涉AI及机器人业务。",
-      "summaryZh": ""
-    },
-    {
-      "title": "释放机器人创新潜能 守住人类安全底线——专家解读《智能机器人研发伦理指引》",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nZEExYWNQd0FyZEZzaUY2d3dSd2hvMU5JOEUxTFE0TnQ1VlhTb28zUGtOdUFkOE4yQU53ZXh2WW9BakM3TTQ4Q1hrVEZrcWdCT3AzS0tpRVN2TVhJTDhrVWVWSTBqVHJCbmhWYVdEZVM?oc=5",
-      "source": "科技日报",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-11-30T10:32:53.000Z",
-      "summary": "《智能机器人研发伦理指引》发布，规范智能机器人研发伦理边界。",
-      "summaryZh": ""
-    },
-    {
-      "title": "我国发布伦理指引规范智能机器人研发",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hX1ZKV0ZYNWgwTFNBTVoySU1RcVVVWHg2UVBVUGhEbkdhWjBoWkFaQS1GVndFTER3MFM2aGtaMUxYazQ2aUdUbmQxQi1fWHQ1TXNBdzJ1U2czbkJXR2R0ZjJBQ2I?oc=5",
-      "source": "新京报",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-11-30T12:23:00.000Z",
-      "summary": "我国发布《智能机器人研发伦理指引》，规范研发过程并防范伦理风险。",
+      "summary": "本地商家广泛采用AI技术，实现经营全链路智能化。",
       "summaryZh": ""
     }
   ]
