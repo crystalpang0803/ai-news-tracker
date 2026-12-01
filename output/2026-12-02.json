@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-01T16:10:47.372Z",
+  "generatedAt": "2026-12-01T21:55:35.850Z",
   "items": [
     {
       "title": "国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性",
@@ -9,8 +9,19 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-01T12:35:48.000Z",
-      "summary": "DeepSeek开源昇腾推理代码，实现全球领先低延迟和经济性。",
+      "summary": "DeepSeek开源昇腾推理代码，实现全球低延迟和经济性AI推理。",
       "summaryZh": ""
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-01T18:59:25.000Z",
+      "summary": "OpenAI和Anthropic的AI代理在复杂任务中的作弊率远低于竞争对手。",
+      "summaryZh": "",
+      "titleZh": "新测试发现 OpenAI 和 Anthropic AI 代理的作弊行为远低于竞争对手"
     },
     {
       "title": "全国首张人形机器人药品经营许可证落地，药品零售进入责任确权与连锁化加速阶段",
@@ -20,6 +31,16 @@
       "category": "robotics",
       "pubDate": "2026-12-01T14:42:47.000Z",
       "summary": "人形机器人获药品零售许可证，推动药店连锁化和责任确权加速。",
+      "summaryZh": ""
+    },
+    {
+      "title": "上下水版 2999 → 799 元：科沃斯全能基站扫拖机器人“地宝 mini2”直降",
+      "link": "https://www.ithome.com/1/035/352.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-01T14:28:56.000Z",
+      "summary": "科沃斯全能基站扫拖机器人“地宝 mini2”上下水版直降至799元。",
       "summaryZh": ""
     },
     {
@@ -43,13 +64,23 @@
       "summaryZh": ""
     },
     {
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "link": "https://www.qbitai.com/2026/12/514312.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-01T15:03:19.000Z",
+      "summary": "九识智能无人车搭载高阶防御驾驶方案，提升安全接管指标40%，驾驶预期匹配度80%。",
+      "summaryZh": ""
+    },
+    {
       "title": "华人大牛造了个机器人最强大脑，35B参数！每小时成功干活700次",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iYk1DR0NJOVZ5Z2VCUEV3Z2JsaV8yOE5aSUczT0FVRjBjOVJ3NUZEZGg1dWlsaWpEandvRDhFUHpTb1ZucTNrZQ?oc=5",
       "source": "智东西",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-01T10:32:06.000Z",
-      "summary": "华人大牛研发的机器人大脑Cortex参数达35B，每小时成功完成700次任务。",
+      "summary": "华人大牛研发的机器人最强大脑Cortex，拥有35B参数，每小时成功干活700次。",
       "summaryZh": ""
     },
     {
@@ -63,13 +94,13 @@
       "summaryZh": ""
     },
     {
-      "title": "中美具身智能路线分化下，人形机器人硬件一站式CNC加工如何构建供应链优势？",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53TFByNnJRRXVlblhGUlhvUGZ4b1RRNlptRTRFSTNqU1lOb3ZuNm00TXR0YlJZbHlFYTROcUJIVUdFTFR4TVoyZ0VZNHVOZW9ScWVra0tRNA?oc=5",
-      "source": "与非网",
+      "title": "小螺号｜不追人形网红，养老机器人要走务实路线",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ROU1VUENBUkJKVF8zYm41dGt1YmltVEJTc09WQWs3YktYck00WW1LWU56UXNqbEttU1VJcExQcTJ6cHhGVHZCOEJZZHBJVk1acG5icWlVRmdxVVdvLUhPSU5uUmo?oc=5",
+      "source": "新京报",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-01T08:26:15.000Z",
-      "summary": "人形机器人硬件CNC加工供应链优势构建探讨。",
+      "pubDate": "2026-12-01T08:55:00.000Z",
+      "summary": "养老机器人政策转向务实，强调“适合养老场景”而非人形外观。",
       "summaryZh": ""
     },
     {
@@ -80,6 +111,16 @@
       "category": "ai",
       "pubDate": "2026-12-01T11:01:26.000Z",
       "summary": "英伟达与Cerebras合作，采用双阶段计算架构加速AI智能体推理。",
+      "summaryZh": ""
+    },
+    {
+      "title": "亚马逊部署新版AI芯片以加快答案生成，与Cerebras竞争",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxcXFIZnBHaDhJQkhzaVl5T2w4aFZNektJVFpxMUNnaHpYc19nWHpkRVcxN0tJemhfZkNoMXdfQ2lzNjhTdmdjMGR1TEFaN1V5eWxN?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-01T19:06:23.000Z",
+      "summary": "亚马逊推出Trainium3SR芯片，加速AI答案生成，与Cerebras竞争。",
       "summaryZh": ""
     },
     {
@@ -99,7 +140,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-11-30T23:55:12.000Z",
-      "summary": "思科与AWS合作推出AI智能体安全运营解决方案。",
+      "summary": "思科与AWS合作推出AI智能体安全运营解决方案，提升企业网络安全防护能力。",
       "summaryZh": ""
     },
     {
@@ -109,7 +150,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-01T03:02:00.000Z",
-      "summary": "AI硬件板块反弹，创业板算力ETF嘉实布局核心环节。",
+      "summary": "AI硬件板块低位反弹，创业板算力ETF嘉实一键布局核心环节。",
       "summaryZh": ""
     },
     {
@@ -119,49 +160,70 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-01T02:12:00.000Z",
-      "summary": "王兴兴认为家庭机器人是未来趋势，模型泛化、算力与数据是关键。",
+      "summary": "王兴兴认为家庭机器人是未来趋势，模型泛化、算力与数据是关键挑战。",
       "summaryZh": ""
     },
     {
-      "title": "英伟达(NVDA.US)深化以色列AI算力布局 拟2030年前部署超20万颗GPU",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KS05vY2l1VlQ5VXpFR093WnV2blp1WVh0RHd2cS1UUEdZSXp4QzNuZnFINUFDbXBZOFpvN3JLSUdVSE5MSzV0V2l1al9aMUZKLTlrWUc3Y3dUcktfa0JGQ3FUWnpnQQ?oc=5",
-      "source": "金融界",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-11-30T22:54:15.000Z",
-      "summary": "英伟达计划2030年前在以色列部署超20万颗GPU，深化AI算力布局。",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI与Anthropic踩下研发刹车，网络安全板块大涨",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9raHFaZllmaVhucWlJMURlV2xySGtTaTNSTEtRTGJYWFBrRHBHclFVc0xBcXRXWDNFbHNhQkFaNzNMVDI3SmlRM082OXpzMlM5bzVr?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-01T03:54:49.000Z",
-      "summary": "OpenAI与Anthropic放缓AI研发，网络安全板块股价上涨。",
-      "summaryZh": ""
-    },
-    {
-      "title": "与OpenAI大战升级！苹果称跳槽高管窃取至少481项商业机密",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NSVBURUp1cmc3MFJSb2lJOWlWeDczOExvYXBwLThmWjhtUTNyZXQ1RmpTWVUzMThzd2tVNndyb2t5T2p0VjZoTQ?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-01T03:27:49.000Z",
-      "summary": "苹果指控前高管跳槽至OpenAI窃取至少481项商业机密。",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
       "source": "TechCrunch",
       "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-11-30T21:17:40.000Z",
-      "summary": "OpenAI支持Anthropic关于放缓AI发展的呼吁，但细节较少。",
+      "category": "robotics",
+      "pubDate": "2026-12-01T20:50:04.000Z",
+      "summary": "开源机器人数据在2026年成为Hugging Face平台上第二受欢迎的数据集。",
       "summaryZh": "",
-      "titleZh": "OpenAI 响应了 Anthropic 加快人工智能步伐的号召，但省略了细节"
+      "titleZh": "突然出现大量开源机器人数据"
+    },
+    {
+      "title": "近日，国际知名投行高盛集团发布研报《物理AI|中国AI机器人行业研究：从数据工厂",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrOS1Ca1RZWjctU000WkJKTVlGZ1htUGlWaWY5V2E5b0k0UmQ1VFBqb2lFSDhxZVNmYTAxdlFsQThscXpOb1hfcjE2TE0wTHJ0V1BlckdTWU5BOFVnVXRiS0tUbHJGdThYUi1r?oc=5",
+      "source": "东方财富网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-11-30T22:18:00.000Z",
+      "summary": "高盛发布研报评估全球20家人形机器人整机厂商竞争力，特斯拉、智元等获评。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Proception takes hands-first approach with Pro-1 robot",
+      "link": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-01T17:08:29.000Z",
+      "summary": "Proception推出Pro-1机器人，旨在降低机器人灵活操作技术的开发成本。",
+      "summaryZh": "",
+      "titleZh": "Proception 采用 Pro-1 机器人以手为先的方法"
+    },
+    {
+      "title": "大寰机器人与匠芯创达成深度合作联合发布机器人末端控制器方案_视频",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQWFR1TWtQSUVkZEFneS1GYl84a3Q5cTBwSHR4ODd1WUpGNm5OdU1FS25nNVRJRFFVaE85Zk5ZbnFTY1VCNk90THF6VGtad0pSdVI5Tw?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-01T03:21:09.000Z",
+      "summary": "大寰机器人与匠芯创合作发布机器人末端控制器方案。",
+      "summaryZh": ""
+    },
+    {
+      "title": "从汽车尾气到灵巧手检测，这家公司拿下浙江人形订单",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2a0pwOUE3bjFYb1BoYlY0NnJ1X3lXT1hxdE1oM0RpVmE0TzZYN081dnh2NWZzOHY3d3BsU2lQSDR6M2d0RmJNSHpfLXJ6ZkdPQmdPTmZ3WQ?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-01T02:38:01.000Z",
+      "summary": "公司获得浙江人形检测订单。",
+      "summaryZh": ""
+    },
+    {
+      "title": "苏州科达等新设智能科技公司 含AI及机器人业务",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aT2FQN0pBUnZ4VDNlRGJzcmFpM1U0Q1B0cjhHWFlfQ2oyZnBLeFpFckhmam5wZWNSQzBCdC0zVWhCVnBIaXdVQ19YQ3FFaU02?oc=5",
+      "source": "凤凰财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-01T08:47:57.000Z",
+      "summary": "苏州科达等共同投资成立含AI及机器人业务的智能科技公司。",
+      "summaryZh": ""
     },
     {
       "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
@@ -175,47 +237,15 @@
       "titleZh": "民主党人抨击众议院情报小组领导层不接受黄的采访"
     },
     {
-      "title": "Sensory Robotics partners with Turul Robotics to bring fenceless safety to robotic machining",
-      "link": "https://roboticsandautomationnews.com/2026/12/01/sensory-robotics-partners-with-turul-robotics-to-bring-fenceless-safety-to-robotic-machining/107904/",
-      "source": "Robotics & Automation News",
+      "title": "Walmart’s in-store Symbotic fulfillment system going live in 2027",
+      "link": "https://www.supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/",
+      "source": "Supply Chain Dive",
       "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-01T13:08:05.000Z",
-      "summary": "Sensory Robotics与Turul Robotics合作，将无围栏安全系统应用于机器人加工。",
+      "category": "application",
+      "pubDate": "2026-12-01T16:26:44.000Z",
+      "summary": "Walmart将于2027年启用Symbotic店内履约系统。",
       "summaryZh": "",
-      "titleZh": "Sensory Robotics 与 Turul Robotics 合作，为机器人加工带来无围栏安全"
-    },
-    {
-      "title": "中露科技：强化仿生智能与具身智能全栈研发能力",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvZlBLZEdON0RYNkNBNlByYVdpcTdtSFo4S1UxYUJPMS01amVmNjRfSktVNGppZzExbXRJbjd2N2ZUdWpVaUUxX0V1enNJU3FhVU9QdWNBVVZTdEg1OVltSlpfQ1hnWTVwT3h4UDlWQ3I?oc=5",
-      "source": "科技日报",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-01T05:07:31.000Z",
-      "summary": "中露科技任命华先胜博士为CTO，强化仿生与具身智能研发。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
-      "link": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
-      "source": "CNBC Tech",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-01T06:00:01.000Z",
-      "summary": "Xpeng宣布其自研芯片Turing已应用于所有销售车型，并计划向竞争对手销售。",
-      "summaryZh": "",
-      "titleZh": "小鹏汽车表示，自己的芯片现在为其销售的每辆汽车提供动力，并着眼于向竞争对手机器人、电动汽车制造商销售产品"
-    },
-    {
-      "title": "Flexible, nature-inspired robot may someday inspect spacecraft or explore places robots cannot reach",
-      "link": "https://techxplore.com/news/2026-11-flexible-nature-robot-spacecraft-explore.html",
-      "source": "Tech Xplore",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-01T00:40:04.000Z",
-      "summary": "柔性仿生机器人可能未来用于太空船检查或探索机器人难以到达的地方。",
-      "summaryZh": "",
-      "titleZh": "灵活的、受自然启发的机器人有一天可能会检查航天器或探索机器人无法到达的地方"
+      "titleZh": "沃尔玛店内 Symbotic 履行系统将于 2027 年上线"
     }
   ]
 }
