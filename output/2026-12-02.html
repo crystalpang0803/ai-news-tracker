@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI & 机器人日报 · 2026-12-02</title>
+<style>
+  :root{color-scheme:light;--ink:#14171c;--muted:#6b7280;--line:#e7e9ec;--bg:#f2f3f5;--card:#ffffff;--accent:#e5484d;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  .topbar{background:#111418;color:#fff;border-bottom:3px solid var(--accent);}
+  .topbar-inner{max-width:1120px;margin:0 auto;padding:0.95rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  .brand{font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:0.5rem;}
+  .brand .dot{color:var(--accent);}
+  .masthead-meta{font-size:0.8rem;color:#a9afb8;font-variant-numeric:tabular-nums;}
+  .nav{max-width:1120px;margin:0 auto;padding:0.6rem 1.5rem;display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;font-size:0.82rem;}
+  .nav a,.nav input{background:#fff;border:1px solid var(--line);border-radius:8px;padding:0.35rem 0.85rem;color:#374151;font-weight:600;transition:all .15s;}
+  .nav a:hover{border-color:var(--accent);color:var(--accent);}
+  .nav .spacer{flex:1;}
+  .wrap{max-width:1120px;margin:0 auto;padding:1.4rem 1.5rem 3rem;}
+
+  .hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.7rem 1.9rem;box-shadow:0 1px 2px rgba(16,24,40,.05);}
+  .hero .kicker{display:inline-flex;align-items:center;gap:.4rem;font-size:0.72rem;font-weight:800;letter-spacing:.08em;color:#fff;background:var(--accent);padding:0.24rem 0.65rem;border-radius:6px;margin-bottom:0.9rem;}
+  .hero h2{font-size:1.75rem;line-height:1.25;font-weight:800;letter-spacing:-0.015em;}
+  .hero .trans{margin-top:0.5rem;}
+  .hero .head{margin-top:0.95rem;}
+
+  /* Sticky jump-tab bar */
+  .tabs{position:sticky;top:0;z-index:20;display:flex;gap:0.5rem;flex-wrap:wrap;background:var(--bg);padding:0.8rem 0 0.7rem;margin:0.8rem 0 0.2rem;border-bottom:1px solid var(--line);}
+  .tab{background:#fff;border:1px solid var(--line);border-radius:999px;padding:0.5rem 1.05rem;font-family:inherit;font-size:0.94rem;font-weight:700;color:#4b5563;cursor:pointer;display:flex;align-items:center;gap:0.5rem;transition:all .15s;}
+  .tab:hover{border-color:#c7cbd1;color:var(--ink);}
+  .tab .ic{font-size:1rem;}
+  .tab .n{font-size:0.72rem;font-weight:800;opacity:.65;font-variant-numeric:tabular-nums;}
+  .tab.active{color:#fff;border-color:transparent;box-shadow:0 2px 8px rgba(16,24,40,.12);}
+  .tab.active .n{opacity:.95;}
+  .tab[data-cat="ai"].active{background:#2563eb;}
+  .tab[data-cat="robotics"].active{background:#7c3aed;}
+  .tab[data-cat="application"].active{background:#0d9488;}
+
+  /* Stacked sections */
+  .section{scroll-margin-top:72px;margin-top:1.7rem;}
+  .sec-head{display:flex;align-items:center;gap:0.5rem;margin-bottom:0.95rem;font-size:1.18rem;font-weight:800;letter-spacing:-0.01em;}
+  .sec-head .bar{width:4px;height:1.2rem;border-radius:2px;flex:none;}
+  .sec-head .ic{font-size:1.15rem;}
+  .sec-head .n{margin-left:0.15rem;font-size:0.74rem;font-weight:800;color:var(--muted);background:#eceef1;border-radius:999px;padding:0.08rem 0.55rem;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;}
+
+  .item{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0.95rem 1.1rem;transition:border-color .15s,box-shadow .15s,transform .15s;}
+  .item:hover{border-color:#d3d6db;box-shadow:0 6px 18px rgba(16,24,40,.07);transform:translateY(-1px);}
+  .head{display:flex;align-items:center;gap:0.45rem;font-size:0.74rem;color:var(--muted);margin-bottom:0.5rem;}
+  .head .cdot{width:7px;height:7px;border-radius:50%;flex:none;}
+  .head .src{font-weight:700;color:#4b5563;}
+  .head .sep{color:#cbd0d6;}
+  .head .time{color:#9aa1ab;font-variant-numeric:tabular-nums;}
+  .title{font-size:1.02rem;font-weight:680;line-height:1.42;color:var(--ink);display:block;}
+  .item:hover .title{color:var(--accent);}
+  .trans{display:block;margin-top:0.4rem;font-size:0.85rem;line-height:1.5;color:#8b9199;font-style:italic;}
+  .trans b{font-style:normal;font-weight:700;color:#9aa1ab;background:#f1f2f4;padding:0.02rem 0.4rem;border-radius:4px;margin-right:0.45rem;font-size:0.72rem;letter-spacing:.02em;}
+  .desc{margin-top:0.5rem;font-size:0.85rem;line-height:1.55;color:#565d68;}
+  .hero .desc{font-size:0.98rem;color:#3a4150;margin-top:0.65rem;}
+
+  footer{max-width:1120px;margin:0 auto;padding:1.5rem;text-align:center;color:#9aa1ab;font-size:0.78rem;border-top:1px solid var(--line);}
+  @media(max-width:760px){.grid{grid-template-columns:1fr;}.hero h2{font-size:1.35rem;}.wrap{padding:1rem;}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+  <a href="../index.html" class="brand"><span class="dot">●</span> AI &amp; 机器人日报</a>
+  <span class="masthead-meta">2026-12-02 · 每日精选 21 条</span>
+</div></div>
+<div class="nav">
+  <a href="../index.html">🏠 首页</a>
+  <a href="2026-12-01.html">← 前一天</a>
+  <a href="2026-12-03.html">后一天 →</a>
+  <span class="spacer"></span>
+  <input type="date" value="2026-12-02" onchange="if(this.value)window.location.href=this.value+'.html'">
+</div>
+<div class="wrap">
+  <div class="hero"><span class="kicker">🔥 今日头条</span><h2><a href="https://www.ithome.com/1/035/314.htm" target="_blank" rel="noopener">国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性</a></h2><p class="desc">DeepSeek开源昇腾推理代码，实现全球领先低延迟和经济性。</p><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-01</span></div></div>
+  <div class="tabs"><a class="tab active" data-cat="ai" href="#sec-ai"><span class="ic">🖥️</span>AI 人工智能<span class="n">11</span></a><a class="tab" data-cat="robotics" href="#sec-robotics"><span class="ic">🤖</span>机器人<span class="n">9</span></a></div>
+  <section class="section" id="sec-ai" data-cat="ai">
+      <div class="sec-head"><span class="bar" style="background:#2563eb"></span><span class="ic">🖥️</span>AI 人工智能<span class="n">11 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">量子位</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://www.qbitai.com/2026/12/514239.html" target="_blank" rel="noopener">自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry</a><p class="desc">小米DriveFoundry技术报告解析自动驾驶大模型问题，提出决策损失拆分策略。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">钛媒体</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://www.tmtpost.com/8223860.html" target="_blank" rel="noopener">国产算力2026：告别“堆卡”，国产算力在焦虑中换了一套算法</a><p class="desc">2026年国产算力告别“堆卡”，转向关注效率与成本，Token市场激增。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE95bkRNWGVuYnQ0bTFLa0NWVDc2SDRENVZ3VTBLV1lOcWRhUWl5ZjJ2dHJoeTlkWTNlSjNVTEs0TTRWZjVVWTZpOFR4a1FvRGJaaklFQUxQWGU1WHRjNVE?oc=5" target="_blank" rel="noopener">英伟达与Cerebras合作加速AI智能体推理，采用双阶段计算架构</a><p class="desc">英伟达与Cerebras合作，采用双阶段计算架构加速AI智能体推理。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">钛媒体</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE84SjRCak5BbnpPZDdNVWNEOEtiUmxkeFlhSUYzbGszeFY2Q2hHTERWOURoNE9LYUY1MW1kZmlqMWhmZm5WaGlJTlFIWjZwTkY4NFhORjJ6UkdnQQ?oc=5" target="_blank" rel="noopener">英伟达扩展本地AI系统生态，推动开源模型及智能体在设备端安全运行</a><p class="desc">英伟达扩展本地AI系统生态，支持开源模型及智能体在设备端安全运行。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">界面新闻</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yUmIyWExRR2F4dlNWTnAxX3NNUzVXRmIzSUp3amVMVWwxT0lTQk95NVN6QVFVaXYzSlZ0Z2ZxNWNYcHRpRi0wMHQwYzhxNDBqN0w1cUhBVHc?oc=5" target="_blank" rel="noopener">思科携手AWS推出AI智能体安全运营解决方案</a><p class="desc">思科与AWS合作推出AI智能体安全运营解决方案。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">界面新闻</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nMEoyeDBPY1V6VThJYzFfUG96V2hRdmdycUx3dEFSTURQU3BaV0pZdGxnN1hvbUY5WFpDU2oyclFRcnNaazhsV1cwcmFGNkk0YjhqTFZqZ1U?oc=5" target="_blank" rel="noopener">AI硬件板块年内低位后迎来反弹，算力网络建设持续推进，创业板算力ETF嘉实(158056)一键布局算力硬件核心环节</a><p class="desc">AI硬件板块反弹，创业板算力ETF嘉实布局核心环节。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">财联社</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uMmVMMTNXV012NUU2QzVUcFZ3WV9pM3MyaHhsSDNsQWxuY2xPSTdES05fVHFZZGxsZElSS1lGZ2pkWHZVeFVFWA?oc=5" target="_blank" rel="noopener">王兴兴最新判断：家庭机器人是下一站，模型泛化、算力与数据是关键卡点</a><p class="desc">王兴兴认为家庭机器人是未来趋势，模型泛化、算力与数据是关键。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">金融界</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KS05vY2l1VlQ5VXpFR093WnV2blp1WVh0RHd2cS1UUEdZSXp4QzNuZnFINUFDbXBZOFpvN3JLSUdVSE5MSzV0V2l1al9aMUZKLTlrWUc3Y3dUcktfa0JGQ3FUWnpnQQ?oc=5" target="_blank" rel="noopener">英伟达(NVDA.US)深化以色列AI算力布局 拟2030年前部署超20万颗GPU</a><p class="desc">英伟达计划2030年前在以色列部署超20万颗GPU，深化AI算力布局。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">第一财经</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9raHFaZllmaVhucWlJMURlV2xySGtTaTNSTEtRTGJYWFBrRHBHclFVc0xBcXRXWDNFbHNhQkFaNzNMVDI3SmlRM082OXpzMlM5bzVr?oc=5" target="_blank" rel="noopener">OpenAI与Anthropic踩下研发刹车，网络安全板块大涨</a><p class="desc">OpenAI与Anthropic放缓AI研发，网络安全板块股价上涨。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">财联社</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NSVBURUp1cmc3MFJSb2lJOWlWeDczOExvYXBwLThmWjhtUTNyZXQ1RmpTWVUzMThzd2tVNndyb2t5T2p0VjZoTQ?oc=5" target="_blank" rel="noopener">与OpenAI大战升级！苹果称跳槽高管窃取至少481项商业机密</a><p class="desc">苹果指控前高管跳槽至OpenAI窃取至少481项商业机密。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">TechCrunch</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/" target="_blank" rel="noopener">OpenAI echoes Anthropic’s call to pace AI, minus the details</a><span class="trans"><b>中文翻译</b>OpenAI 响应了 Anthropic 加快人工智能步伐的号召，但省略了细节</span><p class="desc">OpenAI支持Anthropic关于放缓AI发展的呼吁，但细节较少。</p></div></div>
+    </section><section class="section" id="sec-robotics" data-cat="robotics">
+      <div class="sec-head"><span class="bar" style="background:#7c3aed"></span><span class="ic">🤖</span>机器人<span class="n">9 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">虎嗅</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ySjZTc1A2VmVSQktyX0RQVnkwamlQMy10V1R4SUo2X0t4ZG1famVVWjVkS1JpOXcwa2dQMzJwSFQ5U1FuNjF0YTFNV283X1VsUDFfRw?oc=5" target="_blank" rel="noopener">全国首张人形机器人药品经营许可证落地，药品零售进入责任确权与连锁化加速阶段</a><p class="desc">人形机器人获药品零售许可证，推动药店连锁化和责任确权加速。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">智东西</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iYk1DR0NJOVZ5Z2VCUEV3Z2JsaV8yOE5aSUczT0FVRjBjOVJ3NUZEZGg1dWlsaWpEandvRDhFUHpTb1ZucTNrZQ?oc=5" target="_blank" rel="noopener">华人大牛造了个机器人最强大脑，35B参数！每小时成功干活700次</a><p class="desc">华人大牛研发的机器人大脑Cortex参数达35B，每小时成功完成700次任务。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">智东西</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwY0MwMWZXeFFNbW5YaE1lR0lYcUMweWQwTDFPLVNKa2ZZNG5heFBuT0haUnM3R09zZ2NyYVAweUhyTlg1TV94Wg?oc=5" target="_blank" rel="noopener">腿式机器人纳入出口管制，12月底生效</a><p class="desc">腿式机器人出口管制自12月29日起实施。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">与非网</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE53TFByNnJRRXVlblhGUlhvUGZ4b1RRNlptRTRFSTNqU1lOb3ZuNm00TXR0YlJZbHlFYTROcUJIVUdFTFR4TVoyZ0VZNHVOZW9ScWVra0tRNA?oc=5" target="_blank" rel="noopener">中美具身智能路线分化下，人形机器人硬件一站式CNC加工如何构建供应链优势？</a><p class="desc">人形机器人硬件CNC加工供应链优势构建探讨。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">CNBC Tech</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html" target="_blank" rel="noopener">Democrats slam House intelligence panel leadership's exclusion from Huang interview</a><span class="trans"><b>中文翻译</b>民主党人抨击众议院情报小组领导层不接受黄的采访</span><p class="desc">民主党批评众议院情报委员会领导被排除在黄CEO国会采访之外。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Robotics &amp; Automation News</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://roboticsandautomationnews.com/2026/12/01/sensory-robotics-partners-with-turul-robotics-to-bring-fenceless-safety-to-robotic-machining/107904/" target="_blank" rel="noopener">Sensory Robotics partners with Turul Robotics to bring fenceless safety to robotic machining</a><span class="trans"><b>中文翻译</b>Sensory Robotics 与 Turul Robotics 合作，为机器人加工带来无围栏安全</span><p class="desc">Sensory Robotics与Turul Robotics合作，将无围栏安全系统应用于机器人加工。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">科技日报</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBvZlBLZEdON0RYNkNBNlByYVdpcTdtSFo4S1UxYUJPMS01amVmNjRfSktVNGppZzExbXRJbjd2N2ZUdWpVaUUxX0V1enNJU3FhVU9QdWNBVVZTdEg1OVltSlpfQ1hnWTVwT3h4UDlWQ3I?oc=5" target="_blank" rel="noopener">中露科技：强化仿生智能与具身智能全栈研发能力</a><p class="desc">中露科技任命华先胜博士为CTO，强化仿生与具身智能研发。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">CNBC Tech</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html" target="_blank" rel="noopener">Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers</a><span class="trans"><b>中文翻译</b>小鹏汽车表示，自己的芯片现在为其销售的每辆汽车提供动力，并着眼于向竞争对手机器人、电动汽车制造商销售产品</span><p class="desc">Xpeng宣布其自研芯片Turing已应用于所有销售车型，并计划向竞争对手销售。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Tech Xplore</span><span class="sep">·</span><span class="time">2026-12-01</span></div><a class="title" href="https://techxplore.com/news/2026-11-flexible-nature-robot-spacecraft-explore.html" target="_blank" rel="noopener">Flexible, nature-inspired robot may someday inspect spacecraft or explore places robots cannot reach</a><span class="trans"><b>中文翻译</b>灵活的、受自然启发的机器人有一天可能会检查航天器或探索机器人无法到达的地方</span><p class="desc">柔性仿生机器人可能未来用于太空船检查或探索机器人难以到达的地方。</p></div></div>
+    </section>
+</div>
+<footer>数据来源：80+ 中英文科技与产业媒体（中文优先）· 自动生成于 2026/12/2 00:10:47（北京时间）</footer>
+<script>
+  (function(){
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+    var map = {}; tabs.forEach(function(t){ map[t.getAttribute('data-cat')] = t; });
+    var secs = Array.prototype.slice.call(document.querySelectorAll('.section'));
+    if(!secs.length || !('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var cat = en.target.getAttribute('data-cat');
+          tabs.forEach(function(x){ x.classList.remove('active'); });
+          if(map[cat]) map[cat].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-72px 0px -55% 0px', threshold: 0 });
+    secs.forEach(function(s){ obs.observe(s); });
+  })();
+</script>
+</body>
+</html>
