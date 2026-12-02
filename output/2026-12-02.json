@@ -1,35 +1,36 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T13:48:32.462Z",
+  "generatedAt": "2026-12-02T15:02:34.563Z",
   "items": [
     {
-      "title": "OpenAI商谈将其Jalapeño AI芯片部署至SB能源数据中心",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4taHNTbjFucUM1d09WRldKMG41em9vRXFDMk0ydzJ3LTdza204Q3BPZTlrSlVUWDVVRlpnYVlCRzdnZnhyaElEVEZYeGlmbGxsNkow?oc=5",
-      "source": "第一财经",
+      "title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
+      "link": "https://www.ithome.com/1/036/008.htm",
+      "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-02T01:05:11.000Z",
-      "summary": "OpenAI商谈将Jalapeño AI芯片部署至SB能源数据中心。",
+      "pubDate": "2026-12-02T14:24:45.000Z",
+      "summary": "Anthropic与亚马逊推出Claude Managed Agents，支持在AWS环境中运行自主AI智能体。",
       "summaryZh": ""
     },
     {
-      "title": "刚刚，云计算一哥首个开源大模型发布！有美版DeepSeek那味儿了",
-      "link": "https://www.qbitai.com/2026/12/514404.html",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch",
+      "lang": "en",
       "category": "ai",
-      "pubDate": "2026-12-02T06:22:10.000Z",
-      "summary": "亚马逊云科技发布首个开源大模型Amazon Ergo，推理速度达2200 Token/s。",
-      "summaryZh": ""
+      "pubDate": "2026-12-02T14:35:00.000Z",
+      "summary": "OpenAI推出Dots代理功能，ChatGPT Plus用户可使用。",
+      "summaryZh": "",
+      "titleZh": "OpenAI 向 ChatGPT Plus 推出 Dots 代理"
     },
     {
-      "title": "惠与与AMD扩大AI基础设施合作 将推出智能体AI机架并部署Helios系统",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE43QXppTXN0NFZHdGI1anNjQUhIcWpaSEVHSl85ekl6bndBNkdFSlJocnFfN2JOblV2bmVHc0huVnhoa3k1M1E?oc=5",
-      "source": "财联社",
+      "title": "曝OpenAI开支超预期80%！投资人已“感到厌倦”",
+      "link": "https://zhidx.com/p/616243.html",
+      "source": "智东西",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-02T12:31:00.000Z",
-      "summary": "惠与与AMD深化合作，推智能体AI机架及Helios系统部署。",
+      "pubDate": "2026-12-01T23:57:19.000Z",
+      "summary": "OpenAI支出超预期80%，投资者对持续投资感到厌倦。",
       "summaryZh": ""
     },
     {
@@ -42,114 +43,85 @@
       "summary": ""
     },
     {
-      "title": "全国首张人形机器人药品经营许可证落地，药品零售进入责任确权与连锁化加速阶段",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ySjZTc1A2VmVSQktyX0RQVnkwamlQMy10V1R4SUo2X0t4ZG1famVVWjVkS1JpOXcwa2dQMzJwSFQ5U1FuNjF0YTFNV283X1VsUDFfRw?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-01T14:42:47.000Z",
-      "summary": ""
-    },
-    {
       "title": "机器人开始自己学技能，AI帮忙搞研发！具身智能迎来新拐点",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vT0JoYXJFU2J3TGpjMXBUaW9ReEFjV3N6XzFxQjRpeXVsNFhTZkt2RVB4ZVlpRDVjeDctTlRnVUh6NGlVN1FnOA?oc=5",
       "source": "智东西",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-02T05:30:52.000Z",
-      "summary": "机器人自主学习技能，AI助力研发，推动具身智能发展。",
+      "summary": "机器人自主学技能，AI助力研发，具身智能技术取得新进展。",
       "summaryZh": ""
     },
     {
-      "title": "OpenAI CEO 奥尔特曼：下一代 AI 模型或将是人类接触过的“最聪明的事物”",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Kd2JpOWlrcklVX1NCMlh4ZkVBdGI2NGk5R1JjUE5KaVpZZXZURlZDM1dvcDAxZ3NXcGU5NklTRUxBWUpKT2p4WGNsamE?oc=5",
-      "source": "IT之家",
+      "title": "亚马逊将部署速度更快的AI芯片，AI人工智能ETF平安(512930)标的指数涨超2.2%",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mZFctLVFJWnk4MWRCRENhdlNVUmZxak5tLXVFdFJiSldBSHRuaGEtZ0xrWG5sdkdfancxN2JHc2ZOV3JVQm9zVkVmQ0t2R250ck0ybWdn?oc=5",
+      "source": "腾讯新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-02T06:21:39.000Z",
-      "summary": "OpenAI CEO 奥尔特曼预测下一代AI模型将成人类史上最聪明事物。",
+      "pubDate": "2026-12-02T01:47:18.000Z",
+      "summary": "亚马逊推出Trainium3SR芯片，AI人工智能ETF平安指数涨超2.2%。",
       "summaryZh": ""
     },
     {
-      "title": "AI 作弊率测试出炉：OpenAI 与 Anthropic 模型表现最佳",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLc2NJWjFjdnQ4TWxobGR5eE9GTjk4QXU0R0hseW5aaGlLUE9zalM4dWp1cnM3amVmRDQ3WDdraHBrMGx2QUIzaHhnVWQ?oc=5",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-02T01:17:01.000Z",
-      "summary": "OpenAI与Anthropic模型在AI作弊率测试中表现最佳。",
-      "summaryZh": ""
-    },
-    {
-      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-      "link": "https://www.qbitai.com/2026/12/514312.html",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53WVpOLWNIVnhSUmhEZ3VoUHZzODhkdGVQRzBxcTVjS1haQjZKNUp5Sms3VTFnOXZJVlV6MkpjcE5haGdyLUlDd2c5N2dmSjdjamxUWQ?oc=5",
       "source": "量子位",
       "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-01T15:03:19.000Z",
-      "summary": "九识智能无人车搭载高阶防御驾驶方案，提升安全接管指标40%，驾驶预期匹配度80%。",
+      "category": "robotics",
+      "pubDate": "2026-12-02T13:14:04.000Z",
+      "summary": "马斯克AI利用自动驾驶技术实现《暗黑破坏神4》自动代打。",
       "summaryZh": ""
     },
     {
-      "title": "AWS连甩AI开发新品！几分钟把代码变应用，团队共享智能体记忆，神经符号AI揪出近800个Bug",
-      "link": "https://zhidx.com/p/616108.html",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-02T02:24:44.000Z",
-      "summary": "AWS发布AI开发新品，实现代码快速变应用，团队共享智能体记忆，AI技术揪出近800个Bug。",
-      "summaryZh": ""
-    },
-    {
-      "title": "2027年AI产业仍处于投入扩张期，国产算力代差处于加速收敛通道，科创人工智能ETF嘉实(589410)关注AI产业投资机遇",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0ySkJ6c3F6X3A0M3pPU1Zrd0RRb0dua2RZUFBXblFYRUN1MlVGTFlneDFoNk1RaGVwcGZWZVdrTXgzejIxcFVVbTU0RmkyaHdKWXN2YUJ6WTk?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-02T02:51:00.000Z",
-      "summary": "2027年AI产业投入扩张，国产算力代差收敛，嘉实科创人工智能ETF关注投资机遇。",
-      "summaryZh": ""
-    },
-    {
-      "title": "泰凌微：公司端侧AI芯片进入放量出货阶段",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oRmUyRFI4Nzh4MGh1Q0tieUJ4U3hzczNJNEctbC1EUnlJSkRVcFVqbktrTGkyTjNCWDZWRFJ2V2xGN3JhNTlHZjc2U1Q2VzQzTVQ0?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-02T07:45:04.000Z",
-      "summary": "泰凌微端侧AI芯片进入批量出货阶段。",
-      "summaryZh": ""
-    },
-    {
-      "title": "英伟达携供应链巨头加码制造布局 合力推进5000亿美元算力基建计划",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhSTVMTTJCanFhdW9hR1Vtb2U5NXR1NXlSX3otbHZ3SDJ0Wkhoc2xoVE5DT3lMY1JwWjdLQXh3dnduQTc5V3A0eg?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-01T22:49:56.000Z",
-      "summary": "英伟达与供应链巨头合作，推进5000亿美元算力基建计划，扩大美国制造布局。",
-      "summaryZh": ""
-    },
-    {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "source": "TechCrunch",
       "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-01T20:50:04.000Z",
-      "summary": "开源机器人数据在2026年成为Hugging Face平台上第二受欢迎的数据集。",
+      "category": "ai",
+      "pubDate": "2026-12-02T14:00:00.000Z",
+      "summary": "AWS首次推出Anthropic Claude本地部署服务。",
       "summaryZh": "",
-      "titleZh": "突然出现大量开源机器人数据"
+      "titleZh": "AWS 首次在本地提供 Anthropic Claude"
     },
     {
-      "title": "机器人开始求签了，年轻人还想让它干点什么？",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBneUNQYUFZY1EwSWl6c2tqSmZZRVdRZFUxWGN3ZE5KM09PX25ORmpQcXpmRnFQdWQxRUJvM2wtRmVieVpMTzdQQ3dHZ1Y?oc=5",
-      "source": "极客公园",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-02T14:30:00.000Z",
+      "summary": "OpenAI将Dots服务月费下调80美元。",
+      "summaryZh": "",
+      "titleZh": "OpenAI 刚刚将 Dots 的成本每月降低了 80 美元"
+    },
+    {
+      "title": "OpenAI eyes SB Energy data center for 'Jalapeno' AI chips, The Information reports",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFVPUGo4U2Q4cWVzcXl2WWpRSlRhYm43cVljNG9GaDA0NGM5REJpZk5hN2Z6NGMzVVJfd2FlMWlFTk1PZ3FtSnRsWFBKR3RQRlBLRGhvUTdkZmwwR25PYzJ6U0hjbFRNWEdzdXNTQ2EwMVgyWVVEZE9XTGoxXzV0QUhEdF9HSEJwWHQzY19VNmlnby0ydUtxTGdLV2gtaHhZQWw2RUNqNXgycHlrb2M4WXRVMWlvYmdfOWY3cldOZ3pQdG1XU2toMjdTaGx3T1UtaWp6Tg?oc=5",
+      "source": "Reuters Technology",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-02T01:09:00.000Z",
+      "summary": "",
+      "titleZh": "据 The Information 报道，OpenAI 关注 SB Energy 数据中心的“Jalapeno”人工智能芯片"
+    },
+    {
+      "title": "AI破解加密传言反转，但OpenAI模型仅用五小时完成高难度网攻测试",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xa1dxUF9GU3JsZ29pU2hfcTRLQU5qV0RWbFZvT1dNalhjc244bjYzbm1oZWVmd1NBbmhzS0VjWXV0ei1KV0lwNmFQU3I2MVl3Y1lqS3BzZ2xIM2tZVTJZcg?oc=5",
+      "source": "澎湃新闻科技",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-02T04:19:40.000Z",
-      "summary": "机器人参与民俗求签，挑战具身智能应用。",
+      "category": "ai",
+      "pubDate": "2026-12-02T10:41:48.000Z",
+      "summary": "OpenAI模型五小时破解高难度网攻测试，AI破解加密传言反转。",
       "summaryZh": ""
+    },
+    {
+      "title": "DeepSeek验证昇腾推理能力 国产算力链再迎新催化(附股)",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jWEhFbWJsM2pHX0JJdWhLbEt1VkVkWUdnMGpKQllkbnZ0YlJySS1CY0MxZ3lIUHJ0XzZUSHgwUURTcDJnU09RYzE2UGR4RGg5MUZqYTM2Z2VjVHpnWkp0VXFUMWpGZw?oc=5",
+      "source": "东方财富网",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-02T00:00:00.000Z",
+      "summary": ""
     },
     {
       "title": "从“匆匆”到“从容”，5G-A护航全运会机器人火炬手",
@@ -158,7 +130,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-02T03:34:00.000Z",
-      "summary": "5G-A技术助力全运会机器人火炬手实现精准接力，展现AI与通信融合新成果。",
+      "summary": "5G-A技术助力全运会机器人火炬手实现精准接力，开启智能赛事新篇章。",
       "summaryZh": ""
     },
     {
@@ -168,7 +140,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-01T17:08:29.000Z",
-      "summary": "Proception推出Pro-1双臂研究机器人，旨在降低灵巧操作技术成本。",
+      "summary": "Proception推出Pro-1机器人，旨在降低机器人灵活操作技术的开发成本。",
       "summaryZh": "",
       "titleZh": "Proception 采用 Pro-1 机器人以手为先的方法"
     },
@@ -179,41 +151,28 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-02T03:35:05.000Z",
-      "summary": "RealSense从英特尔分拆后加入Cognex，完成5亿美元收购。",
+      "summary": "Google Home无法处理请求，提示可能存在自动化查询。",
       "summaryZh": "",
       "titleZh": "机器人新闻、分析与研究"
     },
     {
-      "title": "广深珠莞四城新品亮相AIE电子展，AI眼镜、机器人等集中发布",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlBhNlVYTXdBc1pQTHdFVHJObnRQS2NneE90a082S3lKSVpRSjAxOEM3RXMwTjVXaVZVTEpQZHVHNXNPb3dESXJIbXlTTmdTLVhDMHd5bHJSZjFVLUtCZWtkT3VzMGF5clZWZHJrdVRmQ212cVBxYkxyWTJFSXRwN0xETm80bm84M2hJTXNrNA?oc=5",
-      "source": "21财经",
+      "title": "银发经济风口之下 AI如何为康养产业破局",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82cmsyVGdCTkJhTWhqeG13MlQ3WE1YTW0xVnJGLTVoRl9TUk1aRFpMYXJXM3J0RXpwYmFUSWJyWXQtYmtRV2hhVjBndl9sRlhJdm51b0pNMFlnYklCNEdGYkI4N2h4SHBt?oc=5",
+      "source": "中国新闻网",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-02T14:47:56.000Z",
+      "summary": ""
+    },
+    {
+      "title": "具身智能，需要一场怎样的黑客松？",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uc1dMRkNuWVlqT1FYR00wVjk1Sng2UFNrRlkwNHM5UTlObTA5dEdyYk1GTzBEZTNFZ01EcC1KZFBBczRRYTRQeUVTcnFsb0VCNlZESjJZSQ?oc=5",
+      "source": "与非网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-02T07:35:00.000Z",
-      "summary": "广深珠莞四城在AIE电子展上集中发布AI眼镜、机器人等34款新品。",
+      "pubDate": "2026-12-02T08:11:01.000Z",
+      "summary": "具身智能领域举办黑客松，需关注安全验证问题。",
       "summaryZh": ""
-    },
-    {
-      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-      "source": "CNBC Tech",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-01T15:09:25.000Z",
-      "summary": "民主党批评众议院情报委员会领导被排除在黄CEO国会采访之外。",
-      "summaryZh": "",
-      "titleZh": "民主党人抨击众议院情报小组领导层不接受黄的采访"
-    },
-    {
-      "title": "Walmart’s in-store Symbotic fulfillment system going live in 2027",
-      "link": "https://www.supplychaindive.com/news/walmarts-in-store-symbotic-fulfillment-system-going-live-in-2027/875874/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "category": "application",
-      "pubDate": "2026-12-01T16:26:44.000Z",
-      "summary": "Walmart将于2027年启用店内Symbotic自动履行系统。",
-      "summaryZh": "",
-      "titleZh": "沃尔玛店内 Symbotic 履行系统将于 2027 年上线"
     },
     {
       "title": "高交会透视：三个维度看具身智能如何跨越“展台”走向“生产力”",
@@ -224,6 +183,17 @@
       "pubDate": "2026-12-02T02:43:55.000Z",
       "summary": "具身智能在2026高交会上从展台走向生产力，应用场景丰富。",
       "summaryZh": ""
+    },
+    {
+      "title": "Robot Makers Find Their Next Payday in Their Own Software",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnhsWUtEWFQyRVp0Q0JGNlhaVlgyTU9BanMwLV9PSHpSZVhtbHBwVXpPNkI5UmJvN0xZak9mNWxVLV9iNExFUVowOVJucnFabkVpQmVvQ29mWFRYMXR4QU1qaFFEbWlJZWdVc0pJLUY1bU9seUFyWVREZUUzNEFIRHVwX01QajZWdGVwWE1tbkxDMkJWWjZNSV9jaXhOdkVvM3ZiVTdiTGxaU042Yk5xa1MyN3hXdw?oc=5",
+      "source": "PYMNTS",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-01T23:47:22.000Z",
+      "summary": "机器人制造商在自家软件中寻找新的收入来源。",
+      "summaryZh": "",
+      "titleZh": "机器人制造商在自己的软件中寻找下一个发薪日"
     }
   ]
 }
