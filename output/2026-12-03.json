@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-02T16:52:40.696Z",
+  "generatedAt": "2026-12-02T17:51:58.578Z",
   "items": [
     {
       "title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
@@ -9,7 +9,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-02T14:24:45.000Z",
-      "summary": "Anthropic与亚马逊联合推出Claude Managed Agents，支持在AWS环境中运行自主AI智能体。",
+      "summary": "Anthropic与亚马逊推出Claude Managed Agents，支持在AWS环境中运行自主AI智能体。",
       "summaryZh": ""
     },
     {
@@ -19,7 +19,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-02T06:21:39.000Z",
-      "summary": "OpenAI CEO 奥尔特曼预测下一代AI模型或成人类史上最聪明事物。",
+      "summary": "OpenAI CEO 奥尔特曼预测下一代AI模型将成人类接触过的“最聪明的事物”。",
+      "summaryZh": ""
+    },
+    {
+      "title": "探访芜湖数据中心：搭积木式盖楼，4.5个月交付，把长三角的算力“后厨”承包了",
+      "link": "https://zhidx.com/p/616398.html",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-02T10:13:46.000Z",
+      "summary": "芜湖数据中心采用积木式建造，4.5个月交付，成为长三角算力“后厨”。",
       "summaryZh": ""
     },
     {
@@ -42,44 +52,52 @@
       "summary": ""
     },
     {
-      "title": "亚马逊部署新版AI芯片以加快答案生成，与Cerebras竞争",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxcXFIZnBHaDhJQkhzaVl5T2w4aFZNektJVFpxMUNnaHpYc19nWHpkRVcxN0tJemhfZkNoMXdfQ2lzNjhTdmdjMGR1TEFaN1V5eWxN?oc=5",
+      "title": "大模型研发要放缓？两派吵起来了",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hUVgweWp0ZmJSd0lfSHFteHkycDNQcXI1OGdDNHhWcmxIYnBZeV9XVFVVcGlVMkNMcVVyQlR4STBHQXFfbEh0bmY1UHVSdw?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-01T20:20:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "ChatGPT上线四周年：首批AI原住民大学生回顾学习、毕业与就业变化",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Dak5qRUx3TWNwcHA5NV9ZeFRvcEZvLTZjYzNNOUZuM1RWZVozZUY5RER5ZlNESTNUWkFuTXJ4R3lJYkNwTmhtaWNiVHhkTEswdGhVUA?oc=5",
       "source": "虎嗅",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-01T20:19:05.000Z",
-      "summary": "亚马逊推出Trainium3SR芯片，加速AI答案生成，与Cerebras竞争。",
+      "pubDate": "2026-12-02T01:30:24.000Z",
+      "summary": ""
+    },
+    {
+      "title": "黄仁勋呼吁支持发展开源人工智能模型",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJNk44bURzbHp4cEFJWmhLclQ3Q3BDRnJvcGFQdUtDM19yT1NPc2FCNHZWVDNTWkZ4OG5fblBSaXZVQVYzeEdaX3M3LU9GdmZVdHlLWHJlcHQ?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-02T07:41:32.000Z",
+      "summary": "黄仁勋强调支持开源AI模型发展，认为其对美国AI领先地位和创新自由至关重要。",
       "summaryZh": ""
     },
     {
-      "title": "AI算力需求持续驱动半导体产业链景气上行，半导体设备ETF易方达（159558）标的指数上涨2.5%",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0ySVZPaEdYRk5hdS1XeDBrNm83SWNmbkJpRnV4VjRlSF93TURIdmlmaEw2QWtWTEF2RXhaWWFPZXhaM3hmLXpBQQ?oc=5",
+      "title": "英伟达携供应链巨头加码制造布局 合力推进5000亿美元算力基建计划",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhSTVMTTJCanFhdW9hR1Vtb2U5NXR1NXlSX3otbHZ3SDJ0Wkhoc2xoVE5DT3lMY1JwWjdLQXh3dnduQTc5V3A0eg?oc=5",
       "source": "财联社",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-02T07:18:38.000Z",
-      "summary": "AI算力需求推动半导体设备ETF易方达（159558）标的指数上涨2.5%。",
+      "pubDate": "2026-12-01T22:49:56.000Z",
+      "summary": "英伟达与供应链巨头合作，推进5000亿美元算力基建计划，扩大美国制造布局。",
       "summaryZh": ""
     },
     {
-      "title": "238次测试，16次拒绝，Claude对国产AI芯片精准拦截！",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BbGNPeHMydEJzckZ2eFRMYVkweU1JNVdFSzQ1eXczY1JTZzNoYlJBLTlXQVFlTWpyQm5ZejNEVVJ4b1ZybFZJZ1hfdnRsN3lmN2g3Sk5hMA?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-02T08:25:49.000Z",
-      "summary": "Claude成功拦截16次国产AI芯片测试。",
-      "summaryZh": ""
-    },
-    {
-      "title": "一年狂“烧”450亿美元！OpenAI甩出安全大模型，与苹果的法律纠纷持续发酵",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GNGRPZkhPaHMycEwyVDVWc2t0amhyNWxnMG5mbldYMEEyTE1kVnlwclplNENGU1U5SlRubWNDR2ppTVAzbWhQaV9UQnpmaDZrb1pJZ3dQSjhQbzE3LU9UYzJTWkdNQQ?oc=5",
-      "source": "金融界",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-02T03:04:58.000Z",
-      "summary": "OpenAI投资450亿美元研发安全大模型，与苹果法律纠纷加剧。",
-      "summaryZh": ""
+      "title": "Serve Robotics launches AI model for faster robots, fewer human interventions",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVlZGNGNDUzdmeTlncUxtaGE0TGRhdkxDUjFnTGgxZDM2R0FTSDZfZkJVQklldGFNNDNyRndSRHBzSldMb0ZsRldiSjMxWlF1aUJVUVlvalVrNkRuOVRDUXNSQy1UMkVuXzVpQmVra1o1UGhZUTVpTndtckpOZzVpdGtSSmNndWF4S2VMZjRsbUwtVjhCM0hxQmpRcGNLeXVTMDVyb0tBTEVWYmJTcE1DOXp5dlp4Ym5sMzg0?oc=5",
+      "source": "Reuters Technology",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-02T12:37:00.000Z",
+      "summary": "",
+      "titleZh": "Serve Robotics 推出人工智能模型，让机器人速度更快、人工干预更少"
     },
     {
       "title": "具身智能，需要一场怎样的黑客松？",
@@ -98,7 +116,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-02T02:43:55.000Z",
-      "summary": "具身智能在2026高交会上从展台走向生产力，应用场景丰富。",
+      "summary": "具身智能从展台走向生产力，高交会展现应用前景。",
       "summaryZh": ""
     },
     {
@@ -108,7 +126,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-02T15:24:46.000Z",
-      "summary": "小型 plumbing 公司通过自动化优化前台工作流程，提高效率。",
+      "summary": "小型 plumbing 公司通过自动化提升前办公室效率，减少行政负担。",
       "summaryZh": "",
       "titleZh": "小型管道公司的前台自动化是什么样子的"
     },
@@ -141,7 +159,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-02T05:45:40.000Z",
-      "summary": "John Lewis加大AI和自动化投入，获RTIH年度零售商系列奖项。",
+      "summary": "John Lewis加大人工智能和自动化投入，获RTIH年度零售商系列奖项。",
       "summaryZh": "",
       "titleZh": "John Lewis 在人工智能和自动化领域加倍努力，入选 RTIH 年度零售商系列"
     }
