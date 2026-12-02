@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-02T17:51:58.578Z",
+  "generatedAt": "2026-12-02T21:38:40.449Z",
   "items": [
     {
       "title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
@@ -13,13 +13,23 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI CEO 奥尔特曼：下一代 AI 模型或将是人类接触过的“最聪明的事物”",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Kd2JpOWlrcklVX1NCMlh4ZkVBdGI2NGk5R1JjUE5KaVpZZXZURlZDM1dvcDAxZ3NXcGU5NklTRUxBWUpKT2p4WGNsamE?oc=5",
+      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+      "link": "https://www.ithome.com/1/036/051.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-02T06:21:39.000Z",
-      "summary": "OpenAI CEO 奥尔特曼预测下一代AI模型将成人类接触过的“最聪明的事物”。",
+      "pubDate": "2026-12-02T17:16:49.000Z",
+      "summary": "谷歌发布Gemini 4 Live/Translate模型，大幅降低延迟并新增2000+预设语音。",
+      "summaryZh": ""
+    },
+    {
+      "title": "用心理学解释，为什么我们认为AI和人形机器人有关-36氪",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TVVlFM1F5OF9TNng4Ry1qem9QdTZLdmRkSEhOYURZV191N1lITWpOcVU1VG9xMDBsd0lpR1p2UXh4RnFXdjRSaWVHWDNKOUU?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-02T12:31:13.000Z",
+      "summary": "心理学解释了为何我们常将AI与人形机器人关联。",
       "summaryZh": ""
     },
     {
@@ -29,7 +39,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-02T10:13:46.000Z",
-      "summary": "芜湖数据中心采用积木式建造，4.5个月交付，成为长三角算力“后厨”。",
+      "summary": "芜湖数据中心以“搭积木”式建造，4.5个月完成交付，成为长三角算力“后厨”。",
       "summaryZh": ""
     },
     {
@@ -43,22 +53,14 @@
       "summaryZh": ""
     },
     {
-      "title": "深圳华强：公司AI算力综合服务业务仍处发展初期阶段-36氪",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xWWNta2c3cFMzX0hmVlJPYjR3V29Ga2kzdkx6VEV4TXIwZ0RCZl9BLVg3NkhvcHlwT2hnU1ZnekRPbVlKZHVKNFJlNS1tRkZkaDBiWElqYVk?oc=5",
-      "source": "36氪",
+      "title": "OpenAI 商谈将其\"Jalapeño\"AI 芯片部署至 SB Energy 数据中心",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnhRTDdzMU13RXJRek50cFJZcWY3blE3STZLcWhiXzRUME9scUV5a29PU1lmWThkTFlIV2cxNjlRZG1hNTNQcjJyMnhWWXJBQmRReFROY0laaWdkLU9DbDYzeDlpejViVTZpYVgySmtBdXJ3RkpId09sNEhwbnFhVUF5SWJlMU0?oc=5",
+      "source": "新浪财经",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-01T20:54:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "大模型研发要放缓？两派吵起来了",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hUVgweWp0ZmJSd0lfSHFteHkycDNQcXI1OGdDNHhWcmxIYnBZeV9XVFVVcGlVMkNMcVVyQlR4STBHQXFfbEh0bmY1UHVSdw?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-01T20:20:00.000Z",
-      "summary": ""
+      "pubDate": "2026-12-02T00:57:10.000Z",
+      "summary": "OpenAI商谈部署“Jalapeño”AI芯片至SB Energy数据中心。",
+      "summaryZh": ""
     },
     {
       "title": "ChatGPT上线四周年：首批AI原住民大学生回顾学习、毕业与就业变化",
@@ -80,13 +82,43 @@
       "summaryZh": ""
     },
     {
+      "title": "泰凌微：公司端侧AI芯片进入放量出货阶段",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qUlQ1N3JRTHp3Qjd1ZHU5XzVRTXk2OGdhZllqSXVtWFJVbHUzZ0ZhYTUwS05tek5WYnhFbHc1a1l2cGlIRDRtaG1lVS1nUVVGano3YQ?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-02T07:43:00.000Z",
+      "summary": "泰凌微端侧AI芯片进入批量出货期。",
+      "summaryZh": ""
+    },
+    {
       "title": "英伟达携供应链巨头加码制造布局 合力推进5000亿美元算力基建计划",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhSTVMTTJCanFhdW9hR1Vtb2U5NXR1NXlSX3otbHZ3SDJ0Wkhoc2xoVE5DT3lMY1JwWjdLQXh3dnduQTc5V3A0eg?oc=5",
       "source": "财联社",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-01T22:49:56.000Z",
-      "summary": "英伟达与供应链巨头合作，推进5000亿美元算力基建计划，扩大美国制造布局。",
+      "summary": "英伟达与供应链巨头合作推进5000亿美元算力基建计划。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI算力需求持续驱动半导体产业链景气上行，半导体设备ETF易方达（159558）标的指数上涨2.5%",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0ySVZPaEdYRk5hdS1XeDBrNm83SWNmbkJpRnV4VjRlSF93TURIdmlmaEw2QWtWTEF2RXhaWWFPZXhaM3hmLXpBQQ?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-02T07:18:38.000Z",
+      "summary": "AI算力需求推动半导体设备ETF易方达（159558）标的指数上涨2.5%。",
+      "summaryZh": ""
+    },
+    {
+      "title": "哈尔滨工程大学深海机器人研究院成立",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNbldNclJpYjhEaDBhMk9Uci1xOWd6WVZVenpEQm9SQjI4RnlUd2RUaFZBSVloR2VXWnBBb1p5VU9iT29uNVBSaXpSOVljWTdmWlZ1OEctZEkydGZNR3FZSjFmMTlHdUVZVGpjOVVrdWE?oc=5",
+      "source": "科技日报",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-02T12:10:42.000Z",
+      "summary": "哈尔滨工程大学与世航智能联合成立深海机器人研究院，聚焦深海机器人技术。",
       "summaryZh": ""
     },
     {
@@ -100,23 +132,24 @@
       "titleZh": "Serve Robotics 推出人工智能模型，让机器人速度更快、人工干预更少"
     },
     {
+      "title": "Santander Plans to Cut Up to 1,176 Jobs in Spain on Automation",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOenhoYmVPSHA3ZElrTERxeWpGMlFRc2RWTkM3RTNKMzE2aXJmMktBY3V4RnI3WnJ0dVZXb2p1X0hUUGdaVTlHTUZZQ25McExLaGtXOTlqeV9WcHhMMUdtaDhEX0w0YnFrOHZJb2V1N2xiUDRyaU9ZZXVWcUtPVDcxYV9zTER1VElUMlNZYmtlUm0wemViWDU4VXIxVzN1U0pwbzhZazZ6a3ZQTVMwSklvelpocw?oc=5",
+      "source": "Bloomberg",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-02T08:37:14.000Z",
+      "summary": "西班牙桑坦德银行计划因自动化削减最多1176个工作岗位。",
+      "summaryZh": "",
+      "titleZh": "桑坦德银行计划在西班牙裁减多达 1,176 个自动化职位"
+    },
+    {
       "title": "具身智能，需要一场怎样的黑客松？",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uc1dMRkNuWVlqT1FYR00wVjk1Sng2UFNrRlkwNHM5UTlObTA5dEdyYk1GTzBEZTNFZ01EcC1KZFBBczRRYTRQeUVTcnFsb0VCNlZESjJZSQ?oc=5",
       "source": "与非网",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-02T08:11:01.000Z",
-      "summary": "具身智能安全验证需快速确认，确保用户身份。",
-      "summaryZh": ""
-    },
-    {
-      "title": "高交会透视：三个维度看具身智能如何跨越“展台”走向“生产力”",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wVnE2dHRTLWxNOXdiMVpkeVc2VFpzcE9YZjBsMUVOdDFybXFmem42aFFCS20tSnZrOUpLNGZnWTZ0OW1qNkdoTERvUW9iaEx1akQwd0I2TjFlR0V1aG9kUTUwdXk2c0k?oc=5",
-      "source": "央广网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-02T02:43:55.000Z",
-      "summary": "具身智能从展台走向生产力，高交会展现应用前景。",
+      "summary": "具身智能领域举办黑客松，需关注安全验证问题。",
       "summaryZh": ""
     },
     {
@@ -126,9 +159,20 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-02T15:24:46.000Z",
-      "summary": "小型 plumbing 公司通过自动化提升前办公室效率，减少行政负担。",
+      "summary": "小型 plumbing 公司通过自动化优化前办公室管理，提高效率。",
       "summaryZh": "",
       "titleZh": "小型管道公司的前台自动化是什么样子的"
+    },
+    {
+      "title": "Financing Automation: How Equipment Leasing Helps Businesses Address Labor Challenges",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVnNtcEhCUW00bWFraFRxdzBha1J2cGV2dnJ3bFRSb3N0LXpVSEM1cmlKenBrdFZVdWYyUTlXZGUyRUxKdzdqNVRVWUhHcjJfTEV5SUxmVC1SUnA4djdIWUZOcFoyc1ZzTldkc3RUb20zQTktVGFGOUVKWnFrVFNseE10bDlta0F4TmhETTJIT3NhUDdYVG0yTGpQeVVQSVlEQWhIVE5IRkViOVVnMnFFTV9rTUdIOEVMWVBMUGJmcU9JZWcwYzMtbXFBUU5PWEpVM0RDSQ?oc=5",
+      "source": "Automation World",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-02T19:48:41.000Z",
+      "summary": "设备租赁助力企业应对劳动力挑战，通过灵活的自动化技术降低成本。",
+      "summaryZh": "",
+      "titleZh": "融资自动化：设备租赁如何帮助企业应对劳动力挑战"
     },
     {
       "title": "Robot Makers Find Their Next Payday in Their Own Software",
@@ -151,17 +195,6 @@
       "summary": "PI USA扩大精密运动和自动化制造规模，产量翻倍。",
       "summaryZh": "",
       "titleZh": "产量增加一倍以上：PI USA 扩大精密运动和自动化制造规模"
-    },
-    {
-      "title": "John Lewis doubles down on AI and automation as it's named among RTIH Retailers of the Year series",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX1lEU21ZX3BtRHdaclhvZEdWWmNuVUFVanFxdlB6b3IzeFVXUS1lSFpRMzJsc0sxMHRXcmNmNnZmaFNWZXVUd1BOM28weFJ1RG40bGpNWGJYOHZkcUhYWldNalp1RndVc0lxZGZia3VoXzFnejFVbnRSRlQ1VWJVSVQ5eHRab19mTnlDWjVqYk1WTkZacVRzM0JTcXJBUnRiLXJiVE5pdVJDTXlTQXRkekttTVoyY1hIV0JiQjhKMFMtV1RHUVlJazRIdk9lZl9TV0RkcnFLaGdTX1UzYk1lbGhR?oc=5",
-      "source": "Retail Tech Innovation Hub",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-02T05:45:40.000Z",
-      "summary": "John Lewis加大人工智能和自动化投入，获RTIH年度零售商系列奖项。",
-      "summaryZh": "",
-      "titleZh": "John Lewis 在人工智能和自动化领域加倍努力，入选 RTIH 年度零售商系列"
     }
   ]
 }
