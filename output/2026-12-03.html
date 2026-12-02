@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI & 机器人日报 · 2026-12-03</title>
+<style>
+  :root{color-scheme:light;--ink:#14171c;--muted:#6b7280;--line:#e7e9ec;--bg:#f2f3f5;--card:#ffffff;--accent:#e5484d;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  .topbar{background:#111418;color:#fff;border-bottom:3px solid var(--accent);}
+  .topbar-inner{max-width:1120px;margin:0 auto;padding:0.95rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  .brand{font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:0.5rem;}
+  .brand .dot{color:var(--accent);}
+  .masthead-meta{font-size:0.8rem;color:#a9afb8;font-variant-numeric:tabular-nums;}
+  .nav{max-width:1120px;margin:0 auto;padding:0.6rem 1.5rem;display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;font-size:0.82rem;}
+  .nav a,.nav input{background:#fff;border:1px solid var(--line);border-radius:8px;padding:0.35rem 0.85rem;color:#374151;font-weight:600;transition:all .15s;}
+  .nav a:hover{border-color:var(--accent);color:var(--accent);}
+  .nav .spacer{flex:1;}
+  .wrap{max-width:1120px;margin:0 auto;padding:1.4rem 1.5rem 3rem;}
+
+  .hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.7rem 1.9rem;box-shadow:0 1px 2px rgba(16,24,40,.05);}
+  .hero .kicker{display:inline-flex;align-items:center;gap:.4rem;font-size:0.72rem;font-weight:800;letter-spacing:.08em;color:#fff;background:var(--accent);padding:0.24rem 0.65rem;border-radius:6px;margin-bottom:0.9rem;}
+  .hero h2{font-size:1.75rem;line-height:1.25;font-weight:800;letter-spacing:-0.015em;}
+  .hero .trans{margin-top:0.5rem;}
+  .hero .head{margin-top:0.95rem;}
+
+  /* Sticky jump-tab bar */
+  .tabs{position:sticky;top:0;z-index:20;display:flex;gap:0.5rem;flex-wrap:wrap;background:var(--bg);padding:0.8rem 0 0.7rem;margin:0.8rem 0 0.2rem;border-bottom:1px solid var(--line);}
+  .tab{background:#fff;border:1px solid var(--line);border-radius:999px;padding:0.5rem 1.05rem;font-family:inherit;font-size:0.94rem;font-weight:700;color:#4b5563;cursor:pointer;display:flex;align-items:center;gap:0.5rem;transition:all .15s;}
+  .tab:hover{border-color:#c7cbd1;color:var(--ink);}
+  .tab .ic{font-size:1rem;}
+  .tab .n{font-size:0.72rem;font-weight:800;opacity:.65;font-variant-numeric:tabular-nums;}
+  .tab.active{color:#fff;border-color:transparent;box-shadow:0 2px 8px rgba(16,24,40,.12);}
+  .tab.active .n{opacity:.95;}
+  .tab[data-cat="ai"].active{background:#2563eb;}
+  .tab[data-cat="robotics"].active{background:#7c3aed;}
+  .tab[data-cat="application"].active{background:#0d9488;}
+
+  /* Stacked sections */
+  .section{scroll-margin-top:72px;margin-top:1.7rem;}
+  .sec-head{display:flex;align-items:center;gap:0.5rem;margin-bottom:0.95rem;font-size:1.18rem;font-weight:800;letter-spacing:-0.01em;}
+  .sec-head .bar{width:4px;height:1.2rem;border-radius:2px;flex:none;}
+  .sec-head .ic{font-size:1.15rem;}
+  .sec-head .n{margin-left:0.15rem;font-size:0.74rem;font-weight:800;color:var(--muted);background:#eceef1;border-radius:999px;padding:0.08rem 0.55rem;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;}
+
+  .item{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0.95rem 1.1rem;transition:border-color .15s,box-shadow .15s,transform .15s;}
+  .item:hover{border-color:#d3d6db;box-shadow:0 6px 18px rgba(16,24,40,.07);transform:translateY(-1px);}
+  .head{display:flex;align-items:center;gap:0.45rem;font-size:0.74rem;color:var(--muted);margin-bottom:0.5rem;}
+  .head .cdot{width:7px;height:7px;border-radius:50%;flex:none;}
+  .head .src{font-weight:700;color:#4b5563;}
+  .head .sep{color:#cbd0d6;}
+  .head .time{color:#9aa1ab;font-variant-numeric:tabular-nums;}
+  .title{font-size:1.02rem;font-weight:680;line-height:1.42;color:var(--ink);display:block;}
+  .item:hover .title{color:var(--accent);}
+  .trans{display:block;margin-top:0.4rem;font-size:0.85rem;line-height:1.5;color:#8b9199;font-style:italic;}
+  .trans b{font-style:normal;font-weight:700;color:#9aa1ab;background:#f1f2f4;padding:0.02rem 0.4rem;border-radius:4px;margin-right:0.45rem;font-size:0.72rem;letter-spacing:.02em;}
+  .desc{margin-top:0.5rem;font-size:0.85rem;line-height:1.55;color:#565d68;}
+  .hero .desc{font-size:0.98rem;color:#3a4150;margin-top:0.65rem;}
+
+  footer{max-width:1120px;margin:0 auto;padding:1.5rem;text-align:center;color:#9aa1ab;font-size:0.78rem;border-top:1px solid var(--line);}
+  @media(max-width:760px){.grid{grid-template-columns:1fr;}.hero h2{font-size:1.35rem;}.wrap{padding:1rem;}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+  <a href="../index.html" class="brand"><span class="dot">●</span> AI &amp; 机器人日报</a>
+  <span class="masthead-meta">2026-12-03 · 每日精选 14 条</span>
+</div></div>
+<div class="nav">
+  <a href="../index.html">🏠 首页</a>
+  <a href="2026-12-02.html">← 前一天</a>
+  <a href="2026-12-04.html">后一天 →</a>
+  <span class="spacer"></span>
+  <input type="date" value="2026-12-03" onchange="if(this.value)window.location.href=this.value+'.html'">
+</div>
+<div class="wrap">
+  <div class="hero"><span class="kicker">🔥 今日头条</span><h2><a href="https://www.ithome.com/1/036/008.htm" target="_blank" rel="noopener">Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体</a></h2><p class="desc">Anthropic与亚马逊联合推出Claude Managed Agents，支持在AWS环境中运行自主AI智能体。</p><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-02</span></div></div>
+  <div class="tabs"><a class="tab active" data-cat="ai" href="#sec-ai"><span class="ic">🖥️</span>AI 人工智能<span class="n">7</span></a><a class="tab" data-cat="robotics" href="#sec-robotics"><span class="ic">🤖</span>机器人<span class="n">6</span></a></div>
+  <section class="section" id="sec-ai" data-cat="ai">
+      <div class="sec-head"><span class="bar" style="background:#2563eb"></span><span class="ic">🖥️</span>AI 人工智能<span class="n">7 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Kd2JpOWlrcklVX1NCMlh4ZkVBdGI2NGk5R1JjUE5KaVpZZXZURlZDM1dvcDAxZ3NXcGU5NklTRUxBWUpKT2p4WGNsamE?oc=5" target="_blank" rel="noopener">OpenAI CEO 奥尔特曼：下一代 AI 模型或将是人类接触过的“最聪明的事物”</a><p class="desc">OpenAI CEO 奥尔特曼预测下一代AI模型或成人类史上最聪明事物。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">智东西</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://zhidx.com/p/616108.html" target="_blank" rel="noopener">AWS连甩AI开发新品！几分钟把代码变应用，团队共享智能体记忆，神经符号AI揪出近800个Bug</a><p class="desc">AWS推出AI开发新品，实现代码快速变应用，团队共享智能体记忆，神经符号AI检测近800个Bug。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xWWNta2c3cFMzX0hmVlJPYjR3V29Ga2kzdkx6VEV4TXIwZ0RCZl9BLVg3NkhvcHlwT2hnU1ZnekRPbVlKZHVKNFJlNS1tRkZkaDBiWElqYVk?oc=5" target="_blank" rel="noopener">深圳华强：公司AI算力综合服务业务仍处发展初期阶段-36氪</a></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">虎嗅</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxcXFIZnBHaDhJQkhzaVl5T2w4aFZNektJVFpxMUNnaHpYc19nWHpkRVcxN0tJemhfZkNoMXdfQ2lzNjhTdmdjMGR1TEFaN1V5eWxN?oc=5" target="_blank" rel="noopener">亚马逊部署新版AI芯片以加快答案生成，与Cerebras竞争</a><p class="desc">亚马逊推出Trainium3SR芯片，加速AI答案生成，与Cerebras竞争。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">财联社</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE0ySVZPaEdYRk5hdS1XeDBrNm83SWNmbkJpRnV4VjRlSF93TURIdmlmaEw2QWtWTEF2RXhaWWFPZXhaM3hmLXpBQQ?oc=5" target="_blank" rel="noopener">AI算力需求持续驱动半导体产业链景气上行，半导体设备ETF易方达（159558）标的指数上涨2.5%</a><p class="desc">AI算力需求推动半导体设备ETF易方达（159558）标的指数上涨2.5%。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">与非网</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BbGNPeHMydEJzckZ2eFRMYVkweU1JNVdFSzQ1eXczY1JTZzNoYlJBLTlXQVFlTWpyQm5ZejNEVVJ4b1ZybFZJZ1hfdnRsN3lmN2g3Sk5hMA?oc=5" target="_blank" rel="noopener">238次测试，16次拒绝，Claude对国产AI芯片精准拦截！</a><p class="desc">Claude成功拦截16次国产AI芯片测试。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">金融界</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GNGRPZkhPaHMycEwyVDVWc2t0amhyNWxnMG5mbldYMEEyTE1kVnlwclplNENGU1U5SlRubWNDR2ppTVAzbWhQaV9UQnpmaDZrb1pJZ3dQSjhQbzE3LU9UYzJTWkdNQQ?oc=5" target="_blank" rel="noopener">一年狂“烧”450亿美元！OpenAI甩出安全大模型，与苹果的法律纠纷持续发酵</a><p class="desc">OpenAI投资450亿美元研发安全大模型，与苹果法律纠纷加剧。</p></div></div>
+    </section><section class="section" id="sec-robotics" data-cat="robotics">
+      <div class="sec-head"><span class="bar" style="background:#7c3aed"></span><span class="ic">🤖</span>机器人<span class="n">6 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">与非网</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uc1dMRkNuWVlqT1FYR00wVjk1Sng2UFNrRlkwNHM5UTlObTA5dEdyYk1GTzBEZTNFZ01EcC1KZFBBczRRYTRQeUVTcnFsb0VCNlZESjJZSQ?oc=5" target="_blank" rel="noopener">具身智能，需要一场怎样的黑客松？</a><p class="desc">具身智能安全验证需快速确认，确保用户身份。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">央广网</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wVnE2dHRTLWxNOXdiMVpkeVc2VFpzcE9YZjBsMUVOdDFybXFmem42aFFCS20tSnZrOUpLNGZnWTZ0OW1qNkdoTERvUW9iaEx1akQwd0I2TjFlR0V1aG9kUTUwdXk2c0k?oc=5" target="_blank" rel="noopener">高交会透视：三个维度看具身智能如何跨越“展台”走向“生产力”</a><p class="desc">具身智能在2026高交会上从展台走向生产力，应用场景丰富。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Robotics &amp; Automation News</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://roboticsandautomationnews.com/2026/12/02/front-office-automation-small-plumbing-company/107946/" target="_blank" rel="noopener">What Front-Office Automation Looks Like for a Small Plumbing Company</a><span class="trans"><b>中文翻译</b>小型管道公司的前台自动化是什么样子的</span><p class="desc">小型 plumbing 公司通过自动化优化前台工作流程，提高效率。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">PYMNTS</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnhsWUtEWFQyRVp0Q0JGNlhaVlgyTU9BanMwLV9PSHpSZVhtbHBwVXpPNkI5UmJvN0xZak9mNWxVLV9iNExFUVowOVJucnFabkVpQmVvQ29mWFRYMXR4QU1qaFFEbWlJZWdVc0pJLUY1bU9seUFyWVREZUUzNEFIRHVwX01QajZWdGVwWE1tbkxDMkJWWjZNSV9jaXhOdkVvM3ZiVTdiTGxaU042Yk5xa1MyN3hXdw?oc=5" target="_blank" rel="noopener">Robot Makers Find Their Next Payday in Their Own Software</a><span class="trans"><b>中文翻译</b>机器人制造商在自己的软件中寻找下一个发薪日</span><p class="desc">机器人制造商通过自研软件寻求新的收入来源。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">AZoRobotics</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oSlo4Ynk0eVdoWlctTkQ3S0wwdnJVTmVSOTQ3SzZUbFVwbldDcHpNZ2VvaUNETDZxMWo3RUw5MlF4VzdrY1ZvU0NaNkFPU3VoZEVERkE1NEZaUGpmVHNF?oc=5" target="_blank" rel="noopener">More Than Double the Output: PI USA Scales Up Precision Motion and Automation Manufacturing</a><span class="trans"><b>中文翻译</b>产量增加一倍以上：PI USA 扩大精密运动和自动化制造规模</span><p class="desc">PI USA扩大精密运动和自动化制造规模，产量翻倍。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Retail Tech Innovation Hub</span><span class="sep">·</span><span class="time">2026-12-02</span></div><a class="title" href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX1lEU21ZX3BtRHdaclhvZEdWWmNuVUFVanFxdlB6b3IzeFVXUS1lSFpRMzJsc0sxMHRXcmNmNnZmaFNWZXVUd1BOM28weFJ1RG40bGpNWGJYOHZkcUhYWldNalp1RndVc0lxZGZia3VoXzFnejFVbnRSRlQ1VWJVSVQ5eHRab19mTnlDWjVqYk1WTkZacVRzM0JTcXJBUnRiLXJiVE5pdVJDTXlTQXRkekttTVoyY1hIV0JiQjhKMFMtV1RHUVlJazRIdk9lZl9TV0RkcnFLaGdTX1UzYk1lbGhR?oc=5" target="_blank" rel="noopener">John Lewis doubles down on AI and automation as it's named among RTIH Retailers of the Year series</a><span class="trans"><b>中文翻译</b>John Lewis 在人工智能和自动化领域加倍努力，入选 RTIH 年度零售商系列</span><p class="desc">John Lewis加大AI和自动化投入，获RTIH年度零售商系列奖项。</p></div></div>
+    </section>
+</div>
+<footer>数据来源：80+ 中英文科技与产业媒体（中文优先）· 自动生成于 2026/12/3 00:52:40（北京时间）</footer>
+<script>
+  (function(){
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+    var map = {}; tabs.forEach(function(t){ map[t.getAttribute('data-cat')] = t; });
+    var secs = Array.prototype.slice.call(document.querySelectorAll('.section'));
+    if(!secs.length || !('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var cat = en.target.getAttribute('data-cat');
+          tabs.forEach(function(x){ x.classList.remove('active'); });
+          if(map[cat]) map[cat].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-72px 0px -55% 0px', threshold: 0 });
+    secs.forEach(function(s){ obs.observe(s); });
+  })();
+</script>
+</body>
+</html>
