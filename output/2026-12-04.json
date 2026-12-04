@@ -1,17 +1,7 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T10:42:14.519Z",
+  "generatedAt": "2026-12-04T11:17:34.614Z",
   "items": [
-    {
-      "title": "云计算大厂物理AI布局公开！自研AI芯片被世界模型用上，超百万台机器人部署经验开放",
-      "link": "https://zhidx.com/p/617206.html",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-03T12:01:50.000Z",
-      "summary": "云计算巨头AWS公开物理AI布局，自研AI芯片Trainium应用于世界模型，百万台机器人部署经验开放。",
-      "summaryZh": ""
-    },
     {
       "title": "领跑大模型记忆赛道：MemoraX AI 郝建业谈落地瓶颈，斩获 36氪 WISE2026 双料大奖",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zOFdOQ2ZzdmJIZ1NOUlo2c21lNm1HMU5lYnhKelBuampSYjNvcTlzREEzSm5UZzdZeGVnMTVaVGlHM1E3dGZiazhEd0x3dw?oc=5",
@@ -22,42 +12,13 @@
       "summary": ""
     },
     {
-      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答Agent 落地生产的真问题",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51Q2dETzJxdjdFcDJsanFRVUt3a2tTbmdQM3R3RE96NnZIejdtMjZxOWN6eTA0ckNnT1p5QWNTLVp4d0xpZ0xEX1pzSnFUQQ?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-03T11:14:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "ChatGPT 调整外部链接打开方式引发乌龙，Statcounter AI 机器人市场流量统计出现大幅偏差",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4aGdQREFDWmpDZmh0N29tVWpPbTc5bE9LTTA4bWJwRFFIcmFJSlpSRlp6QU1YNHgwMFB6VTJDb2FPY014aS1xSjdBU3g?oc=5",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-04T01:29:49.000Z",
-      "summary": "Statcounter因ChatGPT调整链接方式导致AI机器人市场流量统计偏差。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AWS年终技术演讲炸场！自研AI芯片性能飙10倍，智能体重构云计算底座",
-      "link": "https://zhidx.com/p/617216.html",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-03T23:22:33.000Z",
-      "summary": "AWS发布Trainium4芯片，性能提升10倍，重构云计算底座。",
-      "summaryZh": ""
-    },
-    {
       "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
       "link": "https://www.qbitai.com/2026/12/514914.html",
       "source": "量子位",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-04T03:23:36.000Z",
-      "summary": "破壳机器人Poke-Aurora登顶Robocurve具身模型实测榜，展现零样本泛化能力。",
+      "summary": "破壳机器人Poke-Aurora成为首个登顶Robocurve实测榜单的中国具身模型。",
       "summaryZh": ""
     },
     {
@@ -81,13 +42,32 @@
       "summaryZh": ""
     },
     {
-      "title": "给工程机械设备“换脑”：三一集团向AI原生机器人公司转型",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zSE1ibm5vZ1dzWHNVb1FxVnZXNTlwbFdoMEhSN1I4VkU2bnBSQTNNZDZJdTBiQW9iNHlnQzVDYTRnYjAybFlOa1NHYWY?oc=5",
-      "source": "钛媒体",
+      "title": "DeepSeek跑上昇腾，国产算力替代还要闯几关？",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lQjFiQlBjaEQwd2VmUlo0Qk9qRmtuTUhZNmdJM2t4MjUzejJVMkw1MDRwWmZSUUNOZTdURjB6RW5GLU83R0sxRA?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-03T12:28:39.000Z",
+      "summary": "DeepSeek在昇腾平台上展示国产算力，替代进程面临挑战。",
+      "summaryZh": ""
+    },
+    {
+      "title": "狂叠近2000件衣服！华人博士造的机器人，这回真进家门干活了",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HdFI1a0k5S2tVMDMxaTRaYnlDQVZtdEFidVVuUDdCRW0weTF1VllGMHBBSk5QMnJxUjhrcHI5S3h3UE9QR2U5bg?oc=5",
+      "source": "智东西",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-03T10:45:00.000Z",
-      "summary": "三一集团转型AI原生机器人公司，推出无人装载机和智能矿卡。",
+      "pubDate": "2026-12-04T07:27:16.000Z",
+      "summary": "已经在20个家庭上岗了。"
+    },
+    {
+      "title": "消费级小型机器人卖爆了",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BeGFEU3pRT2tJbUR5dTNyaG9QTGhvcDJXdldBSndSM1VrNG44bjNjNUVLSmowdVBDRGFJcDV1Vml4TERRN2hka0hrQlItaWdqS253?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-03T17:58:34.000Z",
+      "summary": "消费级小型机器人销量激增，陪伴功能产品尤为受欢迎。",
       "summaryZh": ""
     },
     {
@@ -101,14 +81,22 @@
       "summaryZh": ""
     },
     {
+      "title": "港股AI算力硬件股跌幅扩大，长飞光纤光缆跌超12%",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wbEp6c1EwMmNMcWs1SGthbVR1VC1mdnFtWWxFdjh5bWdSZTNkWFFrMDQ5cm5BVjZzc0I3LTd6N3FSd2VkUFpLb2wtUHN5RlRvZmdmNkdfZjFVUQ?oc=5",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-04T05:39:00.000Z",
+      "summary": "App 12月4日，港股AI算力硬件股跌幅扩大，长飞光纤光缆(06869.HK)跌12.07%，建滔积层板(01888.HK)跌9.13%，建滔集团(00148.HK)跌7.99%。"
+    },
+    {
       "title": "“人工智能+自然资源”实施意见发布，明确两阶段目标",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mLTdId0RwRGR6elo4cWdzSHNER2xHTWJLekQ4RWFyTnBDUGwtX3I2eWNZSGpjcWF5dDhfX3MyN1pJSXVFbGx1anBtVWR5Vm1LOTlBaDhWVlA?oc=5",
       "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-04T09:17:22.000Z",
-      "summary": "《实施意见》发布，明确“人工智能+自然资源”两阶段目标。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "东莞制造的数字新基建：当“世界工厂”遇上AI大模型",
@@ -118,6 +106,26 @@
       "category": "ai",
       "pubDate": "2026-12-04T03:58:12.000Z",
       "summary": "东莞制造业拥抱AI大模型，推动全链路数据化转型。",
+      "summaryZh": ""
+    },
+    {
+      "title": "市场聚焦：化工、AI安全、华为算力三条主线并行 市场反弹动能依旧强劲？",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aMUZIV204b3h5ZDdySWc2S1JrT1lSenVwQnB2aUZEMnlWdmJjb21DZHpDNUhOYzFKMEJRcHZRcHB6LW9wVzNSNUZvRU80YWE3aVJ5Wg?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-03T17:27:22.000Z",
+      "summary": "化工、AI安全、华为算力成市场主线，反弹动能强劲。",
+      "summaryZh": ""
+    },
+    {
+      "title": "复旦大学附属中山医院联合讯飞医疗发布观心大模型2.0",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0td1ZqWFoycFJYd0dNNDFJeU91UTlqWW5mQ3ZVVldJZWVKbEFLQTZNWDB1QVFVd1RYaWhSQnMwa1l4eTBkTnJ0Sw?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-04T07:30:05.000Z",
+      "summary": "复旦大学中山医院与讯飞医疗发布观心大模型2.0，覆盖多场景应用。",
       "summaryZh": ""
     },
     {
@@ -141,44 +149,13 @@
       "summaryZh": ""
     },
     {
-      "title": "千问开源新一代大模型，AI算力硬件或迎产业新拐点",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGSlhzdXl4VjA0cTM2QTF2YlN5dHpNSTA1akNKUGhBRkxwbld4QkFkOUx1Mk1qTTFxRU1mS2Q1ZjZuQ01QcFh5Sm5JczQ1TmhEdHVBaFNBdkhOeDN5QlRhbmtqNjNOUQ?oc=5",
-      "source": "每日经济新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-04T06:24:00.000Z",
-      "summary": "千问开源新一代大模型，AI算力硬件产业迎来新拐点。",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-03T20:22:46.000Z",
-      "summary": "OpenAI因气候污染被提人权诉讼。",
-      "summaryZh": "",
-      "titleZh": "OpenAI 因其气候污染而遭到人权投诉"
-    },
-    {
-      "title": "盾安环境成立创新科技公司 含AI及机器人业务",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01OUZDM09VVEhxMTNHMHdHU2RFb0V1RktudDFLZ0RFWWpYR0owall0SFpTbDM4SGJlQkduQXNfUGVDV3ZnbGRJVlFCMzlhdVZx?oc=5",
-      "source": "凤凰财经",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-04T08:40:50.000Z",
-      "summary": "盾安环境成立创新科技公司，专注AI及机器人研发。",
-      "summaryZh": ""
-    },
-    {
       "title": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
       "link": "https://roboticsandautomationnews.com/2026/12/04/unbox-robotics-partners-with-budde-group-to-expand-warehouse-automation-in-europe/108031/",
       "source": "Robotics & Automation News",
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-04T00:08:32.000Z",
-      "summary": "印度Unbox Robotics与德国Budde Group合作，拓展欧洲仓储自动化业务。",
+      "summary": "Unbox Robotics与Budde Group合作拓展欧洲仓储自动化业务。",
       "summaryZh": "",
       "titleZh": "Unbox Robotics 与 Budde Group 合作扩大欧洲仓库自动化"
     },
@@ -189,18 +166,17 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-03T23:39:37.000Z",
-      "summary": "Asylon Robotics获美空军数百万美元合同，将Agility的Digit人形机器人集成到飞机检查系统中。",
-      "summaryZh": "",
+      "summary": "Asylon Robotics has been awarded a multi-million-dollar contract by the US Air Force to integrate Agility Robotics’ Digi…",
       "titleZh": "Asylon Robotics 赢得美国空军价值数百万美元的合同，将 Agility 的人形机器人集成到飞机检查中"
     },
     {
-      "title": "2026全球智能制造与电子产品博览会在澳门开幕",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONXdlLXRyTWFIdUhhaVFiRlpBeHRGVDFzWWpwRVNYZE05RUR3a0NYUnRELTFUS2NKeFRnVGlZc2hYVGFlZGoxcno4QWNDdWpxOFlSM252UGxfU1h5TlJfN1Awb3Vmdk0yb3BhNTRLeHEweklMeHpmSUgzUUk0amtlckl6RWE3dHM?oc=5",
-      "source": "新华网科技",
+      "title": "总投资约4亿，规划产能3万台套，又一机器人基地项目封顶",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VcGY2Zm9XaWdHbFhJdWFrWjA5Y1NIaHFUVXlQdzJFam9FaHVlQm5OQXZlZTBhWnlZbHpFM1RxYktGWVl4eWpIbFFlVjF2RUZhSlVmVHNfUQ?oc=5",
+      "source": "与非网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-03T12:53:13.000Z",
-      "summary": "2026全球智能制造与电子产品博览会在澳门开幕，聚焦产业交流合作。",
+      "pubDate": "2026-12-04T09:47:45.000Z",
+      "summary": "机器人基地项目总投资4亿，规划产能3万台套，已封顶。",
       "summaryZh": ""
     },
     {
@@ -237,13 +213,13 @@
       "titleZh": "Doc2DT：将机器人绘图转化为数字孪生的人工智能"
     },
     {
-      "title": "读懂中国・AI企业行：看天河如何布局具身智能赛道",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sNjBvanNGT3ZyeUdtb2VmMEJyS185MU5XSEV5eG5oWHlKbWJfS0kyNUpwUjJ4Q2hwWUxsbFI0eWhXSFotc21jYUhqR296dWxyUXhJZkFWRXhUYWZUcWtN?oc=5",
-      "source": "中国经济网",
+      "title": "从 Wafer Fab 到封装测试：IDM 工厂自动化物流体系的架构与实施（下篇）",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nMEgtcEhRT29hMzZHUmo0aV9VS3VUSkV5TFRrclU4elBnWFh5VnBaeDQ0Y3U1ajVEV25JYXNJX2JZMHItSkdHU2hEUzFyNlgxWC1sUXUyWQ?oc=5",
+      "source": "与非网",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-04T00:21:00.000Z",
-      "summary": "天河区加速布局具身智能赛道，出台多项政策支持产业发展。",
+      "category": "application",
+      "pubDate": "2026-12-04T06:15:09.000Z",
+      "summary": "IDM工厂自动化物流体系架构与实施技术探讨。",
       "summaryZh": ""
     }
   ]
