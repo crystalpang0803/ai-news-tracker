@@ -1,45 +1,84 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T01:09:44.298Z",
+  "generatedAt": "2026-12-04T04:46:33.770Z",
   "items": [
     {
-      "title": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力",
-      "link": "https://www.ithome.com/1/036/682.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-03T22:45:39.000Z",
-      "summary": "2026年Q3全球人形机器人出货量突破1.6万台，服务场景成核心增长动力。",
-      "summaryZh": ""
-    },
-    {
-      "title": "给工程机械设备“换脑”：三一集团向AI原生机器人公司转型",
-      "link": "https://www.tmtpost.com/8227288.html",
+      "title": "人形机器人，需要一道新的围栏",
+      "link": "https://www.tmtpost.com/8228220.html",
       "source": "钛媒体",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-03T10:45:54.000Z",
-      "summary": "三一集团转型AI原生机器人公司，推出无人装载机和智能矿卡。",
+      "pubDate": "2026-12-04T02:47:00.000Z",
+      "summary": "人形机器人安全成为关键，企业技术选择超出预期。",
       "summaryZh": ""
     },
     {
-      "title": "苹果 Apple Watch 新专利公布：利用长条形触控传感器取代数码表冠 / 侧边按键、集成 Touch ID 指纹功能",
-      "link": "https://www.ithome.com/1/036/708.htm",
+      "title": "马斯克：特斯拉 Optimus 人形机器人预计 2027 年 Q4 规模化生产",
+      "link": "https://www.ithome.com/1/036/794.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-04T00:07:04.000Z",
-      "summary": "苹果Apple Watch新专利显示，或将用长条形触控传感器取代数码表冠和侧边按键，并集成Touch ID指纹功能。",
+      "pubDate": "2026-12-04T02:27:40.000Z",
+      "summary": "特斯拉CEO马斯克预计2027年Q4开始规模化生产人形机器人Optimus。",
       "summaryZh": ""
     },
     {
-      "title": "DeepSeek改写规则详解：并非所有AI大模型都适合开源",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40VnlwYURiU1JtYXVZdXRYWTdEWDZRTUlzeXZneVV3dXBJU0stTDJnWHI1ZUpJb0pCOHUtMm9pYlFKZnM2T0k3S2ZoeGdhaVBhLVNz?oc=5",
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答Agent 落地生产的真问题",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51Q2dETzJxdjdFcDJsanFRVUt3a2tTbmdQM3R3RE96NnZIejdtMjZxOWN6eTA0ckNnT1p5QWNTLVp4d0xpZ0xEX1pzSnFUQQ?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-03T07:51:00.000Z",
-      "summary": "DeepSeek发布AI模型风险管理政策，对开源模型设三道安全红线。",
+      "pubDate": "2026-12-03T11:14:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "AWS年终技术演讲炸场！自研AI芯片性能飙10倍，智能体重构云计算底座",
+      "link": "https://zhidx.com/p/617216.html",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-03T23:22:33.000Z",
+      "summary": "AWS发布Trainium4芯片，性能提升10倍，重构云计算底座。",
+      "summaryZh": ""
+    },
+    {
+      "title": "央行发文完善AI融资支持体系，算力硬件方向活跃，创业板人工智能ETF招商(159243)标的指数涨超2%",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FNnFTTHZ1UTFBYkF0UGhVQ3plVmVfQ1c0cXZmNk1GM2NpY1Y3aGotVVBMbGdodHFCWnNLcTZFcV9hT0I0RHBHUUJCbXFFS1VnbnRuN1A0cGw?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-04T02:39:58.000Z",
+      "summary": "央行发布AI融资支持政策，算力硬件领域活跃，创业板人工智能ETF涨超2%。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Momenta 拿下长沙市自动驾驶汽车测试号牌，可在当地开展路测",
+      "link": "https://www.ithome.com/1/036/849.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-04T03:33:11.000Z",
+      "summary": "Momenta获长沙市自动驾驶汽车测试号牌，可在当地开展路测。",
+      "summaryZh": ""
+    },
+    {
+      "title": "算力围城里的极限工程：MiniMax把2.74万亿参数搬上了昇腾",
+      "link": "https://www.tmtpost.com/8228490.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-04T03:21:43.000Z",
+      "summary": "MiniMax将2.74万亿参数模型部署于昇腾950DT，实现高效推理。",
+      "summaryZh": ""
+    },
+    {
+      "title": "南方基金旗下创业板人工智能ETF南方(159382)标的指数向上拉升涨近3%，国产算力适配持续突破",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UREs3dTZndHYtcDY3N0hmRUUwemo2WFhCSk5FNGlKaUZHYnVsUFBWYnkxRXFBRi1lTHdBSFJNVFJsU3VESjNuUXMwT1JJZW4wUXFYaFJ6T0Y?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-04T01:46:00.000Z",
+      "summary": "南方基金创业板人工智能ETF指数上涨近3%，国产算力适配技术取得突破。",
       "summaryZh": ""
     },
     {
@@ -49,18 +88,25 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-03T12:28:39.000Z",
-      "summary": "DeepSeek在昇腾平台上实现开源，国产算力替代面临挑战。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
-      "title": "消费级小型机器人卖爆了，6月以来AI陪伴机器人销量同比增长超五成",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qUTBqb1M4c21ZWmNTRS1COHlPb2h6S0tfNU9NYlZRZElpWUgzWlZtRERPaUVlenE3U0poM2JhVFJ0UWhDX1l2QUlBRVZJU1FlMWQyMnc3T0o?oc=5",
-      "source": "界面新闻",
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UOWxZOXZ5VHNkcVhRc0szeXNiOGNVMWlkZTRoSUx6VFdSWnFISktjdnpMVHZ4bVh6NXpoQUxTVGR5LTdHaG1JaGowUklBN3YyRDRCaw?oc=5",
+      "source": "量子位",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-03T14:50:14.000Z",
-      "summary": "6月来AI陪伴机器人销量同比增长超五成。",
-      "summaryZh": ""
+      "pubDate": "2026-12-04T03:23:36.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Anthropic上市建立大模型估值锚，OpenAI 200亿美元融资受阻",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2TXJ5TEJJVU1QYS1iSktCSC1wYkZQZmtLWWJwckpfQ1k5OGl5VXQ2bmNaSEctV2lsbklfd2dPNUxUQmw3OFlHT3FvaWRCdEZJWGx2Yg?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-03T11:11:30.000Z",
+      "summary": ""
     },
     {
       "title": "市场聚焦：化工、AI安全、华为算力三条主线并行 市场反弹动能依旧强劲？",
@@ -69,8 +115,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-03T17:27:22.000Z",
-      "summary": "化工、AI安全、华为算力成市场主线，市场反弹动能强劲。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "特殊教育大模型首次亮相 个性化教学更精准",
@@ -79,8 +124,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-03T05:29:05.000Z",
-      "summary": "特殊教育大模型亮相，助力个性化教学精准化。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "王兴兴最新判断：家庭机器人是下一站，模型泛化、算力与数据是关键卡点",
@@ -93,55 +137,13 @@
       "summaryZh": ""
     },
     {
-      "title": "AI算力需求放量叠加端侧AI应用落地，芯片ETF易方达（516350）全链条景气改善逻辑强化-ETF火线",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kaGFCendMVWFwVlhGbFlQanlxRnR1U3huUThQX2tFN2NUeTdkM0k2b1ZiS3lGVXNSbFZZOEswWUhaWGhOVXdobFdCUl9tbEVMczc2eklOVFpNdzdKbEJURUQ0VFZFbF9vbC0zR1R3d1o?oc=5",
-      "source": "金融界",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-03T01:43:27.000Z",
-      "summary": "AI算力需求增长推动芯片ETF易方达（516350）景气提升。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI产业加速落地，科创创业人工智能ETF工银（588430）一键布局双创板块AI核心资产",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVFSMFdKb2hpQTR4YUdRd3JOd1RldHlEMDBMU3otbHRPVENzS3U0M2x1b1pyVHhINU94Y01FRTdfN3Z1S2x1c01sSEFhN1VzVTVQcTdTbUw3Q0pBMExmSHc4ak53c1VLVG1HMUhrMUZ3c0FURjJSdXNqMlFTaG41U2piWVlQdTVsYVdWSlY3QQ?oc=5",
-      "source": "21财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-03T02:12:00.000Z",
-      "summary": "科创创业人工智能ETF工银（588430）聚焦AI核心资产，助力投资者把握AI时代投资机遇。",
-      "summaryZh": ""
-    },
-    {
-      "title": "深度动力秦岳：持续推动“人工智能+新能源”落地",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYW83dE4zM3NMcDhkZHM5VmJnZ2ZrNGo5YV9MbVltanZUM053QXNHZUx0SEp5RmVSRTVQQlVoRVJQUDltcEFqenJoU0dXTXpyY0Z6dUMtR2c5S1NHTEE0WGJzbjdKMEpwZkpNNzBraGEwaW1RVm04cnI2UXB6VnRjOUhsUQ?oc=5",
-      "source": "新华社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-03T10:15:50.000Z",
-      "summary": "深度动力秦岳强调推动“人工智能+新能源”落地，构建新型能源系统。",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-03T20:22:46.000Z",
-      "summary": "OpenAI因气候污染被提人权诉讼。",
-      "summaryZh": "",
-      "titleZh": "OpenAI 因其气候污染而遭到人权投诉"
-    },
-    {
-      "title": "闫俊杰、杨植麟杀入具身智能，开始招兵买马！",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QZDIyUzZ1a1VBWWIwUDNicmdRS2pfMnFNS2o5blFnUEJtU3J4dTVEMVM3RXg2Y3VfY08xWHZjSmloOU5SZkFjSw?oc=5",
-      "source": "智东西",
+      "title": "汤姆猫AI抱抱等产品在产品形态、功能定位上，和具身智能机器人存在较大差异",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xbHpkY2FWLXhxT3lXX3ZxcWM1ZEQ1R2JIWUlDOFM3LVByLVVwU0JtQXVGaS01ZlBGQ040dXl4N0plWklMYlpkcFd3RTNiLVgwNUdGeGcwMk9jN21yaEk3UWlLOW9ubUJY?oc=5",
+      "source": "同花顺财经",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-03T09:00:51.000Z",
-      "summary": "闫俊杰、杨植麟加入具身智能领域，启动人才招聘。",
-      "summaryZh": ""
+      "pubDate": "2026-12-03T13:55:07.000Z",
+      "summary": ""
     },
     {
       "title": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
@@ -166,22 +168,12 @@
       "titleZh": "Asylon Robotics 赢得美国空军价值数百万美元的合同，将 Agility 的人形机器人集成到飞机检查中"
     },
     {
-      "title": "“别把AI当人”：微软AI负责人称聊天机器人没有意识",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SQ0VOY2JrNjNsMU1PaERxY2lIRkhNWTloenJmWllELS13akdsNkQ3bHdrWm5zQjRtMHBfUFRJMXMxM0dsNVVKQ0VPT3YtNk5CbGtDc3hn?oc=5",
-      "source": "腾讯新闻",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-03T04:00:19.000Z",
-      "summary": "微软AI负责人称聊天机器人不具备意识，只是模仿人类语言与情感表达。",
-      "summaryZh": ""
-    },
-    {
       "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
       "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
       "source": "CNBC Tech",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-04T00:16:13.000Z",
+      "pubDate": "2026-12-04T02:13:48.000Z",
       "summary": "机器人初创公司Foundation CEO因460万美元贷款纠纷解雇联合创始人Mike LeBlanc。",
       "summaryZh": "",
       "titleZh": "机器人初创公司 Foundation 首席执行官在 460 万美元贷款纠纷后解雇了联合创始人 Mike LeBlanc"
@@ -193,7 +185,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-03T17:00:01.000Z",
-      "summary": "全球亿万家族办公室在美国之外投资机器人初创企业。",
+      "summary": "全球富豪家族办公室在美国之外投资机器人初创企业。",
       "summaryZh": "",
       "titleZh": "亿万富翁家族办公室押注美国以外的机器人初创公司"
     },
@@ -204,9 +196,19 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-03T15:41:07.000Z",
-      "summary": "AI技术将机器人绘图转换为数字孪生体。",
+      "summary": "AI技术将机器人绘图转换为数字孪生。",
       "summaryZh": "",
       "titleZh": "Doc2DT：将机器人绘图转化为数字孪生的人工智能"
+    },
+    {
+      "title": "政产学研金齐聚广州天河 共探AI与具身智能高质量发展",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTm9NSlM1SUZ2aW9KWkVNZkdHMDNfSkNudDYxakpYcmFrLU9jam1yaHY5U1VNdEdqMF9sN1FGVGFxTXZ6OVVzV0FkbURiNk9JMnFSMkZIamNEVGwwLWtWY2xoV3lCYm1JOTVnOXk2aDgxNFhWQ0IxU2hOYVN0ekVqbHA1N2ZfNkhJMk1jUHF2dw?oc=5",
+      "source": "21财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-03T14:15:22.000Z",
+      "summary": "广州天河举办AI与具身智能交流活动，多领域专家共探产业发展新路径。",
+      "summaryZh": ""
     }
   ]
 }
