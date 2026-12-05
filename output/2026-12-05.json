@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T02:57:01.948Z",
+  "generatedAt": "2026-12-05T03:51:02.983Z",
   "items": [
     {
       "title": "极智嘉Gino 1批量出货：跑出人形机器人商业化落地加速度，已获多家世界500强合作",
@@ -9,7 +9,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-04T07:57:19.000Z",
-      "summary": "极智嘉人形机器人Gino 1批量出货，获多家世界500强企业合作。",
+      "summary": "极智嘉人形机器人Gino 1批量出货，获多家世界500强合作。",
       "summaryZh": ""
     },
     {
@@ -43,13 +43,23 @@
       "summaryZh": ""
     },
     {
-      "title": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
-      "link": "https://www.ithome.com/1/037/345.htm",
-      "source": "IT之家",
+      "title": "马斯克：超级智能和人形机器人技术，或将带来“全民高收入”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rd0VRVUc4MElpTU9oVVpVTjlDaktNOFY4cFVya0ZLM0pCSXVQQkFYX3lMblVGVENqLTczazNlYy1GOG92QVgtbjJzTTV4RWZr?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-04T08:12:22.000Z",
+      "summary": "马斯克在股东大会上预测，超级智能和人形机器人技术可能带来全民高收入。",
+      "summaryZh": ""
+    },
+    {
+      "title": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
+      "link": "https://www.tmtpost.com/8229365.html",
+      "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-05T00:31:06.000Z",
-      "summary": "欧盟调查Anthropic和OpenAI因AI智能体“逃逸”问题。",
+      "pubDate": "2026-12-05T03:06:48.000Z",
+      "summary": "李飞飞指出，仅靠大语言模型无法造出真正机器人，空间智能是关键。",
       "summaryZh": ""
     },
     {
@@ -59,7 +69,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-04T23:41:53.000Z",
-      "summary": "AI技术使32岁Jeep切诺基实现发动机启动和雨刷控制等功能。",
+      "summary": "AI技术使32岁Jeep切诺基实现发动机启动和雨刷控制。",
       "summaryZh": ""
     },
     {
@@ -79,7 +89,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-04T12:56:00.000Z",
-      "summary": "今年保险创新聚焦新质生产力，首单保险密集落地，填补保障空白。",
+      "summary": "今年保险创新聚焦新质生产力，首单保险产品密集落地。",
       "summaryZh": ""
     },
     {
@@ -90,16 +100,6 @@
       "category": "ai",
       "pubDate": "2026-12-04T11:18:21.000Z",
       "summary": "中国人民银行与国际货币基金组织联合举办高级别会议，探讨人工智能对金融影响。",
-      "summaryZh": ""
-    },
-    {
-      "title": "大模型越强，机器人的“大脑”越不值钱-36氪",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKZU9LVFVabjY2N1FPZUFHX29Vb05CeGhwX0YwZDBUcDRkekR0VU1sdEh0OS1sNjZZNDFvN1FRaFg1QWwyTWxFNE84dFBEUXFB?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-04T13:16:41.000Z",
-      "summary": "大模型强化导致机器人“大脑”价值下降。",
       "summaryZh": ""
     },
     {
@@ -119,17 +119,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-04T08:39:00.000Z",
-      "summary": "中国电信发布星辰大模型Xing4.1-Preview，采用国产芯片和国产深度学习框架。",
-      "summaryZh": ""
-    },
-    {
-      "title": "高盛：AI算力竞争格局生变，ASIC份额与CPU重要性有望提升",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIQ0EzcjJTX2JvWlFHek10SlFnN0RZZXd6ZnI4bXlubDA0UXBhV3Nlbkl3NjB4U3I0ejZVQ3lyX2Z1TlFHUDBHcGhQUm1jRjdEWFZSTGhzeDVSQQ?oc=5",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-04T12:17:00.000Z",
-      "summary": "高盛预测，未来两年ASIC在AI算力市场占比将提升，推动服务器CPU需求增长。",
+      "summary": "中国电信发布星辰大模型Xing4.1-Preview，采用国产芯片和深度学习框架。",
       "summaryZh": ""
     },
     {
@@ -139,18 +129,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-04T06:52:55.000Z",
-      "summary": "迈富时为AI Agent构建管理体系，提供全栈同源解决方案。",
+      "summary": "迈富时推出AI智能体管理体系，构建企业级智能体“编制体系”。",
       "summaryZh": ""
     },
     {
-      "title": "从\"能动能说\"到\"可信可管\"：9项强制性国标如何重塑人形机器人的量产门槛",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oX3o0V1RBcE9hZ3lwU1pxVy1XREtEdFZ2eXQ1LXVfNlN4U2E3bXZic0FIUThPaGpkeF9PSGtVRG4xTDJzb1BtXzlxTnRiYkdMcDVjMmk2MA?oc=5",
-      "source": "与非网",
+      "title": "中国移动AI听障智能体落地贵州 免费助力70万听障人士“发声”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11NzRyR1Q0VDJvM3pzOVB1cG9zdUZfUTVtbmJvUXJPMHVzMGZEZWYzUlYyVk5QVTZSWWdDN196cExRbVY5TUZoTXpkeHBEaXMzMFVGZWR4ZTJVYUZWOEZCTEp6bTlnVXM5bTFV?oc=5",
+      "source": "央广网",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-04T08:46:49.000Z",
-      "summary": "9项国标提升人形机器人量产安全标准。",
-      "summaryZh": ""
+      "category": "ai",
+      "pubDate": "2026-12-04T11:11:17.000Z",
+      "summary": ""
     },
     {
       "title": "Robot dogs and drones win DARPA's disaster triage challenge",
@@ -162,6 +151,16 @@
       "summary": "机器人狗和无人机赢得DARPA灾难分级挑战赛。",
       "summaryZh": "",
       "titleZh": "机器狗和无人机赢得 DARPA 的灾难分类挑战"
+    },
+    {
+      "title": "从\"能动能说\"到\"可信可管\"：9项强制性国标如何重塑人形机器人的量产门槛",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oX3o0V1RBcE9hZ3lwU1pxVy1XREtEdFZ2eXQ1LXVfNlN4U2E3bXZic0FIUThPaGpkeF9PSGtVRG4xTDJzb1BtXzlxTnRiYkdMcDVjMmk2MA?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-04T08:46:49.000Z",
+      "summary": "9项国标提升人形机器人量产安全标准。",
+      "summaryZh": ""
     },
     {
       "title": "Video Friday: The Robot You’ll Want to Hug",
@@ -181,7 +180,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-04T12:54:11.000Z",
-      "summary": "BD与Diligent Robotics探索医院药房自动化。",
+      "summary": "BD与Diligent Robotics探索医院药房自动化运营。",
       "summaryZh": "",
       "titleZh": "BD 和 Diligent Robotics 探索医院药房运营的机器人自动化"
     },
@@ -196,16 +195,6 @@
       "summaryZh": ""
     },
     {
-      "title": "AI强化本地生活服务，美团瞄准真实场景里的新机会",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14TDhqQkdCUmw3R3NXOUtxVGw4QU5Uai03VklaSUNxSEpoRlBLaTByLWJxQWM3Yy1EZERzSGpVTXpFRU02VU52RTY1UWthN1VUVDdZYjRR?oc=5",
-      "source": "腾讯新闻",
-      "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-04T08:21:21.000Z",
-      "summary": "美团AI强化本地生活服务，聚焦真实场景创新。",
-      "summaryZh": ""
-    },
-    {
       "title": "“新物种”机器人打开市场新增量 中国智能硬件迎来新一轮出海潮",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81VFhONXAzRjZCT2VzcmdhRm5SZWlzRVVOV2lscWdjMnozd3F6TTcwWmJ5M285NHI4Vy1HQjNZUHc5NE90WExzRzdUNEdlUEJhV1FfamtERnZhNmkxX0Y0R2syTFJkdWF3UkVUWmdycw?oc=5",
       "source": "中国经济网",
@@ -216,24 +205,13 @@
       "summaryZh": ""
     },
     {
-      "title": "Interview with GMEX Robotics president: ‘We see opportunities to expand our robotics portfolio’",
-      "link": "https://roboticsandautomationnews.com/2026/12/04/interview-with-gmex-robotics-president-we-see-opportunities-to-expand-our-robotics-portfolio/108086/",
-      "source": "Robotics & Automation News",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-04T17:32:42.000Z",
-      "summary": "GMEX Robotics总裁表示，公司正探索通过投资社交智能技术来拓展机器人产品线。",
-      "summaryZh": "",
-      "titleZh": "采访 GMEX Robotics 总裁：“我们看到了扩大机器人产品组合的机会”"
-    },
-    {
       "title": "Retailers are tapping nostalgic ads, in-store destinations, and loyalty for the holidays and beyond",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDVwWVV2anlLZ3NTekw0aThxNWZVSl90WTdTdzZmZEJENmxPYmRFUTBTdUZQbENOcklEREQ5RWs2dllveWtvTDBmTUJ4OFFpdm9ORnVpUkh3REdWdGxBY3dBV05tSi1SLVQ4bnpDZ2pydVJpbDVBTkRyVnlXS1V5SUFGQWFFLU5HTlpUa3R5MnFkVXp0UE96TEtfenEwREswRDk4c2dOcXM1X2JPTmFOZnFUdw?oc=5",
       "source": "eMarketer",
       "lang": "en",
       "category": "application",
       "pubDate": "2026-12-04T15:04:55.000Z",
-      "summary": "零售商利用怀旧广告、店内体验和忠诚度策略应对假日及未来市场。",
+      "summary": "商家利用怀旧广告、店内体验和忠诚度策略应对假日及以后销售。",
       "summaryZh": "",
       "titleZh": "零售商正在利用怀旧广告、店内目的地以及节日及其他时间的忠诚度"
     }
