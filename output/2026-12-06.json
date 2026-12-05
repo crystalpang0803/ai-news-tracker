@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T22:41:36.408Z",
+  "items": [
+    {
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "link": "https://www.qbitai.com/2026/12/515552.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-05T09:22:59.000Z",
+      "summary": "DeepSeek V4.1-Flash采用Loop Transformer循环Transformer，4张GPU实现8轮循环，全局KV占用降至1/36.8。",
+      "summaryZh": ""
+    },
+    {
+      "title": "大模型越强，机器人的“大脑”越不值钱",
+      "link": "https://www.tmtpost.com/8229539.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-05T08:01:34.000Z",
+      "summary": "大模型增强导致机器人“大脑”价值下降。",
+      "summaryZh": ""
+    },
+    {
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "link": "https://www.qbitai.com/2026/12/515507.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-05T09:05:18.000Z",
+      "summary": "OpenAI宣称通过AI模型证伪四维光滑庞加莱猜想。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-05T20:22:40.000Z",
+      "summary": "OpenAI和Anthropic表示新发现的密码学漏洞“不是立即威胁”。",
+      "summaryZh": "",
+      "titleZh": "OpenAI 和 Anthropic 表示新发现的加密漏洞“并不是直接威胁”"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-05T15:00:00.000Z",
+      "summary": "Odyssey CEO Oliver Cameron分享机器人训练方法。",
+      "summaryZh": "",
+      "titleZh": "与奥德赛首席执行官奥利弗·卡梅伦一起训练你的机器人"
+    }
+  ]
+}
