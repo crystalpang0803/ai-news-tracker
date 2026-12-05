@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T03:51:02.983Z",
+  "generatedAt": "2026-12-05T07:55:48.712Z",
   "items": [
     {
       "title": "极智嘉Gino 1批量出货：跑出人形机器人商业化落地加速度，已获多家世界500强合作",
@@ -23,13 +23,23 @@
       "summaryZh": ""
     },
     {
-      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-      "link": "https://www.qbitai.com/2026/12/514926.html",
-      "source": "量子位",
+      "title": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
+      "link": "https://www.ithome.com/1/037/448.htm",
+      "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-04T03:57:24.000Z",
-      "summary": "AICon北京2026聚焦AI应用落地，探讨Agent生产真问题。",
+      "pubDate": "2026-12-05T07:16:41.000Z",
+      "summary": "Anthropic称今年多数Claude模型训练算力低于10⁶ FLOPs，AI能力提升更依赖算法改进。",
+      "summaryZh": ""
+    },
+    {
+      "title": "火山引擎联网问答Agent教育行业版本将落地上纬新材启元机器人",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11LW5saGFfX2dGXzZmWkNuR0NNbkpNTFl5UWpOa215OFBCNVZZOWNzLUlpS1hwQzdnY0lSUTFyV3NTT2ZDeXFaRDNfb0x2dzls?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-04T08:18:00.000Z",
+      "summary": "火山引擎教育行业版联网问答Agent将落地启元机器人。",
       "summaryZh": ""
     },
     {
@@ -43,43 +53,43 @@
       "summaryZh": ""
     },
     {
-      "title": "马斯克：超级智能和人形机器人技术，或将带来“全民高收入”",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rd0VRVUc4MElpTU9oVVpVTjlDaktNOFY4cFVya0ZLM0pCSXVQQkFYX3lMblVGVENqLTczazNlYy1GOG92QVgtbjJzTTV4RWZr?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-04T08:12:22.000Z",
-      "summary": "马斯克在股东大会上预测，超级智能和人形机器人技术可能带来全民高收入。",
-      "summaryZh": ""
-    },
-    {
       "title": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
       "link": "https://www.tmtpost.com/8229365.html",
       "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-05T03:06:48.000Z",
-      "summary": "李飞飞指出，仅靠大语言模型无法造出真正机器人，空间智能是关键。",
+      "summary": "李飞飞指出，仅依赖大语言模型无法制造出真正机器人。",
       "summaryZh": ""
     },
     {
-      "title": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷",
-      "link": "https://www.ithome.com/1/037/335.htm",
+      "title": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务",
+      "link": "https://www.ithome.com/1/037/444.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-04T23:41:53.000Z",
-      "summary": "AI技术使32岁Jeep切诺基实现发动机启动和雨刷控制。",
+      "pubDate": "2026-12-05T07:10:38.000Z",
+      "summary": "浙江省司法厅联合千问办公推出“法问”智能体，提供全场景AI法律服务。",
       "summaryZh": ""
     },
     {
-      "title": "从平台到终端，具身智能加速落地车载场景",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5MnNSZWhkTEx2YU5uQVpQTThRRU4zbHpPUU91LWhnVmswdkdQSjMzc2ZpRDU5Sm9reDJVYVJHOXhhWEZGUWUwNU9ia0ZFZHo3by1pOGR2U00yUEpNUlp0aA?oc=5",
-      "source": "光明网",
+      "title": "从大模型到AIKC：零点有数完成昇腾算力底座本地化部署，落地多场景应用",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41TmQ4Q0JIcnVWQkpOV0xwZjZkT2M3ei1WaEFYRS1sQTVBWXJ6QXBnUHBzUnFfdFlLLUR0YmZ1Rkg2cHZ3eG5sV3Myd0FJUTZG?oc=5",
+      "source": "凤凰财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-04T09:12:51.000Z",
+      "summary": "零点有数完成昇腾算力底座本地化部署，AIKC应用落地多场景。",
+      "summaryZh": ""
+    },
+    {
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RNFVwNlYyNXQ3REdULWx3Wm1EMFN5VDJFOGFOWXh2eWZBTHhOYXhmVGpBc1M4OW5XcVdPY0tTRHJ0WElBakVRa0YtczBqRGpINS1fdQ?oc=5",
+      "source": "量子位",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-04T06:01:59.000Z",
-      "summary": "具身智能技术加速应用于车载场景，推动产业智能化转型。",
+      "pubDate": "2026-12-05T05:13:53.000Z",
+      "summary": "逐际动力提出机器人净值概念，强调技能多样性与自主性提升机器人价值。",
       "summaryZh": ""
     },
     {
@@ -89,47 +99,35 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-04T12:56:00.000Z",
-      "summary": "今年保险创新聚焦新质生产力，首单保险产品密集落地。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
-      "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议-36氪",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KQlctUS03NF9MZzh2SENlVlB5TlNsckFVbXl1Sl92SG1OdXYteklxM29mbDhUZm5TMDg2ZGF0WGtQZUh6bmkxeTQxYjhKN3F1NVZkYkRBUjRYZ3V2ZlE?oc=5",
+      "title": "中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82eFp1Y3dENmN1aG1ET0tmcDY0Nm9lSTNyUHlaeHk5dG55SHdBa1dxb3BvY0F2WDJxdmVBOHVTd3pLQnF5cXFtQ2IzNmhQRWd5bkVSWEZhZ2M0dms?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-04T11:18:21.000Z",
-      "summary": "中国人民银行与国际货币基金组织联合举办高级别会议，探讨人工智能对金融影响。",
-      "summaryZh": ""
+      "pubDate": "2026-12-04T18:02:43.000Z",
+      "summary": ""
     },
     {
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-      "link": "https://www.qbitai.com/2026/12/515018.html",
+      "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MYXBtcmFkODFpNkFnZl8tMlVPNHk3R19zb0RJZGd2cFEta1gtaVRkaGRXeXhwRF8weVE1YzdwTEpTYTNBS2MzMlhsaWxEZ2puX3U4Ug?oc=5",
       "source": "量子位",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-04T06:37:47.000Z",
-      "summary": "OpenAI与SpaceX和解，Grok Build恢复使用全系GPT-6模型。",
+      "pubDate": "2026-12-04T08:56:51.000Z",
+      "summary": "MiniMax M4开源旗舰模型硬刚硅谷，展现国产AI模型强大实力。",
       "summaryZh": ""
     },
     {
-      "title": "中国电信发布星辰大模型Xing4.1-Preview",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFdG1jREI0RWd2NnF0Q0NJU0piRTVvVEtKakgtaWpNWVJ1WTRySERzbXdZTjhUZ0dTeTU4T3ppWDcydl9OQWhpTTZ3cEI5bjNLdmhhZ2VDbWlNQQ?oc=5",
+      "title": "OpenAI被困在增长里",
+      "link": "https://www.tmtpost.com/8230054.html",
       "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-04T08:39:00.000Z",
-      "summary": "中国电信发布星辰大模型Xing4.1-Preview，采用国产芯片和深度学习框架。",
-      "summaryZh": ""
-    },
-    {
-      "title": "当公司里的AI Agent越来越多，迈富时给它们建一套“编制体系”",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWZzdJLUttQlppOWlJbVhPX0xydmExTXRBcEh3X25pZ21mdjVnS1dZcEh5eWtUS190eVB4S29XUFl3bzluWmE1c1AzU2tFZGd6eDJRMTA5Vlc?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-04T06:52:55.000Z",
-      "summary": "迈富时推出AI智能体管理体系，构建企业级智能体“编制体系”。",
+      "pubDate": "2026-12-05T07:14:20.000Z",
+      "summary": "OpenAI面临增长困境，新模型未带来预期营收增长。",
       "summaryZh": ""
     },
     {
@@ -140,6 +138,16 @@
       "category": "ai",
       "pubDate": "2026-12-04T11:11:17.000Z",
       "summary": ""
+    },
+    {
+      "title": "从\"能动能说\"到\"可信可管\"：9项强制性国标如何重塑人形机器人的量产门槛",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oX3o0V1RBcE9hZ3lwU1pxVy1XREtEdFZ2eXQ1LXVfNlN4U2E3bXZic0FIUThPaGpkeF9PSGtVRG4xTDJzb1BtXzlxTnRiYkdMcDVjMmk2MA?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-04T08:46:49.000Z",
+      "summary": "9项国标提升人形机器人量产安全标准。",
+      "summaryZh": ""
     },
     {
       "title": "Robot dogs and drones win DARPA's disaster triage challenge",
@@ -153,23 +161,13 @@
       "titleZh": "机器狗和无人机赢得 DARPA 的灾难分类挑战"
     },
     {
-      "title": "从\"能动能说\"到\"可信可管\"：9项强制性国标如何重塑人形机器人的量产门槛",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oX3o0V1RBcE9hZ3lwU1pxVy1XREtEdFZ2eXQ1LXVfNlN4U2E3bXZic0FIUThPaGpkeF9PSGtVRG4xTDJzb1BtXzlxTnRiYkdMcDVjMmk2MA?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-04T08:46:49.000Z",
-      "summary": "9项国标提升人形机器人量产安全标准。",
-      "summaryZh": ""
-    },
-    {
       "title": "Video Friday: The Robot You’ll Want to Hug",
       "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
       "source": "IEEE Spectrum Robotics",
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-04T17:00:01.000Z",
-      "summary": "IEEE Spectrum发布视频，展示多种机器人设计。",
+      "summary": "IEEE Spectrum发布视频：人形机器人Raven备受关注。",
       "summaryZh": "",
       "titleZh": "周五视频：你想要拥抱的机器人"
     },
@@ -180,7 +178,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-04T12:54:11.000Z",
-      "summary": "BD与Diligent Robotics探索医院药房自动化运营。",
+      "summary": "BD与Diligent Robotics探索医院药房自动化。",
       "summaryZh": "",
       "titleZh": "BD 和 Diligent Robotics 探索医院药房运营的机器人自动化"
     },
@@ -191,18 +189,27 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-04T08:12:16.000Z",
-      "summary": "机器人关节量产验证助力企业市值增长。",
+      "summary": "机器人关节量产验证通过，推动相关企业市值增长。",
       "summaryZh": ""
     },
     {
-      "title": "“新物种”机器人打开市场新增量 中国智能硬件迎来新一轮出海潮",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81VFhONXAzRjZCT2VzcmdhRm5SZWlzRVVOV2lscWdjMnozd3F6TTcwWmJ5M285NHI4Vy1HQjNZUHc5NE90WExzRzdUNEdlUEJhV1FfamtERnZhNmkxX0Y0R2syTFJkdWF3UkVUWmdycw?oc=5",
+      "title": "忠阳车评智能辅助驾驶不是自动驾驶",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xREpTWFR3YW1aa2UwZzhJTkRRdnJhcllvV01ocG4walZVNVBsaVdmSjl4bmZxOFl6OS13b1h4N205WVBka1lZUm1yVzdDVnFwY0oxc2huR3F4NXY2b013?oc=5",
       "source": "中国经济网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-04T05:07:00.000Z",
-      "summary": "中国智能硬件借助“新物种”机器人，加速拓展海外市场。",
+      "pubDate": "2026-12-04T22:31:00.000Z",
+      "summary": "智能辅助驾驶系统非自动驾驶，需驾驶员全程监管。",
       "summaryZh": ""
+    },
+    {
+      "title": "马斯克：我不知道目前除了中国以外，有哪家公司能把机器人量产规模做上去，中国非常了不起",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqZVhLZkdRWUZ1UV94NjNFazdyaGtiU2x3ZHhzYXlqYnp2SmZndmZTdVpXZlUzVGtwdExGeG0wMkZBY2lGZnA1RW43dU5xbUVPTksycEdoQ2xzLUpXcC12V0JOTms?oc=5",
+      "source": "新京报",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-05T05:17:00.000Z",
+      "summary": ""
     },
     {
       "title": "Retailers are tapping nostalgic ads, in-store destinations, and loyalty for the holidays and beyond",
@@ -211,7 +218,7 @@
       "lang": "en",
       "category": "application",
       "pubDate": "2026-12-04T15:04:55.000Z",
-      "summary": "商家利用怀旧广告、店内体验和忠诚度策略应对假日及以后销售。",
+      "summary": "零售商利用怀旧广告、店内体验和忠诚度策略应对假日及未来销售。",
       "summaryZh": "",
       "titleZh": "零售商正在利用怀旧广告、店内目的地以及节日及其他时间的忠诚度"
     }
