@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T02:41:19.149Z",
+  "generatedAt": "2026-12-07T03:49:16.461Z",
   "items": [
     {
       "title": "韩国首尔市长吴世勋到访深圳，考察亿航空中交通、小马智行自动驾驶、优必选人形机器人",
@@ -9,7 +9,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-07T01:30:10.000Z",
-      "summary": "首尔市长考察深圳未来产业项目，关注空中交通、自动驾驶和人形机器人。",
+      "summary": "韩国首尔市长考察深圳未来产业项目，包括空中交通、自动驾驶和人形机器人。",
       "summaryZh": ""
     },
     {
@@ -21,15 +21,6 @@
       "pubDate": "2026-12-07T02:00:39.000Z",
       "summary": "全球最高全尺寸双足人形机器人“鸿鹄贰号”发布，具备高精度触觉感知和重载作业能力。",
       "summaryZh": ""
-    },
-    {
-      "title": "DeepSeek、MiniMax、Kimi密集布局 大模型厂商为何集体盯上机器人赛道？",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SSnhEbU9LRkNQMzR1MFZkdWRvQi1aVzFUNEFYUHlodjl0QXgwYndCcVVEcnZ3ZXJJNnhMdVVXUk1RcG14amYxaURKakQ2RnljZDhz?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-06T09:17:00.000Z",
-      "summary": ""
     },
     {
       "title": "突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回",
@@ -47,8 +38,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-07T01:35:00.000Z",
-      "summary": "阿里开源Qwen4系列中小尺寸模型，AI人工智能ETF平安指数上涨。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "滴滴自动驾驶将获MUTUA战略投资，推进自动驾驶服务在欧洲落地",
@@ -57,7 +47,28 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-06T14:32:45.000Z",
-      "summary": ""
+      "summary": "滴滴自动驾驶获MUTUA战略投资，加速欧洲自动驾驶服务落地。",
+      "summaryZh": ""
+    },
+    {
+      "title": "腾讯云发布大模型服务平台 TokenHub关于按量计费结算时效由小时级提升至分钟级的通知",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FZ1VvaGtmQ2RBa0xGX09QYTFHV1NNYk0waXBLWHczRTJGNDhzVS0tZHBWZWY0ekM2UVYzb0M4SUliaVpRbVRsZmpSeG45Y1hzc0pGa3VienkzZw?oc=5",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-07T02:45:00.000Z",
+      "summary": "腾讯云TokenHub将按量计费结算时效提升至分钟级。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI算力长周期逻辑依然坚实，创业板算力ETF嘉实(158056)聚焦AI算力基础设施产业链",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tTG51anc3M1pfTktvR01OQUoybHEtdzRrRDZpZ294NVRFVVdVRldwSV9Ec052MjNWcEQxeThuOERqdDhwYXlHVGhOTW5tVXhlUENaZk1sZ3g?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-07T03:07:00.000Z",
+      "summary": "创业板算力ETF嘉实聚焦AI算力基础设施产业链，追踪指数表现。",
+      "summaryZh": ""
     },
     {
       "title": "人工智能列入全球主要央行观察清单 支持人工智能企业发展需构建多层次全周期融资体系",
@@ -66,7 +77,8 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-06T06:16:00.000Z",
-      "summary": ""
+      "summary": "全球主要央行将人工智能纳入观察，需构建全周期融资体系支持企业发展。",
+      "summaryZh": ""
     },
     {
       "title": "九部门部署 “人工智能+城市治理”行动 侨银股份“AI +城市服务” 加速落地",
@@ -76,26 +88,6 @@
       "category": "ai",
       "pubDate": "2026-12-07T01:45:12.000Z",
       "summary": "九部门联合部署“人工智能+城市治理”行动，侨银股份加速AI城市服务落地。",
-      "summaryZh": ""
-    },
-    {
-      "title": "国地中心江磊：人形机器人不是百米冲刺，而是为期60年的马拉松",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TQkdfakdYcHcyMHRNZUk2SnhQTGFfMzZLa0hjdlFway1KendMNkJpUnlKRnlCekxuTENEMTdfajNnb2ZGNVYzeHVxcVEyZUJNNjRsUTN4VzdTVjlVdUJ6cQ?oc=5",
-      "source": "澎湃新闻科技",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-06T23:11:00.000Z",
-      "summary": "江磊强调人形机器人发展是长期马拉松，非短期冲刺。",
-      "summaryZh": ""
-    },
-    {
-      "title": "壹评级：OpenAI增速换挡，AI商业化进入精耕期",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TMXU4RWxnNDlkNXJlWXBoZWdTbmNVaGVUWXU2ekRoMzJwYTdDOEw5REoxMnNoaHZWOWhTcmRvclJ5VG4zSXNiUGZIVVJ1a2RP?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-07T01:36:33.000Z",
-      "summary": "OpenAI增速放缓，AI商业化进入深耕期。",
       "summaryZh": ""
     },
     {
@@ -125,18 +117,8 @@
       "source": "21财经",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-06T12:30:56.000Z",
-      "summary": "国产算力、智能体与具身智能推动AI技术向物理世界延伸，产业链上下游商业逻辑转向务实。",
-      "summaryZh": ""
-    },
-    {
-      "title": "XINGLIGHT成兴光机器人全赛道光电器件选型方案",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iS0d2SncyZVREd3NIYzE3TFhlQ25rTVNyRVRZeXAzbF9udGlZZnhjUVZJWmxHOWh5dGhPN2RlWFROcnlUYzZPRkpIWTY0ZmxTRFhuVE9vcw?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-06T05:23:26.000Z",
-      "summary": "XINGLIGHT推出兴光机器人全赛道光电器件选型方案。",
+      "pubDate": "2026-12-06T12:30:00.000Z",
+      "summary": "国产算力、智能体与具身智能推动AI技术从数字走向物理世界，价值闭环逐步形成。",
       "summaryZh": ""
     },
     {
@@ -146,7 +128,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-06T04:44:30.000Z",
-      "summary": "实体AI陪伴人偶功能有限，不能替代真实人际关系。",
+      "summary": "实体AI陪伴人偶提供有限互动，非真人关系替代品。",
       "summaryZh": ""
     },
     {
@@ -165,18 +147,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-06T11:56:00.000Z",
-      "summary": "英伟达顶尖GPU租赁价格首次环比下跌，马斯克称算力市场分化并寻求外租推理算力。",
-      "summaryZh": ""
-    },
-    {
-      "title": "部分港股人工智能股走强，MINIMAX涨超5%",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vSEdwank3cnRsVnBKMVhPVmgwQUVINDZVQzUwSEpEZU9SV3dfd2RVTEthdF9zSEFMY0RpcDF1Q1RKS1BoeDlwbTBoaFFsdUNnb291bU1lSTVPQQ?oc=5",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-07T01:29:00.000Z",
-      "summary": "部分港股人工智能股上涨，MINIMAX涨超5%。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "从机器人到物理AI、磷化铟 上海沿浦逐层布局硬科技赛道、加码新增长曲线",
@@ -185,8 +156,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-07T01:11:08.000Z",
-      "summary": "上海沿浦布局机器人、UWB芯片、磷化铟等硬科技赛道，转型硬科技多赛道平台型公司。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "时隔三个月，王兴兴大幅提前机器人应用时间表：最快明年",
@@ -230,13 +200,13 @@
       "titleZh": "三菱电机将在亚洲市场推出楼宇机器人集成服务"
     },
     {
-      "title": "祝贺依顿电子AI及高性能计算PCB智能制造项目开工大吉！1、X-RAY钻靶机（招",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVERieWtUWUJzaXlMYW10Y1EtYXF1T1hSTFBwWWs0WWF3SDF5a1BsclJGNll0NFlvRG4zcTNDQWxLcDBSWjN6bmFheUlVQTZlZ3R1YmNQLTh5Zngta1ZrRHd3REZmdnB4UTZCMHNpcEtna05SQXpfN3p0dmNhcFVhODk2VktUZS1USXByTXFIWEZzYV9taDh2aUJTUzNETjg4d0RWLV9jdERXazZXRTJzc3Rad2J4cFlkc3RmNlZjbWRTanNNZFdoT3NxY3BFNUgyM2VaMkNLVDVFUmpyYWJiYmRvcHVpT2lnSVp5Ui1PYWZ2MzhTZ3lFMF9nVVFCTE9WUUE?oc=5",
-      "source": "东方财富网",
+      "title": "2027江苏省考笔试6日开考 考题涉AI漫画、无人机飞行等热点领域",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUWdIRkVGb25QeWlIRG1SdVJtUkVtM3NsenJqOFN0b3YtYzB0Z0JKN0J0TnJTT09nM0JNekstNzZqVWFENU9NZW94XzFmZU1QWW9XejhKOXp2Tm5GbWplMVlxNG9BWmF4d1hIZWZiWjdhc3Eycmc?oc=5",
+      "source": "新华社",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-06T10:14:00.000Z",
-      "summary": "依顿电子AI及高性能计算PCB智能制造项目开工，X-RAY钻靶机等设备招标启动。",
+      "pubDate": "2026-12-07T01:17:27.000Z",
+      "summary": "2027江苏省考笔试6日举行，考题涵盖AI漫画、无人机飞行等热点。",
       "summaryZh": ""
     }
   ]
