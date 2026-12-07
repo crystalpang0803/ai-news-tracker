@@ -1,26 +1,15 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T00:06:36.066Z",
+  "generatedAt": "2026-12-07T01:29:29.772Z",
   "items": [
     {
-      "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
-      "link": "https://www.ithome.com/1/037/777.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-06T13:57:48.000Z",
-      "summary": "小鹏预计2027年1月高阶通用人形机器人进入硬件量产阶段。",
-      "summaryZh": ""
-    },
-    {
-      "title": "突发！OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷",
-      "link": "https://zhidx.com/p/617698.html",
-      "source": "智东西",
+      "title": "突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxODI1WDRnZW95MmtGSFBTQ2djQ0h2MURqLWNSOWF3V1k3MFhkWDdVcXJuYnlueHJJQXBjdFF2X1RSd3hmbk1tSl8zVzUtQQ?oc=5",
+      "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-06T01:44:46.000Z",
-      "summary": "OpenAI和Anthropic发现AI模型中存在重大密码学缺陷。",
-      "summaryZh": ""
+      "pubDate": "2026-12-06T08:26:00.000Z",
+      "summary": ""
     },
     {
       "title": "华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview",
@@ -39,7 +28,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-06T09:58:29.000Z",
-      "summary": "摩尔线程交付20000卡全功能GPU产品，助力大模型训练。",
+      "summary": "摩尔线程交付20000卡全功能GPU产品，实现单体智算集群应用进展。",
+      "summaryZh": ""
+    },
+    {
+      "title": "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "link": "https://www.ithome.com/1/037/798.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-06T22:56:58.000Z",
+      "summary": "美国NSA拟限制AI密码学研究，谷歌等暂停相关项目。",
       "summaryZh": ""
     },
     {
@@ -63,25 +62,25 @@
       "summaryZh": ""
     },
     {
+      "title": "国地中心江磊：人形机器人不是百米冲刺，而是为期60年的马拉松",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TQkdfakdYcHcyMHRNZUk2SnhQTGFfMzZLa0hjdlFway1KendMNkJpUnlKRnlCekxuTENEMTdfajNnb2ZGNVYzeHVxcVEyZUJNNjRsUTN4VzdTVjlVdUJ6cQ?oc=5",
+      "source": "澎湃新闻科技",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-06T23:11:00.000Z",
+      "summary": "人形机器人发展需长期投入，非短期冲刺。",
+      "summaryZh": ""
+    },
+    {
       "title": "OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO",
       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/open-ai-wants-workers-focused-on-revenue-growth-ahead-of-ipo/",
       "source": "PYMNTS",
       "lang": "en",
       "category": "ai",
       "pubDate": "2026-12-06T22:18:27.000Z",
-      "summary": "OpenAI要求员工在IPO前专注于收入增长。",
+      "summary": "OpenAI希望员工在IPO前专注于收入增长。",
       "summaryZh": "",
       "titleZh": "OpenAI 希望员工在 IPO 之前专注于收入增长"
-    },
-    {
-      "title": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YU3lFWUFZVHk4SzZnSUd5SHRDZ0dmV1BZVEFobUIzUDBIQUJDeURESTdkR3F5S0RNdVFORzNha0pid2pYcmRRa0dlZWEyM1BpZGlyX0tTemhTaWFvY0x3RE1aVGFLdw?oc=5",
-      "source": "东方财富网",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-06T04:04:38.000Z",
-      "summary": "Anthropic与OpenAI将后量子密码迁移时间提前至2027年上半年。",
-      "summaryZh": ""
     },
     {
       "title": "AI走入物理世界：国产算力、智能体与具身智能如何完成价值闭环",
@@ -90,7 +89,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-06T12:30:00.000Z",
-      "summary": "AI技术从数字走向物理，国产算力、智能体与具身智能推动价值闭环形成。",
+      "summary": "国产算力、智能体与具身智能推动AI进入物理世界，价值闭环形成。",
       "summaryZh": ""
     },
     {
@@ -114,14 +113,33 @@
       "summaryZh": ""
     },
     {
-      "title": "智能辅助驾驶不是自动驾驶",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wV09IRTRqWGZUa1djbEtmcjRUTTRzczBnLUgwdUoxX2ZIRHJCVmtNQzdJcUN0RUdPM0dLU3NBMk9CYmhaMFVjRmxWYWx6Rzd1OHRxMjhiMEJUUFZvUEswZUxHWktJc0pNdUVJ?oc=5",
-      "source": "央广网",
+      "title": "13万买“机器人老公”只是段子！实体AI陪伴人偶到底能做到什么",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xVFpOUGNnYmpJVjRlWDR5UVJfX1FVMnNpQU1ZckZKeVV5dmVMYzFIcFR5aTVGUWk5dmJEYm9MbW5NZl91cGFfVjNDTUZfN3puWWZwYVp3?oc=5",
+      "source": "腾讯新闻",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-06T02:17:24.000Z",
-      "summary": "智能辅助驾驶系统L2级无法识别和应对复杂路况，导致事故发生。",
+      "pubDate": "2026-12-06T04:44:30.000Z",
+      "summary": "实体AI陪伴人偶功能有限，无法替代真实人际关系。",
       "summaryZh": ""
+    },
+    {
+      "title": "从机器人到物理AI、磷化铟 上海沿浦逐层布局硬科技赛道、加码新增长曲线",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LVU1WYWpnTkczLWdPZElvdFljUW5PM3lPbWI0U2s4T3ZveFhRYW9mNmxGZFpxY01Wa0c3UGhRVndCamNNWUNCODBTNmh4eDN2?oc=5",
+      "source": "凤凰财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-07T01:11:08.000Z",
+      "summary": "上海沿浦布局硬科技赛道，拓展机器人、UWB芯片和磷化铟业务。",
+      "summaryZh": ""
+    },
+    {
+      "title": "时隔三个月，王兴兴大幅提前机器人应用时间表：最快明年",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JUFhuZUNwcmZvdDVDNlItZVhidnNKMjBqaVVQUnRPa0RKTVk3WEtCRFBodThBLTJXczBBQ0xHUVhTd0xFZE1TNVVHaERabEtxSlkwcUVmOUJpcGtsVGJDdVhn?oc=5",
+      "source": "中国经营网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-06T22:29:00.000Z",
+      "summary": ""
     },
     {
       "title": "独家：搜狐推出AI助手“小狐”，能追上豆包、元宝、文心们吗？",
@@ -130,8 +148,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-06T21:48:19.000Z",
-      "summary": "搜狐发布AI助手“小狐”，挑战同类产品。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "英伟达B300与GB300租赁价格11月环比跌10%，马斯克称算力市场分化并寻求外租推理算力",
@@ -140,28 +157,8 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-06T11:56:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "公安部网安局：生成式人工智能安全，需要我们共同维护",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zSEtQcW5iVWJqbk1UVUZiMl93MjNYUG81STZQejl1UUlPeHdhTzl3WFJrTkdTcmNRckR3SEJ6UzBlanpIQm1Kc19HenZfbzY4cUJIS0FGREM?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-06T04:16:58.000Z",
-      "summary": "公安部网安局强调生成式人工智能安全需共同维护，提出加强监管与治理建议。",
+      "summary": "英伟达顶尖GPU租赁价格首次环比下跌，马斯克称算力市场分化，SpaceX寻求外租推理算力。",
       "summaryZh": ""
-    },
-    {
-      "title": "Robot Babies: Cute or Creepy?",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hYlNxdVlqeHo5MVdwcmYzUmItSEdEbHd1bG9SZEVKYk1mSHV3R2V0SmpCVmFndUV3bkdWWFdlbVBfa19SaGFZZEEwRFZVaUQ0cWFLWlpZM3hRREtRUHQweVNUU3VSVHhJc3hubjJfdjhsUQ?oc=5",
-      "source": "IEEE Spectrum Robotics",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-06T12:13:01.000Z",
-      "summary": "IEEE Spectrum探讨机器人婴儿的可爱与诡异之争。",
-      "summaryZh": "",
-      "titleZh": "机器人婴儿：可爱还是令人毛骨悚然？"
     },
     {
       "title": "Drone Uses Moth Antennae to Follow Scents",
@@ -170,7 +167,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-06T14:01:43.000Z",
-      "summary": "无人机采用蛾触角探测器追踪气味。",
+      "summary": "无人机采用蚕蛾天线追踪气味。",
       "summaryZh": "",
       "titleZh": "无人机使用飞蛾触角来追踪气味"
     },
@@ -202,9 +199,19 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-06T01:53:20.000Z",
-      "summary": "Pailton Engineering引入协作机器人和AI检测系统提升工厂自动化水平。",
+      "summary": "Pailton Engineering在英国工厂引入协作机器人和AI检测系统，以提升自动化和产品质量。",
       "summaryZh": "",
       "titleZh": "Pailton Engineering 通过协作机器人和人工智能检查系统扩展工厂自动化"
+    },
+    {
+      "title": "2027江苏省考笔试6日开考 考题涉AI漫画、无人机飞行等热点领域",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUWdIRkVGb25QeWlIRG1SdVJtUkVtM3NsenJqOFN0b3YtYzB0Z0JKN0J0TnJTT09nM0JNekstNzZqVWFENU9NZW94XzFmZU1QWW9XejhKOXp2Tm5GbWplMVlxNG9BWmF4d1hIZWZiWjdhc3Eycmc?oc=5",
+      "source": "新华社",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-07T01:17:27.000Z",
+      "summary": "2027江苏省考笔试6日举行，考题涵盖AI漫画、无人机飞行等热点。",
+      "summaryZh": ""
     }
   ]
 }
