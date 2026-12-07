@@ -1,25 +1,35 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T03:49:16.461Z",
+  "generatedAt": "2026-12-07T08:23:28.183Z",
   "items": [
     {
-      "title": "韩国首尔市长吴世勋到访深圳，考察亿航空中交通、小马智行自动驾驶、优必选人形机器人",
-      "link": "https://www.ithome.com/1/037/835.htm",
+      "title": "AI 大模型周榜：Gemini 4 Carbon High 居首，GLM 5.4 首登场",
+      "link": "https://www.ithome.com/1/038/082.htm",
       "source": "IT之家",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-07T01:30:10.000Z",
-      "summary": "韩国首尔市长考察深圳未来产业项目，包括空中交通、自动驾驶和人形机器人。",
+      "category": "ai",
+      "pubDate": "2026-12-07T08:01:24.000Z",
+      "summary": "Gemini 4 Carbon High蝉联AI大模型周榜榜首，GLM 5.4首登榜单。",
       "summaryZh": ""
     },
     {
-      "title": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
-      "link": "https://www.ithome.com/1/037/853.htm",
+      "title": "新一代机器人走进了果园",
+      "link": "https://www.tmtpost.com/8231053.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-07T05:16:12.000Z",
+      "summary": "新一代机器人开始挑战果园采摘工作。",
+      "summaryZh": ""
+    },
+    {
+      "title": "全新小米 AI 眼镜 Pro 登场：搭载 1/2.75″大底传感器、支持 4K 全场景录制，12 月 10 日发布",
+      "link": "https://www.ithome.com/1/037/950.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-07T02:00:39.000Z",
-      "summary": "全球最高全尺寸双足人形机器人“鸿鹄贰号”发布，具备高精度触觉感知和重载作业能力。",
+      "pubDate": "2026-12-07T06:07:42.000Z",
+      "summary": "小米AI眼镜Pro搭载大底传感器，支持4K录制，12月10日发布。",
       "summaryZh": ""
     },
     {
@@ -32,140 +42,103 @@
       "summary": ""
     },
     {
+      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+      "link": "https://www.qbitai.com/2026/12/515669.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-07T04:55:49.000Z",
+      "summary": "AI初创InfiX推出低成本开源大模型，降低企业拥有AI模型的门槛。",
+      "summaryZh": ""
+    },
+    {
+      "title": "迈向 Agentic CRM：大模型时代企业如何以 AI 原生重塑全价值链客户管理",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CRXBxVjNKalI0V0xFOVZmdU1qTTdWMk00Z0FQM0lHeFJGLUxPUE5MUVY4c1ptQ1dFbVdKb29jbXhTNk51dmN6TUo4UzEzNkxyazBVUFI5TVc?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-07T06:47:51.000Z",
+      "summary": "大模型时代企业通过AI原生技术重塑CRM，实现全价值链客户管理。",
+      "summaryZh": ""
+    },
+    {
       "title": "阿里开源Qwen4系列首款中小尺寸模型，AI人工智能ETF平安(512930)标的指数红盘向上",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RVGFqYnl0SnVIUkFTRE1YanJncWg0dWdpY1YzM2RaSG1SODlfanlOWnN1OFkyaTYwcTlqRUpWbTFhQ29xdmNVOWZVQV9vVWdGWUdDUDFncEQ?oc=5",
       "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-07T01:35:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "滴滴自动驾驶将获MUTUA战略投资，推进自动驾驶服务在欧洲落地",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yMjB1MmZmS292bDFnVWowVUQzcE1ZWVkxZ1dUN2liNXczb0JaaEZDMHVRU21YYWJ6TUxZcmdIUjE0VENiOG04ajAwUzhQWXZ2M00wa3JhUVRjNDY1OWpHaVFFSFlvc2g4WGlTYjIzZFI0clFB?oc=5",
-      "source": "金融界",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-06T14:32:45.000Z",
-      "summary": "滴滴自动驾驶获MUTUA战略投资，加速欧洲自动驾驶服务落地。",
+      "summary": "阿里开源Qwen4系列中小尺寸模型，AI人工智能ETF平安指数上涨。",
       "summaryZh": ""
     },
     {
-      "title": "腾讯云发布大模型服务平台 TokenHub关于按量计费结算时效由小时级提升至分钟级的通知",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FZ1VvaGtmQ2RBa0xGX09QYTFHV1NNYk0waXBLWHczRTJGNDhzVS0tZHBWZWY0ekM2UVYzb0M4SUliaVpRbVRsZmpSeG45Y1hzc0pGa3VienkzZw?oc=5",
+      "title": "中国大模型调用量连续32周霸榜，DeepSeek拿下两项第一",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Yc3BIbU55Yy1Mb1JaVzUtWDdMMXhwQ01FY0VMUURsSUZ2ZG9ScHRlTUlzWnVYNjNrNjh6VmlsOTlvcGszR3ExR212Qmduck85?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-07T04:41:25.000Z",
+      "summary": "DeepSeek在中国大模型调用量连续32周霸榜中，两款模型包揽前两名。",
+      "summaryZh": ""
+    },
+    {
+      "title": "万卡级集群持续落地，国产大模型训练算力提速",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hY09PdXRiQUxqbndXX05tU05CTjdIVmRKYW1jTHdfdVBGS1NKZkdJXzNmZDJ6WFlLNGhaMzVEd0ItX0NaMl85SnM3LVFtTHltODV1YVhB?oc=5",
+      "source": "腾讯新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-06T11:24:13.000Z",
+      "summary": "摩尔线程万卡级GPU集群落地，国产大模型训练算力提升。",
+      "summaryZh": ""
+    },
+    {
+      "title": "三家大模型公司抢做机器人的脑，但这个方向在降价",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14Y1RULWxvUjBjNDNWeHYyMngwOG94LVpyMXB1SEdqVXRWR2gwMDA5bjE1TF82VWZ5enhiZDJDSWxkSG5TUHlISmprY3JiZw?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-06T12:10:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sbmNsQTAwTU9HS01oVFNvN0s3VzdESTJuSFhhMHI5czhLRnNqX1M5Vks2MXZVNUEtbE1MbHhqcGVBSXZYV2I2Rm50WndtWFdNbVphXw?oc=5",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-07T07:47:59.000Z",
+      "summary": "无问芯穹在2026腾冲科学家论坛提出算力基础设施将向自进化发展。",
+      "summaryZh": ""
+    },
+    {
+      "title": "福布斯AI精英榜发布：年轻AI创业者聚焦算力、数据、企业软件、AI原生智能体和AI研发五大赛道",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94MEhpTWZTMWE5TG9vZnpYQTdOUnN5Ykd2VjN4YTEwOE5ZYklkaGt0WjVlYlF0ZVJUbTdtWWw2cFdaNTU1bmZXei13OWJuY2YwTjVJbQ?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-07T03:57:32.000Z",
+      "summary": "福布斯AI精英榜聚焦算力、数据、企业软件等五大赛道，年轻AI创业者专业化分工加速，部分公司估值达百亿美元。",
+      "summaryZh": ""
+    },
+    {
+      "title": "摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15VFcySmc5ajBvQm91b0VNNVFPdVV6UjFHUW43OENlWmVtUTlzb0ZucWd2MUk3Wk5Ea3lhaDk0WUNVSEFQUVRfb0Q2azJnLWRPWTRVS3U5N0E3UQ?oc=5",
       "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-07T02:45:00.000Z",
-      "summary": "腾讯云TokenHub将按量计费结算时效提升至分钟级。",
+      "pubDate": "2026-12-06T10:17:00.000Z",
+      "summary": "摩尔线程交付20000卡全功能GPU产品，用于大模型训练。",
       "summaryZh": ""
     },
     {
-      "title": "AI算力长周期逻辑依然坚实，创业板算力ETF嘉实(158056)聚焦AI算力基础设施产业链",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tTG51anc3M1pfTktvR01OQUoybHEtdzRrRDZpZ294NVRFVVdVRldwSV9Ec052MjNWcEQxeThuOERqdDhwYXlHVGhOTW5tVXhlUENaZk1sZ3g?oc=5",
-      "source": "界面新闻",
+      "title": "DeepSeek悄悄投了一家机器人新公司",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lMEF4TEw1dmp0OVIxYmhyYjJ4ZUl1Mm5jWVpBOGNtcDFUd2d6V2F4LUs0aXE3NmhGRFRJYXp5NUlXMnNac25TNw?oc=5",
+      "source": "智东西",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-07T03:07:00.000Z",
-      "summary": "创业板算力ETF嘉实聚焦AI算力基础设施产业链，追踪指数表现。",
+      "pubDate": "2026-12-07T04:37:56.000Z",
+      "summary": "DeepSeek投资机器人新公司温宇瓦力，持股1.25%。",
       "summaryZh": ""
-    },
-    {
-      "title": "人工智能列入全球主要央行观察清单 支持人工智能企业发展需构建多层次全周期融资体系",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sMkNDRHdLQnVqZ1hJaVJvSm9mT0RjT3F3UG1PRU5hZWNBMG9Kd3FmUlhwb3VQOFcwTGhYVDVwbFhCdkxkTlE?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-06T06:16:00.000Z",
-      "summary": "全球主要央行将人工智能纳入观察，需构建全周期融资体系支持企业发展。",
-      "summaryZh": ""
-    },
-    {
-      "title": "九部门部署 “人工智能+城市治理”行动 侨银股份“AI +城市服务” 加速落地",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCZVlweEhpbVFtRnNKNmFULXhua0pSVUE5WXhMMWZ0RDk1MWpSdEpNc3c0M3pEbVBMUFE2QTJDcEJtU3RDLVNyVkQ5TGM4RU9zMWdCZWtpMkRFRUItWW1iT1FR?oc=5",
-      "source": "同花顺财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-07T01:45:12.000Z",
-      "summary": "九部门联合部署“人工智能+城市治理”行动，侨银股份加速AI城市服务落地。",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/open-ai-wants-workers-focused-on-revenue-growth-ahead-of-ipo/",
-      "source": "PYMNTS",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-06T22:18:27.000Z",
-      "summary": "OpenAI要求员工在IPO前专注于收入增长。",
-      "summaryZh": "",
-      "titleZh": "OpenAI 希望员工在 IPO 之前专注于收入增长"
-    },
-    {
-      "title": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YU3lFWUFZVHk4SzZnSUd5SHRDZ0dmV1BZVEFobUIzUDBIQUJDeURESTdkR3F5S0RNdVFORzNha0pid2pYcmRRa0dlZWEyM1BpZGlyX0tTemhTaWFvY0x3RE1aVGFLdw?oc=5",
-      "source": "东方财富网",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-06T04:04:38.000Z",
-      "summary": "Anthropic与OpenAI将后量子密码迁移时间提前至2027年上半年。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI走入物理世界：国产算力、智能体与具身智能如何完成价值闭环",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS2VkS1NjQlRkUjZXa2hheTk2azBQZkF3OTJtLXlQVnM2MGFtZGJORGREdm11N2pXVlh0T0ptaTVOX0VBSzhNZldVWkhuMHJrV09ESFBYQkYtdWRndk5jV2xqRC1pZnd6b2I1YWNPMXdvQWwtTGVQVHN1UkJodGtEbDI2N01SdVhoRjFDNlM1bw?oc=5",
-      "source": "21财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-06T12:30:00.000Z",
-      "summary": "国产算力、智能体与具身智能推动AI技术从数字走向物理世界，价值闭环逐步形成。",
-      "summaryZh": ""
-    },
-    {
-      "title": "13万买“机器人老公”只是段子！实体AI陪伴人偶到底能做到什么",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xVFpOUGNnYmpJVjRlWDR5UVJfX1FVMnNpQU1ZckZKeVV5dmVMYzFIcFR5aTVGUWk5dmJEYm9MbW5NZl91cGFfVjNDTUZfN3puWWZwYVp3?oc=5",
-      "source": "腾讯新闻",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-06T04:44:30.000Z",
-      "summary": "实体AI陪伴人偶提供有限互动，非真人关系替代品。",
-      "summaryZh": ""
-    },
-    {
-      "title": "独家：搜狐推出AI助手“小狐”，能追上豆包、元宝、文心们吗？",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83clpmelI3SzNRd3FKeUVIVzR0YzBuYUZYc0kxZjl2andxVlluMUlYYTlnc2VlX3paTGRDN1d6ZTlxZ3RMeU5ORFQ3SzVuWjhiNk1QbGMtZWxWUWRJUFBrMlFB?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-06T21:48:19.000Z",
-      "summary": ""
-    },
-    {
-      "title": "英伟达B300与GB300租赁价格11月环比跌10%，马斯克称算力市场分化并寻求外租推理算力",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xWVhESXRCakY0Y3BMa2hrVTdUMkJHbEg0Wmp3Vk54eDhPVXY2dFctcWVZemtEZGR6SHhocHZxTGpoX0JOV0FaMFJVcHpsdnd2a2JYMWt5Y1poTEx2MFdZ?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-06T11:56:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "从机器人到物理AI、磷化铟 上海沿浦逐层布局硬科技赛道、加码新增长曲线",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LVU1WYWpnTkczLWdPZElvdFljUW5PM3lPbWI0U2s4T3ZveFhRYW9mNmxGZFpxY01Wa0c3UGhRVndCamNNWUNCODBTNmh4eDN2?oc=5",
-      "source": "凤凰财经",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-07T01:11:08.000Z",
-      "summary": ""
-    },
-    {
-      "title": "时隔三个月，王兴兴大幅提前机器人应用时间表：最快明年",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JUFhuZUNwcmZvdDVDNlItZVhidnNKMjBqaVVQUnRPa0RKTVk3WEtCRFBodThBLTJXczBBQ0xHUVhTd0xFZE1TNVVHaERabEtxSlkwcUVmOUJpcGtsVGJDdVhn?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-06T22:29:00.000Z",
-      "summary": ""
     },
     {
       "title": "Drone Uses Moth Antennae to Follow Scents",
@@ -184,7 +157,7 @@
       "source": "Reuters Technology",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-06T20:31:43.000Z",
+      "pubDate": "2026-12-07T03:43:30.000Z",
       "summary": "",
       "titleZh": "利雅得标志性的费沙利亚塔在胡塞武装袭击中被无人机击中"
     },
@@ -200,6 +173,16 @@
       "titleZh": "三菱电机将在亚洲市场推出楼宇机器人集成服务"
     },
     {
+      "title": "伊朗捕获一架MQM-170型无人机",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PMjgyQUNNSUF6Qk45U1N0d3UyeURXZVNjckNvU2FndmUzS0NVQU1DaC01amRwT0ZtcVJOTXNwSkM5WUxIRF9KRFlZOEkxdF9sUWdJU0daUmUxUXRuVnMwTWI2SV95aUhSUWdjTHQxbXgxa2VtRjAybw?oc=5",
+      "source": "央视网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-06T18:48:56.000Z",
+      "summary": "伊朗成功捕获一架MQM-170型无人机。",
+      "summaryZh": ""
+    },
+    {
       "title": "2027江苏省考笔试6日开考 考题涉AI漫画、无人机飞行等热点领域",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUWdIRkVGb25QeWlIRG1SdVJtUkVtM3NsenJqOFN0b3YtYzB0Z0JKN0J0TnJTT09nM0JNekstNzZqVWFENU9NZW94XzFmZU1QWW9XejhKOXp2Tm5GbWplMVlxNG9BWmF4d1hIZWZiWjdhc3Eycmc?oc=5",
       "source": "新华社",
@@ -207,6 +190,16 @@
       "category": "robotics",
       "pubDate": "2026-12-07T01:17:27.000Z",
       "summary": "2027江苏省考笔试6日举行，考题涵盖AI漫画、无人机飞行等热点。",
+      "summaryZh": ""
+    },
+    {
+      "title": "香港具身智能产业加速“进化升级”",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hd090QjBmVWFyd3g2RC1WQUFGQUM4X19ZUHAtQ3VHZmpqaGNOSkFDaF9RZFRiYjFzaGpjZWpHbmtfUW9vZmlMMXpfMVl4TjZEYWxLeEhfNDJUSl9ZZW5RQ0xneDBFRHZyUVduUjlUV2JwZw?oc=5",
+      "source": "中国经济网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-07T02:27:00.000Z",
+      "summary": "香港加速推进具身智能产业技术研发与应用拓展。",
       "summaryZh": ""
     }
   ]
