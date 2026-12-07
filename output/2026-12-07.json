@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-06T22:45:08.969Z",
+  "generatedAt": "2026-12-07T00:06:36.066Z",
   "items": [
     {
       "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
@@ -23,13 +23,23 @@
       "summaryZh": ""
     },
     {
-      "title": "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心",
-      "link": "https://www.ithome.com/1/037/763.htm",
+      "title": "华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview",
+      "link": "https://www.ithome.com/1/037/804.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-06T11:58:26.000Z",
-      "summary": "张朝阳称AI大模型投资回报待验证，真人账号仍为核心。",
+      "pubDate": "2026-12-06T23:17:48.000Z",
+      "summary": "中国电信发布基于昇腾超节点训练的千亿参数 MoE 大模型 Xing4.1-Preview。",
+      "summaryZh": ""
+    },
+    {
+      "title": "摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04VXFEaFJaNzlTVjE5Y0RoVXB4Yldkc3BGWE9ZdmdRWGdabktUMmQ5WGdDc0NZNktod1hQeVExTzVWNXhkRERKQ2dRMXRwa2U3NkNEdWFJS3pUbXA5TUE?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-06T09:58:29.000Z",
+      "summary": "摩尔线程交付20000卡全功能GPU产品，助力大模型训练。",
       "summaryZh": ""
     },
     {
@@ -53,6 +63,17 @@
       "summaryZh": ""
     },
     {
+      "title": "OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/open-ai-wants-workers-focused-on-revenue-growth-ahead-of-ipo/",
+      "source": "PYMNTS",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-06T22:18:27.000Z",
+      "summary": "OpenAI要求员工在IPO前专注于收入增长。",
+      "summaryZh": "",
+      "titleZh": "OpenAI 希望员工在 IPO 之前专注于收入增长"
+    },
+    {
       "title": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YU3lFWUFZVHk4SzZnSUd5SHRDZ0dmV1BZVEFobUIzUDBIQUJDeURESTdkR3F5S0RNdVFORzNha0pid2pYcmRRa0dlZWEyM1BpZGlyX0tTemhTaWFvY0x3RE1aVGFLdw?oc=5",
       "source": "东方财富网",
@@ -63,24 +84,13 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/open-ai-wants-workers-focused-on-revenue-growth-ahead-of-ipo/",
-      "source": "PYMNTS",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-06T22:18:27.000Z",
-      "summary": "OpenAI计划在IPO前让员工专注于收入增长。",
-      "summaryZh": "",
-      "titleZh": "OpenAI 希望员工在 IPO 之前专注于收入增长"
-    },
-    {
       "title": "AI走入物理世界：国产算力、智能体与具身智能如何完成价值闭环",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS2VkS1NjQlRkUjZXa2hheTk2azBQZkF3OTJtLXlQVnM2MGFtZGJORGREdm11N2pXVlh0T0ptaTVOX0VBSzhNZldVWkhuMHJrV09ESFBYQkYtdWRndk5jV2xqRC1pZnd6b2I1YWNPMXdvQWwtTGVQVHN1UkJodGtEbDI2N01SdVhoRjFDNlM1bw?oc=5",
       "source": "21财经",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-06T12:30:00.000Z",
-      "summary": "国产算力、智能体与具身智能推动AI技术从数字走向物理世界，产业链商业逻辑转变。",
+      "summary": "AI技术从数字走向物理，国产算力、智能体与具身智能推动价值闭环形成。",
       "summaryZh": ""
     },
     {
@@ -100,7 +110,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-06T01:53:43.000Z",
-      "summary": "15万内车型普及NOA、激光雷达，售后维修成本问题凸显。",
+      "summary": "15万内车型普及NOA、激光雷达，售后维修成本问题显现。",
       "summaryZh": ""
     },
     {
@@ -110,7 +120,17 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-06T02:17:24.000Z",
-      "summary": "智能辅助驾驶系统在事故中未能识别道路状况，导致碰撞。",
+      "summary": "智能辅助驾驶系统L2级无法识别和应对复杂路况，导致事故发生。",
+      "summaryZh": ""
+    },
+    {
+      "title": "独家：搜狐推出AI助手“小狐”，能追上豆包、元宝、文心们吗？",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83clpmelI3SzNRd3FKeUVIVzR0YzBuYUZYc0kxZjl2andxVlluMUlYYTlnc2VlX3paTGRDN1d6ZTlxZ3RMeU5ORFQ3SzVuWjhiNk1QbGMtZWxWUWRJUFBrMlFB?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-06T21:48:19.000Z",
+      "summary": "搜狐发布AI助手“小狐”，挑战同类产品。",
       "summaryZh": ""
     },
     {
@@ -120,18 +140,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-06T11:56:00.000Z",
-      "summary": "英伟达顶尖GPU租赁价格首次环比下跌，马斯克称算力市场分化，SpaceX寻求外租推理算力。",
-      "summaryZh": ""
-    },
-    {
-      "title": "韩国将向大学生提供生成式AI付费服务的免费使用权",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vTmxUQmoyWXdUWjkzWUhObXYtZ3QyUWpCVDRrbk1iMGNjcFJJWGE1ZzNTbEdVZENHWmpJanQ1cXl3ckZmM3Y4STF6cUozQW8yWEhJcnRVYVVzQQ?oc=5",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-06T13:58:00.000Z",
-      "summary": "韩国明年3月向大学生提供生成式AI付费服务免费使用权。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "公安部网安局：生成式人工智能安全，需要我们共同维护",
@@ -144,13 +153,24 @@
       "summaryZh": ""
     },
     {
+      "title": "Robot Babies: Cute or Creepy?",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hYlNxdVlqeHo5MVdwcmYzUmItSEdEbHd1bG9SZEVKYk1mSHV3R2V0SmpCVmFndUV3bkdWWFdlbVBfa19SaGFZZEEwRFZVaUQ0cWFLWlpZM3hRREtRUHQweVNUU3VSVHhJc3hubjJfdjhsUQ?oc=5",
+      "source": "IEEE Spectrum Robotics",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-06T12:13:01.000Z",
+      "summary": "IEEE Spectrum探讨机器人婴儿的可爱与诡异之争。",
+      "summaryZh": "",
+      "titleZh": "机器人婴儿：可爱还是令人毛骨悚然？"
+    },
+    {
       "title": "Drone Uses Moth Antennae to Follow Scents",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0dGVjWU1OeE9yNU9OV0IyX25JQUxENVRqUmd0ZlZxdEdRMnliYjdCQV93TEdwS1padHJydDdzN1gtWTdhY3VKX0liemprcUpCNE9XN1pweDE3ZWM0WG5pYUJvTQ?oc=5",
       "source": "IEEE Spectrum Robotics",
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-06T14:01:43.000Z",
-      "summary": "无人机采用蚕蛾天线追踪气味。",
+      "summary": "无人机采用蛾触角探测器追踪气味。",
       "summaryZh": "",
       "titleZh": "无人机使用飞蛾触角来追踪气味"
     },
@@ -171,7 +191,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-06T15:06:44.000Z",
-      "summary": "三菱电机将在亚洲市场推出建筑机器人集成服务。",
+      "summary": "三菱电机将在2027年4月在亚洲多国推出建筑机器人集成服务。",
       "summaryZh": "",
       "titleZh": "三菱电机将在亚洲市场推出楼宇机器人集成服务"
     },
@@ -182,7 +202,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-06T01:53:20.000Z",
-      "summary": "Pailton Engineering在英国工厂引入协作机器人和AI检测系统，提升自动化和品质保障。",
+      "summary": "Pailton Engineering引入协作机器人和AI检测系统提升工厂自动化水平。",
       "summaryZh": "",
       "titleZh": "Pailton Engineering 通过协作机器人和人工智能检查系统扩展工厂自动化"
     }
