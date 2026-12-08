@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T06:03:48.281Z",
+  "generatedAt": "2026-12-08T06:32:48.595Z",
   "items": [
     {
       "title": "锚定千亿级机器人产业集群 上海宝山加速具身智能场景落地",
@@ -13,13 +13,22 @@
       "summaryZh": ""
     },
     {
-      "title": "融资666亿！英伟达OpenAI，投了马斯克劲敌",
-      "link": "https://zhidx.com/p/618052.html",
-      "source": "智东西",
+      "title": "物理AI加速落地，具身智能闯进真实场景",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGVjVGU3RRTVV6cWcxWDc4aUI3SFVQbFFoRWRKaVM5di1Wc0hTRDZKSkhDZFBQaERJTzgxbXE1UlZvM1VaRUEzOHZNNGZTQ01pbUFHWFItYnplWWM?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-07T08:15:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "ChatGPT、Claude 等 AI 应用即将登陆苹果 HomeView",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93SG1mTXFnUURCUldZUmxYYUpUOTVWOGs5LUxHOGNKcjhvZ1JMNnZwRUFEUUZndERLYzdDYzAxdnBVeURaeVhVd0J0WVA?oc=5",
+      "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-07T14:00:49.000Z",
-      "summary": "蓝色起源完成666亿人民币融资，英伟达和OpenAI参投。",
+      "pubDate": "2026-12-07T23:20:26.000Z",
+      "summary": "ChatGPT、Claude等AI应用将接入苹果HomeView。",
       "summaryZh": ""
     },
     {
@@ -29,7 +38,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-08T02:58:28.000Z",
-      "summary": "数据中心需“顶层运营大脑”统筹算电热冷，实现高效节能。",
+      "summary": "算力中心需“顶层运营大脑”统筹“算电热冷”协同，实现高效运行。",
       "summaryZh": ""
     },
     {
@@ -43,13 +52,23 @@
       "summaryZh": ""
     },
     {
-      "title": "国产大模型与自主算力基座加速适配",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Q2VWaGZWNThUeGVWNzc0YmwyaWhXdGlRcXFVV2J6cHcxdUVMdG1NblF2OW4tc2ZLa091NFJtVHJ0YTU5WDZIb0trN0dlTXRtVnNhbE5mOG8tdw?oc=5",
+      "title": "OpenAI：糟了，我成北美大豆包了",
+      "link": "https://www.tmtpost.com/8232723.html",
       "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-08T00:08:00.000Z",
-      "summary": "国产大模型加速适配自主算力基座，产业体系化重构迈出重要步伐。",
+      "pubDate": "2026-12-08T06:20:00.000Z",
+      "summary": "OpenAI面临竞争压力，营收增长但亏损扩大。",
+      "summaryZh": ""
+    },
+    {
+      "title": "“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马",
+      "link": "https://www.tmtpost.com/8232302.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-08T06:11:28.000Z",
+      "summary": "豪威集团以84亿并购亏损光芯片公司镭芯光电，布局AI算力产业链。",
       "summaryZh": ""
     },
     {
@@ -59,27 +78,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-08T03:27:01.000Z",
-      "summary": "英国政府向三家AI芯片初创企业提供1.468亿英镑合同。",
-      "summaryZh": ""
-    },
-    {
-      "title": "微软承认自家 AI 稍稍落后于 OpenAI、Anthropic 顶尖模型：是有意而为之",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15eHRPTVdtY3psTGMyNDBxWkVScUhPUnU4Tm9wbzBQUkxTVWZqQlJfTmtPcUZBTVhyZ01RX3A3R1ZZNVVaQlpiVk92RGE?oc=5",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-07T23:28:23.000Z",
-      "summary": "微软有意让自家AI模型落后于顶尖竞争者，以降低研发成本。",
-      "summaryZh": ""
-    },
-    {
-      "title": "山东：培育一批工业大模型、智能制造典型应用场景、人工智能赋能中心",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DR2FDb1NCZ0F1TWxjaURHZTZMcUc1YUhLaHE4bkdvMjdTUlBrVy03Y01ydlRzU0pjbUdTaGN1SnA5ODhLNWY4Ni1Vbm5xeF9DV3lhYnlkeE0?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-08T05:33:38.000Z",
-      "summary": "山东推出措施培育工业大模型、智能制造应用场景和人工智能赋能中心。",
+      "summary": "英国政府向三家本土AI芯片初创企业提供1.468亿英镑合同。",
       "summaryZh": ""
     },
     {
@@ -93,15 +92,14 @@
       "summaryZh": ""
     },
     {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzlhZTFLYU4ta28yV1d2ZkFsMUl4Rkt5dmNfS0V6ZDFVeW5yT3JyWXBLYUtnU0NNMHZvMWIxb2pXMWFPN0dlWVh4TXY5QTZnb2VYVmE2MUN5SllCZ3JzWGwwM2tZVHNHY2tzMlBhRDBmcHpBcGxOTnFxZkxqdTJzbFltNW1zeWpIR1I3Wng0Rm92aWk2MTUtM1h5SUNYRHJuVlpN?oc=5",
-      "source": "The Verge",
+      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+      "source": "Reuters Technology",
       "lang": "en",
       "category": "ai",
-      "pubDate": "2026-12-07T18:26:12.000Z",
-      "summary": "Nvidia、Microsoft和OpenAI合作连接AI代理。",
-      "summaryZh": "",
-      "titleZh": "Nvidia、微软和 OpenAI 联手连接人工智能代理"
+      "pubDate": "2026-12-07T18:39:32.000Z",
+      "summary": "",
+      "titleZh": "Nvidia、OpenAI 和微软将组建联盟以实现人工智能代理的互操作"
     },
     {
       "title": "苏姿丰又出手了！AMD拿下一家机器人仿真企业",
@@ -123,53 +121,13 @@
       "summary": ""
     },
     {
-      "title": "英伟达、微软、OpenAI联手组建联盟，推进AI智能体互通",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQZHE1azdkRHI3RkJkVG1KTGFmbmlhOWFXakZuQmRnWmREMUIyOEc0U0Jlc0ZtcjNxYlc1azRSTmNIdHFPM2J4SDhNTFBYcFoyRE9nRXp0ZVp5YlRfZGc?oc=5",
-      "source": "36氪",
+      "title": "AI进化速递丨阿里云公布自研AI算力最新进展",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01YWQ1OGQxdHhkdmlETlY3YW9xbHIwYlpvdm11eWlkSXZNSFJGMUtuYUlZemprc2xVZkF2ZGJCS2lQNkxSWGhMTTZseW11dVpqaThV?oc=5",
+      "source": "第一财经",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-07T23:57:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "中国信通院人工智能所联合发布《人工智能高质量数据集建设指南（2026年）》",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xSXIyUjgwWk5iX2xVY3cyR0JVOTNuYWxINnF2c1ZtaWRweFJ5MkJZMnQ3S3JDQTA0UTBucTRBbDFNV250R0MzbUhMVGpVWVZrdjdyV1J2ejFhQQ?oc=5",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-08T03:12:00.000Z",
-      "summary": "中国信通院发布《人工智能高质量数据集建设指南（2026年）》，推动数据要素价值持续释放。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AMD acquires robotics simulation developer Robotec.ai",
-      "link": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-07T22:08:42.000Z",
-      "summary": "AMD收购波兰机器人仿真软件开发商Robotec.ai。",
-      "summaryZh": "",
-      "titleZh": "AMD 收购机器人仿真开发商 Robotec.ai"
-    },
-    {
-      "title": "中国外骨骼机器人加速“走进”康养未来",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaVdTRzNtSDM3anBNLUxLZGh0LVQyX21wTy15TzhLRWExdFRpWnZ3T1BwR0JBYnBuUWpvbTB1bkJtdjhrSVhtUE0zaVZac0VvSTZwanRwMHJDcjJGR1VFTzBIQnhQR2FVMjR4REVfX1pFV19BcUQ4Q0JVeEEtU1VWZFdNT3F0d2ZP?oc=5",
-      "source": "新华网科技",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-07T23:26:31.000Z",
-      "summary": "中国外骨骼机器人在康养领域应用广泛，市场规模持续增长。",
-      "summaryZh": ""
-    },
-    {
-      "title": "技术干货｜如何兼顾先进机器人控制与紧凑设计",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoYUJ5c2k2SWRNa2ZWT2pULUVlZVF2dEVUdXRWXzd1SWVKSWJxOGFKZ1pNTWNXUFBWVHlKUFdpdldyYkJkSGZEWm1laG9vc0I0Z2ZiVGlZbw?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-08T00:24:17.000Z",
-      "summary": "安全验证通过后，可继续阅读关于兼顾先进机器人控制与紧凑设计的文章。",
+      "pubDate": "2026-12-07T12:55:42.000Z",
+      "summary": "阿里云发布自研AI算力新进展，单集群规模达十万卡。",
       "summaryZh": ""
     },
     {
@@ -179,8 +137,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-07T21:59:00.000Z",
-      "summary": "PATH发布Automation Suite 2.2610，推出多款AI新功能。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
@@ -200,7 +157,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-07T19:02:43.000Z",
-      "summary": "伊朗称捕获了在霍尔木兹海峡附近营救F-16飞行员的美军无人机船。",
+      "summary": "伊朗称捕获了在霍尔木兹海峡附近营救F-16飞行员的美军无人机艇。",
       "summaryZh": "",
       "titleZh": "伊朗声称在霍尔木兹海峡附近捕获了营救F-16飞行员的美国无人机船"
     },
@@ -215,14 +172,15 @@
       "titleZh": "特斯拉和 SpaceX 暂停合并谈判；埃隆·马斯克的人工智能计划受挫"
     },
     {
-      "title": "记者手记｜硅谷机器人倚重中国硬件 通用模型颠覆性尚有限",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44VUt3OHNSRGhvSWFTY09aR2c2T1U3cnJPYmJQd1VmMk13Z1JDS2pseXluUThYWUtVdXBpaXE1R3dMNmd0bGNJOWhRM1Q1dVNoNzJGMk1GX2FvbVUya1JHcFdJQXE?oc=5",
-      "source": "财新网",
-      "lang": "zh",
+      "title": "Wing and DoorDash to expand drone delivery to 50 sites across 10 US cities",
+      "link": "https://roboticsandautomationnews.com/2026/12/07/wing-and-doordash-to-expand-drone-delivery-to-50-sites-across-10-us-cities/108243/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-08T00:23:00.000Z",
-      "summary": "硅谷机器人产业依赖中国硬件，通用模型颠覆性有限。",
-      "summaryZh": ""
+      "pubDate": "2026-12-07T19:38:05.000Z",
+      "summary": "Wing与DoorDash计划2027年在10个美国城市扩展无人机配送至50个地点。",
+      "summaryZh": "",
+      "titleZh": "Wing 和 DoorDash 将无人机送货范围扩大到美国 10 个城市的 50 个地点"
     }
   ]
 }
