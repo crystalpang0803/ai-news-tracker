@@ -1,25 +1,16 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T07:53:10.487Z",
+  "generatedAt": "2026-12-08T10:59:02.651Z",
   "items": [
     {
-      "title": "OpenAI 首款 AI 硬件曝光：甜甜圈造型，围绕 ChatGPT Dots 打造",
-      "link": "https://www.ithome.com/1/038/609.htm",
+      "title": "亚马逊正测试能爬楼梯的机器人，可从货车驶出将包裹配送到用户家门口",
+      "link": "https://www.ithome.com/1/038/767.htm",
       "source": "IT之家",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-08T07:18:52.000Z",
-      "summary": "OpenAI 首款 AI 硬件曝光，设计围绕 ChatGPT Dots，造型似甜甜圈。",
-      "summaryZh": ""
-    },
-    {
-      "title": "物理AI加速落地，具身智能闯进真实场景",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGVjVGU3RRTVV6cWcxWDc4aUI3SFVQbFFoRWRKaVM5di1Wc0hTRDZKSkhDZFBQaERJTzgxbXE1UlZvM1VaRUEzOHZNNGZTQ01pbUFHWFItYnplWWM?oc=5",
-      "source": "36氪",
-      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-07T08:15:00.000Z",
-      "summary": ""
+      "pubDate": "2026-12-08T09:37:02.000Z",
+      "summary": "亚马逊在奥斯汀测试能爬楼梯的配送机器人，从货车配送至用户家门口。",
+      "summaryZh": ""
     },
     {
       "title": "融资666亿！英伟达OpenAI，投了马斯克劲敌",
@@ -28,7 +19,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-07T14:00:49.000Z",
-      "summary": "蓝色起源完成超100亿美元融资，英伟达和OpenAI参投。",
+      "summary": "蓝色起源完成666亿人民币融资，英伟达和OpenAI参投。",
       "summaryZh": ""
     },
     {
@@ -42,23 +33,53 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI：糟了，我成北美大豆包了",
-      "link": "https://www.tmtpost.com/8232723.html",
-      "source": "钛媒体",
+      "title": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
+      "link": "https://www.ithome.com/1/038/774.htm",
+      "source": "IT之家",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-08T06:20:00.000Z",
-      "summary": "OpenAI面临竞争压力，营收增长但亏损扩大。",
+      "category": "robotics",
+      "pubDate": "2026-12-08T09:46:42.000Z",
+      "summary": "马斯克称万亿美元身家非现金，AI和机器人将缩小贫富差距。",
       "summaryZh": ""
     },
     {
-      "title": "“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马",
-      "link": "https://www.tmtpost.com/8232302.html",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "link": "https://www.qbitai.com/2026/12/515936.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-08T02:58:28.000Z",
+      "summary": "算力中心需“顶层运营大脑”统筹“算电热冷”协同，实现高效节能。",
+      "summaryZh": ""
+    },
+    {
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "link": "https://www.qbitai.com/2026/12/515891.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-08T01:01:02.000Z",
+      "summary": "讯飞医疗影像大模型XONE在哈佛ReXrank评测中胸部X光影像任务四大数据集均获第一。",
+      "summaryZh": ""
+    },
+    {
+      "title": "大模型2026，谁在领跑谁在陪跑",
+      "link": "https://www.tmtpost.com/8233037.html",
       "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-08T06:11:28.000Z",
-      "summary": "豪威集团以84亿并购亏损光芯片公司镭芯光电，布局AI算力产业链上游。",
+      "pubDate": "2026-12-08T09:51:58.000Z",
+      "summary": "2026年大模型领域，智谱和MiniMax上市领航，国产模型集体迈入质变，Flash时代来临。",
+      "summaryZh": ""
+    },
+    {
+      "title": "国产大模型与自主算力基座加速适配",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Q2VWaGZWNThUeGVWNzc0YmwyaWhXdGlRcXFVV2J6cHcxdUVMdG1NblF2OW4tc2ZLa091NFJtVHJ0YTU5WDZIb0trN0dlTXRtVnNhbE5mOG8tdw?oc=5",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-08T00:08:00.000Z",
+      "summary": "国产大模型加速适配自主算力基座，产业体系化重构迈出重要步伐。",
       "summaryZh": ""
     },
     {
@@ -68,17 +89,8 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-08T05:33:38.000Z",
-      "summary": "山东计划培育工业大模型、智能制造应用场景和人工智能赋能中心。",
+      "summary": "山东推出措施培育工业大模型、智能制造应用场景和人工智能赋能中心。",
       "summaryZh": ""
-    },
-    {
-      "title": "DeepSeek再投一家机器人公司，大模型厂商集体盯上具身智能",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DWk1hbmI2cEtlbFBXSnpaV0ZWYUdQNGp5NWVMUmd2TWZfWnNDVkw0Um9xa3ptdUtHN1NtakJHOGU2VWdoQVFoNg?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-08T03:13:00.000Z",
-      "summary": ""
     },
     {
       "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
@@ -102,30 +114,21 @@
       "summaryZh": ""
     },
     {
-      "title": "大模型公司杀入，具身大脑的剧本变了",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rbUYyVXR6NERZTzU4N1FDNDNDRUpiWFVUV0IzZmxJT3VuRGZybW1tUzRVVG1ySHVld0Q4TlU5WVRxTGVzallmTVlqWmdXZw?oc=5",
+      "title": "机构：GPU与ASIC加速竞逐，AI芯片液冷渗透率将逾60%",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95RlZRWmZjZlJLanZqR21hSFJYOUtwQjNzTWUxZFljMnc0cUwxdVMzRHc5bmoybTRzMW41Z0FvYTVEX1BleFBVRmhmMGFBaFdpWGlYdFVtZm95R2M?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-07T08:49:00.000Z",
+      "pubDate": "2026-12-07T14:07:00.000Z",
       "summary": ""
     },
     {
-      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzOEs5d2g5aFByU1VKRkJSR05iUWtNbUFwMnNqajFNNW80anFSVVBLSGVQQTk0YklZSG1qZE1IM1pVTnFZaW9QWlJyQmdOakpSV0d6Qg?oc=5",
-      "source": "量子位",
+      "title": "英伟达、微软、OpenAI联手组建联盟，推进AI智能体互通",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQZHE1azdkRHI3RkJkVG1KTGFmbmlhOWFXakZuQmRnWmREMUIyOEc0U0Jlc0ZtcjNxYlc1azRSTmNIdHFPM2J4SDhNTFBYcFoyRE9nRXp0ZVp5YlRfZGc?oc=5",
+      "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-08T01:01:02.000Z",
-      "summary": ""
-    },
-    {
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1TlFHTXUyX2JvQzA1bi1pWDQ4RzZoa3VDdHF2THU3ZHFuWlJvbTNtY3FSTjIyWWVZSk9ubUoyRENzQU9YaEVKXzd2U0dMc2JhcnpfYQ?oc=5",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-08T02:58:28.000Z",
+      "pubDate": "2026-12-07T23:57:00.000Z",
       "summary": ""
     },
     {
@@ -135,27 +138,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-07T12:55:42.000Z",
-      "summary": "阿里云发布自研AI算力新进展，单集群规模达十万卡。",
+      "summary": "阿里云发布自研AI算力新进展，单集群规模可达十万卡。",
       "summaryZh": ""
     },
     {
-      "title": "一汽-大众纯电轿车 ID. AURA L5 将于 12 月 17 日上市：全系 CLTC 纯电续航 580KM、激光雷达上车",
-      "link": "https://www.ithome.com/1/038/559.htm",
-      "source": "IT之家",
+      "title": "摩尔线程解禁日天量换手，资金博弈国产算力兑现节奏",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5SEM4SGhLOG9GNVZrRjh6bmlEQVNTRDBqWU5WcTNRTHRUdFA4eEp2NVhfdDM4ZEQxZTN0bUU3SlRpR19UV2NRN3J5MmY5bFExM3dr?oc=5",
+      "source": "第一财经",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-08T06:53:38.000Z",
-      "summary": "一汽-大众纯电轿车ID. AURA L5将于12月17日上市，CLTC续航580KM，激光雷达配置。",
-      "summaryZh": ""
-    },
-    {
-      "title": "技术干货｜如何兼顾先进机器人控制与紧凑设计",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoYUJ5c2k2SWRNa2ZWT2pULUVlZVF2dEVUdXRWXzd1SWVKSWJxOGFKZ1pNTWNXUFBWVHlKUFdpdldyYkJkSGZEWm1laG9vc0I0Z2ZiVGlZbw?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-08T00:24:17.000Z",
-      "summary": "安全验证通过后，可继续阅读关于兼顾先进机器人控制与紧凑设计的文章。",
+      "category": "ai",
+      "pubDate": "2026-12-07T15:16:32.000Z",
+      "summary": "摩尔线程解禁日股价波动，资金博弈国产算力兑现节奏。",
       "summaryZh": ""
     },
     {
@@ -165,7 +158,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-07T18:39:09.000Z",
-      "summary": "Wing和DoorDash扩大无人机配送服务，覆盖美国10大都市区50个社区。",
+      "summary": "Wing和DoorDash扩大无人机配送合作，覆盖美国10大都市区50个社区。",
       "summaryZh": "",
       "titleZh": "随着无人机送货成为主流，Wing 和 DoorDash 不断发展"
     },
@@ -176,7 +169,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-07T19:02:43.000Z",
-      "summary": "伊朗称捕获了在霍尔木兹海峡附近营救F-16飞行员的美军无人机艇。",
+      "summary": "伊朗称捕获了在霍尔木兹海峡附近救援F-16飞行员的美军无人机艇。",
       "summaryZh": "",
       "titleZh": "伊朗声称在霍尔木兹海峡附近捕获了营救F-16飞行员的美国无人机船"
     },
@@ -191,23 +184,43 @@
       "titleZh": "特斯拉和 SpaceX 暂停合并谈判；埃隆·马斯克的人工智能计划受挫"
     },
     {
-      "title": "芯片出货1000万+、链接25万+开发者！地瓜机器人Agentic Making让创造直达物理世界",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WRERfWW5WRm1XRVVIclNCZjJ4Yk1pd3VTY0dYYVVLV1dQXy1WS2U0bUZMdWQ0dEkxY3dKOFNBNEdKTFY1a21zNzRBb29iak5HWmZidTNZWQ?oc=5",
+      "title": "技术干货｜如何兼顾先进机器人控制与紧凑设计",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoYUJ5c2k2SWRNa2ZWT2pULUVlZVF2dEVUdXRWXzd1SWVKSWJxOGFKZ1pNTWNXUFBWVHlKUFdpdldyYkJkSGZEWm1laG9vc0I0Z2ZiVGlZbw?oc=5",
       "source": "与非网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-08T00:17:12.000Z",
-      "summary": "地瓜机器人Agentic Making芯片出货超千万，链接开发者超25万。",
+      "pubDate": "2026-12-08T00:24:17.000Z",
+      "summary": "安全验证通过后，可继续阅读关于兼顾先进机器人控制与紧凑设计的文章。",
       "summaryZh": ""
     },
     {
-      "title": "PATH发布Automation Suite 2.2610 推出多款AI相关新功能",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLNzFWSVBhZU04cjVlTHFicm1TU2gxcGx5WmdIQTdZZW43QlBnUmJhYXNRUExQM0xqMWpZc2otaWROeU9iWWlPaUdKZHhqQ1NCLXBmRzV0S3h1dw?oc=5",
-      "source": "经济观察网",
+      "title": "梁文锋、闫俊杰、杨植麟，同时盯上机器人",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvRzhnVVpyMzd2WTA2UWo2TldnWlM0STRNN0N0X29yb28wMjdMc0RVTVZGcmVTWEQxVEhScjAyczdDRmUyX25JVXlMQTNwak1ZellQZElNRQ?oc=5",
+      "source": "与非网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-07T21:59:00.000Z",
-      "summary": "PATH发布Automation Suite 2.2610，推出多款AI新功能。",
+      "pubDate": "2026-12-08T07:52:11.000Z",
+      "summary": "梁文锋、闫俊杰、杨植麟共同关注机器人领域。",
+      "summaryZh": ""
+    },
+    {
+      "title": "跟着AI去旅行｜一城一味 广东特色美食激活文旅新活力",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PZWJodVhneUctYjJacjdDSVhMOGVuZkN2STUwTEFmUjlTWnBPYjJGeFNDZFZOemZqbW01ZmdrUmdNMXhmeE1BOGpSLVRKbVhOcXVKYUp1ckVuNVJMVnk0b0tRbnJEUy13UGUtcVZjVlNqTk9RRUpvVWJ0eGNNdw?oc=5",
+      "source": "央广网",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-08T07:40:45.000Z",
+      "summary": "AI助力广东特色美食推广，激活文旅新活力。",
+      "summaryZh": ""
+    },
+    {
+      "title": "马斯克畅谈未来：被飞速发展的AI“打懵了” 普通人租无人车赚钱 SpaceX可实现火星登陆",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zR3pkS0d1VEFEcUtMVmNHRFlyR09LLWw3NWlidFVrelhIRm5JY1oxbU02bG1udl9KOU12Rl82VUd6VHNtQVpsMFRyaXY4ZFJKWTdaY0tBN1F4ZEhLVF93aFBWeWl5bVhpbGs2UzFfMlZHQQ?oc=5",
+      "source": "金融界",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-08T07:11:14.000Z",
+      "summary": "马斯克谈AI发展速度震撼，展望未来无人车普及和火星登陆。",
       "summaryZh": ""
     }
   ]
