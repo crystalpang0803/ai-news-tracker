@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T04:58:13.014Z",
+  "generatedAt": "2026-12-08T06:03:48.281Z",
   "items": [
     {
       "title": "锚定千亿级机器人产业集群 上海宝山加速具身智能场景落地",
@@ -13,33 +13,13 @@
       "summaryZh": ""
     },
     {
-      "title": "具身智能的下一场战争，拼的不是机器人",
-      "link": "https://www.tmtpost.com/8232040.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-08T02:40:25.000Z",
-      "summary": "具身智能发展面临数据稀缺挑战，训练数据供需比达20倍。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AMD 收购机器人仿真技术企业 Robotec.ai",
-      "link": "https://www.ithome.com/1/038/386.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-08T02:08:22.000Z",
-      "summary": "AMD收购波兰机器人仿真技术企业Robotec.ai，扩展物理AI能力。",
-      "summaryZh": ""
-    },
-    {
       "title": "融资666亿！英伟达OpenAI，投了马斯克劲敌",
       "link": "https://zhidx.com/p/618052.html",
       "source": "智东西",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-07T14:00:49.000Z",
-      "summary": "蓝色起源完成超100亿美元融资，英伟达和OpenAI参投。",
+      "summary": "蓝色起源完成666亿人民币融资，英伟达和OpenAI参投。",
       "summaryZh": ""
     },
     {
@@ -49,7 +29,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-08T02:58:28.000Z",
-      "summary": "算力中心需“顶层运营大脑”统筹“算电热冷”协同，实现高效节能。",
+      "summary": "数据中心需“顶层运营大脑”统筹算电热冷，实现高效节能。",
       "summaryZh": ""
     },
     {
@@ -79,7 +59,27 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-08T03:27:01.000Z",
-      "summary": "英国政府向三家本土AI芯片初创企业提供1.468亿英镑合同。",
+      "summary": "英国政府向三家AI芯片初创企业提供1.468亿英镑合同。",
+      "summaryZh": ""
+    },
+    {
+      "title": "微软承认自家 AI 稍稍落后于 OpenAI、Anthropic 顶尖模型：是有意而为之",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15eHRPTVdtY3psTGMyNDBxWkVScUhPUnU4Tm9wbzBQUkxTVWZqQlJfTmtPcUZBTVhyZ01RX3A3R1ZZNVVaQlpiVk92RGE?oc=5",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-07T23:28:23.000Z",
+      "summary": "微软有意让自家AI模型落后于顶尖竞争者，以降低研发成本。",
+      "summaryZh": ""
+    },
+    {
+      "title": "山东：培育一批工业大模型、智能制造典型应用场景、人工智能赋能中心",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DR2FDb1NCZ0F1TWxjaURHZTZMcUc1YUhLaHE4bkdvMjdTUlBrVy03Y01ydlRzU0pjbUdTaGN1SnA5ODhLNWY4Ni1Vbm5xeF9DV3lhYnlkeE0?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-08T05:33:38.000Z",
+      "summary": "山东推出措施培育工业大模型、智能制造应用场景和人工智能赋能中心。",
       "summaryZh": ""
     },
     {
@@ -89,7 +89,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-08T01:31:00.000Z",
-      "summary": "阿里发布视频生成大模型HappyWan，AI人工智能ETF平安(512930)表现分化。",
+      "summary": "阿里发布视频生成大模型HappyWan，AI人工智能ETF平安受关注。",
       "summaryZh": ""
     },
     {
@@ -102,6 +102,16 @@
       "summary": "Nvidia、Microsoft和OpenAI合作连接AI代理。",
       "summaryZh": "",
       "titleZh": "Nvidia、微软和 OpenAI 联手连接人工智能代理"
+    },
+    {
+      "title": "苏姿丰又出手了！AMD拿下一家机器人仿真企业",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QZmVYeU0tQ3R3QjctY1daT0lGSmRBUnFSa1VWeHNTRUpYVXdvdmJ4eE5TLXE2YkJuQ3Y1WloxREkxWDlOMGhvRA?oc=5",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-08T01:55:32.000Z",
+      "summary": "AMD收购波兰机器人仿真企业Robotec.ai，拓展物理AI能力。",
+      "summaryZh": ""
     },
     {
       "title": "大模型公司杀入，具身大脑的剧本变了",
@@ -122,34 +132,25 @@
       "summary": ""
     },
     {
-      "title": "南方基金旗下创业板人工智能ETF南方(159382)标的指数盘中涨超2%，政策托底助力市场信心提振、机构看好国产AI链投资",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Oaks3WmJHWjVxS3JvYjY5SzhnMUsyOHUxQWRYZmZQWS1BRFZHclhRZnRPSVhMNk5GdERCSUVBblo4aWxxMG5PSHRyWF9FMUJvTm9hUmFPOHY?oc=5",
-      "source": "界面新闻",
+      "title": "中国信通院人工智能所联合发布《人工智能高质量数据集建设指南（2026年）》",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xSXIyUjgwWk5iX2xVY3cyR0JVOTNuYWxINnF2c1ZtaWRweFJ5MkJZMnQ3S3JDQTA0UTBucTRBbDFNV250R0MzbUhMVGpVWVZrdjdyV1J2ejFhQQ?oc=5",
+      "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-08T03:53:30.000Z",
-      "summary": "南方基金创业板人工智能ETF南方(159382)标的指数盘中涨超2%，市场交投活跃，机构看好国产AI链投资。",
+      "pubDate": "2026-12-08T03:12:00.000Z",
+      "summary": "中国信通院发布《人工智能高质量数据集建设指南（2026年）》，推动数据要素价值持续释放。",
       "summaryZh": ""
     },
     {
-      "title": "人工智能列入全球主要央行观察清单 支持人工智能企业发展需构建多层次全周期融资体系",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JaFRqZ3ZQOVVZNERPY1ZEZ2gybmdnNlVwVE1qdDNXcVpfWGtSd2xZUk1UaVduVXk5TEdvQzd4anBuYW5Xdjl2ZA?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-07T06:20:47.000Z",
-      "summary": "全球主要央行将人工智能纳入观察，需构建全周期融资体系支持企业发展。",
-      "summaryZh": ""
-    },
-    {
-      "title": "40年来头一遭！AI算力吞金兽 改写了美国固收市场的体量版图？",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE94RnBCSnJSZ29CQjJ6cmVmWGx6X21MZ0xUcnZ0QUg5MlV0amM3YnRrNndqSjZtaHNvd25Ta3JPWDMxWFlpNkE?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-07T08:36:00.000Z",
-      "summary": "AI算力推动下，美国固收市场公司债规模首超MBS。",
-      "summaryZh": ""
+      "title": "AMD acquires robotics simulation developer Robotec.ai",
+      "link": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-07T22:08:42.000Z",
+      "summary": "AMD收购波兰机器人仿真软件开发商Robotec.ai。",
+      "summaryZh": "",
+      "titleZh": "AMD 收购机器人仿真开发商 Robotec.ai"
     },
     {
       "title": "中国外骨骼机器人加速“走进”康养未来",
@@ -159,6 +160,26 @@
       "category": "robotics",
       "pubDate": "2026-12-07T23:26:31.000Z",
       "summary": "中国外骨骼机器人在康养领域应用广泛，市场规模持续增长。",
+      "summaryZh": ""
+    },
+    {
+      "title": "技术干货｜如何兼顾先进机器人控制与紧凑设计",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoYUJ5c2k2SWRNa2ZWT2pULUVlZVF2dEVUdXRWXzd1SWVKSWJxOGFKZ1pNTWNXUFBWVHlKUFdpdldyYkJkSGZEWm1laG9vc0I0Z2ZiVGlZbw?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-08T00:24:17.000Z",
+      "summary": "安全验证通过后，可继续阅读关于兼顾先进机器人控制与紧凑设计的文章。",
+      "summaryZh": ""
+    },
+    {
+      "title": "PATH发布Automation Suite 2.2610 推出多款AI相关新功能",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLNzFWSVBhZU04cjVlTHFicm1TU2gxcGx5WmdIQTdZZW43QlBnUmJhYXNRUExQM0xqMWpZc2otaWROeU9iWWlPaUdKZHhqQ1NCLXBmRzV0S3h1dw?oc=5",
+      "source": "经济观察网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-07T21:59:00.000Z",
+      "summary": "PATH发布Automation Suite 2.2610，推出多款AI新功能。",
       "summaryZh": ""
     },
     {
@@ -179,7 +200,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-07T19:02:43.000Z",
-      "summary": "伊朗称捕获了在霍尔木兹海峡附近救援F-16飞行员的美军无人机艇。",
+      "summary": "伊朗称捕获了在霍尔木兹海峡附近营救F-16飞行员的美军无人机船。",
       "summaryZh": "",
       "titleZh": "伊朗声称在霍尔木兹海峡附近捕获了营救F-16飞行员的美国无人机船"
     },
@@ -194,33 +215,13 @@
       "titleZh": "特斯拉和 SpaceX 暂停合并谈判；埃隆·马斯克的人工智能计划受挫"
     },
     {
-      "title": "技术干货｜如何兼顾先进机器人控制与紧凑设计",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoYUJ5c2k2SWRNa2ZWT2pULUVlZVF2dEVUdXRWXzd1SWVKSWJxOGFKZ1pNTWNXUFBWVHlKUFdpdldyYkJkSGZEWm1laG9vc0I0Z2ZiVGlZbw?oc=5",
-      "source": "与非网",
+      "title": "记者手记｜硅谷机器人倚重中国硬件 通用模型颠覆性尚有限",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44VUt3OHNSRGhvSWFTY09aR2c2T1U3cnJPYmJQd1VmMk13Z1JDS2pseXluUThYWUtVdXBpaXE1R3dMNmd0bGNJOWhRM1Q1dVNoNzJGMk1GX2FvbVUya1JHcFdJQXE?oc=5",
+      "source": "财新网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-08T00:24:17.000Z",
-      "summary": "安全验证通过后，可继续阅读关于兼顾先进机器人控制与紧凑设计的文章。",
-      "summaryZh": ""
-    },
-    {
-      "title": "芯片出货1000万+、链接25万+开发者！地瓜机器人Agentic Making让创造直达物理世界",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WRERfWW5WRm1XRVVIclNCZjJ4Yk1pd3VTY0dYYVVLV1dQXy1WS2U0bUZMdWQ0dEkxY3dKOFNBNEdKTFY1a21zNzRBb29iak5HWmZidTNZWQ?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-08T00:17:12.000Z",
-      "summary": "地瓜机器人Agentic Making芯片出货超千万，链接开发者超25万。",
-      "summaryZh": ""
-    },
-    {
-      "title": "因所持少数AI和科技股集中度上升，美国第五大公共养老金减持约2%全球股票并出售约34亿美元股票",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKSmloMzYzbVAtTzJTNTRhMVd5N05DdlBLaHJtanVybGdkT09RcmFWQldyekR3VDVBcWlIZ0hqUnp4UEFpb0RtTjJlandQZlN5dzE2UzZheUhCZllrdXhwWmRRbmdEaGFEaFVyY3d3UkRGRElt?oc=5",
-      "source": "金融界",
-      "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-08T00:17:27.000Z",
-      "summary": "美国第五大公共养老金减持约2%全球股票，出售34亿美元股票以规避AI和科技股风险。",
+      "pubDate": "2026-12-08T00:23:00.000Z",
+      "summary": "硅谷机器人产业依赖中国硬件，通用模型颠覆性有限。",
       "summaryZh": ""
     }
   ]
