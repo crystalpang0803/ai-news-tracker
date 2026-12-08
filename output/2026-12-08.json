@@ -1,44 +1,15 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T06:32:48.595Z",
+  "generatedAt": "2026-12-08T07:10:05.556Z",
   "items": [
     {
-      "title": "锚定千亿级机器人产业集群 上海宝山加速具身智能场景落地",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWW8zSXhodDJRRVZ4R1F5czJKWEJ6cXdDbTJYaUN3TENuOC1nVGRPNkhFTEZRQ3B1TGw5RmFySjNSWUJqakFNcnpoNTJpT3FfOUR2Tg?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-07T07:37:33.000Z",
-      "summary": "上海宝山加速推进千亿级机器人产业集群，具身智能场景应用落地。",
-      "summaryZh": ""
-    },
-    {
-      "title": "物理AI加速落地，具身智能闯进真实场景",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGVjVGU3RRTVV6cWcxWDc4aUI3SFVQbFFoRWRKaVM5di1Wc0hTRDZKSkhDZFBQaERJTzgxbXE1UlZvM1VaRUEzOHZNNGZTQ01pbUFHWFItYnplWWM?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-07T08:15:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "ChatGPT、Claude 等 AI 应用即将登陆苹果 HomeView",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93SG1mTXFnUURCUldZUmxYYUpUOTVWOGs5LUxHOGNKcjhvZ1JMNnZwRUFEUUZndERLYzdDYzAxdnBVeURaeVhVd0J0WVA?oc=5",
-      "source": "IT之家",
+      "title": "融资666亿！英伟达OpenAI，投了马斯克劲敌",
+      "link": "https://zhidx.com/p/618052.html",
+      "source": "智东西",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-07T23:20:26.000Z",
-      "summary": "ChatGPT、Claude等AI应用将接入苹果HomeView。",
-      "summaryZh": ""
-    },
-    {
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "link": "https://www.qbitai.com/2026/12/515936.html",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-08T02:58:28.000Z",
-      "summary": "算力中心需“顶层运营大脑”统筹“算电热冷”协同，实现高效运行。",
+      "pubDate": "2026-12-07T14:00:49.000Z",
+      "summary": "蓝色起源完成666亿融资，英伟达和OpenAI参投。",
       "summaryZh": ""
     },
     {
@@ -52,26 +23,6 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI：糟了，我成北美大豆包了",
-      "link": "https://www.tmtpost.com/8232723.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-08T06:20:00.000Z",
-      "summary": "OpenAI面临竞争压力，营收增长但亏损扩大。",
-      "summaryZh": ""
-    },
-    {
-      "title": "“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马",
-      "link": "https://www.tmtpost.com/8232302.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-08T06:11:28.000Z",
-      "summary": "豪威集团以84亿并购亏损光芯片公司镭芯光电，布局AI算力产业链。",
-      "summaryZh": ""
-    },
-    {
       "title": "英国向三家本土人工智能芯片初创企业授予 1.468 亿英镑合同",
       "link": "https://www.ithome.com/1/038/419.htm",
       "source": "IT之家",
@@ -82,94 +33,26 @@
       "summaryZh": ""
     },
     {
-      "title": "阿里发布新一代视频生成大模型HappyWan，AI人工智能ETF平安(512930)备受关注",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDT2Jmc3lSaEh3OGtQdUFaNlZBR1JjT0c5Z2ZsUGZlaXFHZU81c0ttcnA1WEhwQVJaTXo0M2QzV3E1QmZQOHpDNDZFaDd4MHVCYkF3cGJ2MzQ?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-08T01:31:00.000Z",
-      "summary": "阿里发布视频生成大模型HappyWan，AI人工智能ETF平安受关注。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
-      "source": "Reuters Technology",
+      "title": "AMD acquires robotics simulation developer Robotec.ai",
+      "link": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+      "source": "The Robot Report",
       "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-07T18:39:32.000Z",
-      "summary": "",
-      "titleZh": "Nvidia、OpenAI 和微软将组建联盟以实现人工智能代理的互操作"
-    },
-    {
-      "title": "苏姿丰又出手了！AMD拿下一家机器人仿真企业",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QZmVYeU0tQ3R3QjctY1daT0lGSmRBUnFSa1VWeHNTRUpYVXdvdmJ4eE5TLXE2YkJuQ3Y1WloxREkxWDlOMGhvRA?oc=5",
-      "source": "智东西",
-      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-08T01:55:32.000Z",
-      "summary": "AMD收购波兰机器人仿真企业Robotec.ai，拓展物理AI能力。",
-      "summaryZh": ""
+      "pubDate": "2026-12-07T22:08:42.000Z",
+      "summary": "AMD收购波兰机器人仿真软件开发商Robotec.ai。",
+      "summaryZh": "",
+      "titleZh": "AMD 收购机器人仿真开发商 Robotec.ai"
     },
     {
-      "title": "大模型公司杀入，具身大脑的剧本变了",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rbUYyVXR6NERZTzU4N1FDNDNDRUpiWFVUV0IzZmxJT3VuRGZybW1tUzRVVG1ySHVld0Q4TlU5WVRxTGVzallmTVlqWmdXZw?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-07T08:49:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "AI进化速递丨阿里云公布自研AI算力最新进展",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01YWQ1OGQxdHhkdmlETlY3YW9xbHIwYlpvdm11eWlkSXZNSFJGMUtuYUlZemprc2xVZkF2ZGJCS2lQNkxSWGhMTTZseW11dVpqaThV?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-07T12:55:42.000Z",
-      "summary": "阿里云发布自研AI算力新进展，单集群规模达十万卡。",
-      "summaryZh": ""
-    },
-    {
-      "title": "PATH发布Automation Suite 2.2610 推出多款AI相关新功能",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLNzFWSVBhZU04cjVlTHFicm1TU2gxcGx5WmdIQTdZZW43QlBnUmJhYXNRUExQM0xqMWpZc2otaWROeU9iWWlPaUdKZHhqQ1NCLXBmRzV0S3h1dw?oc=5",
-      "source": "经济观察网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-07T21:59:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "source": "TechCrunch",
       "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-07T18:39:09.000Z",
-      "summary": "Wing和DoorDash扩大无人机配送服务，覆盖美国10大都市区50个社区。",
+      "category": "ai",
+      "pubDate": "2026-12-07T23:21:34.000Z",
+      "summary": "DoorDash与AI初创公司Instinct合作，推出基于代理的自动化配送服务。",
       "summaryZh": "",
-      "titleZh": "随着无人机送货成为主流，Wing 和 DoorDash 不断发展"
-    },
-    {
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-07T19:02:43.000Z",
-      "summary": "伊朗称捕获了在霍尔木兹海峡附近营救F-16飞行员的美军无人机艇。",
-      "summaryZh": "",
-      "titleZh": "伊朗声称在霍尔木兹海峡附近捕获了营救F-16飞行员的美国无人机船"
-    },
-    {
-      "title": "Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5",
-      "source": "Reuters Technology",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-07T20:40:13.000Z",
-      "summary": "",
-      "titleZh": "特斯拉和 SpaceX 暂停合并谈判；埃隆·马斯克的人工智能计划受挫"
+      "titleZh": "Instinct 和 DoorDash 联手进行代理主导的交付"
     },
     {
       "title": "Wing and DoorDash to expand drone delivery to 50 sites across 10 US cities",
@@ -181,6 +64,39 @@
       "summary": "Wing与DoorDash计划2027年在10个美国城市扩展无人机配送至50个地点。",
       "summaryZh": "",
       "titleZh": "Wing 和 DoorDash 将无人机送货范围扩大到美国 10 个城市的 50 个地点"
+    },
+    {
+      "title": "Richtech Robotics partners with RockED on dealership robotics certification",
+      "link": "https://roboticsandautomationnews.com/2026/12/07/richtech-robotics-partners-with-rocked-on-dealership-robotics-certification/108230/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-07T19:02:38.000Z",
+      "summary": "Richtech Robotics与RockED合作开发汽车经销商机器人认证项目。",
+      "summaryZh": "",
+      "titleZh": "Richtech Robotics 与 RockED 合作进行经销商机器人认证"
+    },
+    {
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News Tech",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-07T10:47:52.000Z",
+      "summary": "美政府欲加强监管AI公司加密技术以应对安全风险。",
+      "summaryZh": "",
+      "titleZh": "OpenAI 老板表示，美国政府希望与人工智能公司就安全风险问题建立更紧密的联系"
+    },
+    {
+      "title": "Spirit AI releases open-source model to improve robot learning efficiency",
+      "link": "https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-07T18:05:37.000Z",
+      "summary": "Spirit AI发布开源模型Spirit v1.8，提升机器人学习效率。",
+      "summaryZh": "",
+      "titleZh": "Spirit AI发布开源模型，提高机器人学习效率"
     }
   ]
 }
