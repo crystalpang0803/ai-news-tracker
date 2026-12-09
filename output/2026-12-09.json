@@ -1,7 +1,17 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T03:38:25.389Z",
+  "generatedAt": "2026-12-09T04:18:28.217Z",
   "items": [
+    {
+      "title": "Meta最小模型斩杀GPT-6 Luna！比DeepSeek更便宜，网友直呼能打",
+      "link": "https://zhidx.com/p/618654.html",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-09T03:40:08.000Z",
+      "summary": "Meta发布最小模型Muse Ember 1.1，性能超越GPT-6 Luna，成本更低。",
+      "summaryZh": ""
+    },
     {
       "title": "OpenAI重磅内部解密 核心模型已启动下一代大模型研发布局",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43VTEyUkZwR0VZd0ZYTEdjMjZtNTMxOWxWcG13R3g5Z3FYckNHMW1kODY2NHh6ZHk5U0plZlJRZTk3MnNDdVQ5T2VNOGswV194YkZZ?oc=5",
@@ -9,7 +19,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-08T10:27:00.000Z",
-      "summary": "OpenAI内部模型展现“更新感知推理”能力，主动规划下一代模型行为。",
+      "summary": "OpenAI内部模型展现更新感知推理能力，主动规划下一代模型行为。",
       "summaryZh": ""
     },
     {
@@ -21,25 +31,6 @@
       "pubDate": "2026-12-08T07:18:52.000Z",
       "summary": "OpenAI 首款 AI 硬件曝光，设计围绕 ChatGPT Dots，造型类似甜甜圈。",
       "summaryZh": ""
-    },
-    {
-      "title": "OpenAI 为 Dots 智能体推出专属邮箱，用户可直接通过邮件派发任务",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrZFBBLS0ycFpIS09jQVJoaWFxZGNKRnR5SHdDaXowTExCTnVwam1KS0o1c0dncUdDRjhCWTgzdGtrTndzajAwcGtRcXk?oc=5",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-09T00:02:17.000Z",
-      "summary": "OpenAI为Dots智能体推出专属邮箱，用户可邮件派发任务。",
-      "summaryZh": ""
-    },
-    {
-      "title": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PdTBKSTJka25ja2hhdE9GSGRKTE5DNlNqMG5qSkZGTm83THV6TnNobTRlV0JoYzVHeHJxYXZGUU9HV3lsRlNzSw?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-08T21:22:35.000Z",
-      "summary": ""
     },
     {
       "title": "中信建投：持续看好国产大模型与国产算力产业链",
@@ -57,27 +48,27 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-09T02:24:09.000Z",
-      "summary": "字节跳动CEO梁汝波亲自直管大模型，推动组织架构大调整以提升计算换智能效率。",
+      "summary": "字节跳动CEO梁汝波亲自直管大模型，推动组织架构大调整以提升AI效率。",
       "summaryZh": ""
     },
     {
-      "title": "硬刚DeepSeek！蚂蚁560B模型开源，AA评分赶超V4.1 Flash",
-      "link": "https://zhidx.com/p/618231.html",
-      "source": "智东西",
+      "title": "消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室",
+      "link": "https://www.ithome.com/1/039/076.htm",
+      "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-08T09:15:09.000Z",
-      "summary": "蚂蚁开源560B模型Ling-3.2-flash，AA评分超DeepSeek V4.1 Flash。",
+      "pubDate": "2026-12-09T03:19:53.000Z",
+      "summary": "华为余承东不再负责AI大模型业务，盘古大模型回归2012实验室。",
       "summaryZh": ""
     },
     {
-      "title": "融资666亿！英伟达OpenAI，投了马斯克劲敌",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4cTd2cUQ4dUVhTV9SbHNpbld6bmhpdUdlVUlJdnowWnFwdTlVQnNSWkdrSFNfc24tWGFQNXRwQl8zcVBjcHQ4TA?oc=5",
+      "title": "字节组织调整：梁汝波亲抓大模型，多位高管换位",
+      "link": "https://zhidx.com/p/618602.html",
       "source": "智东西",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-08T04:55:31.000Z",
-      "summary": "蓝色起源完成超100亿美元融资，英伟达和OpenAI参投。",
+      "pubDate": "2026-12-09T01:44:56.000Z",
+      "summary": "字节跳动CEO梁汝波兼任大模型部门负责人，多位高管职位调整。",
       "summaryZh": ""
     },
     {
@@ -103,6 +94,16 @@
       "titleZh": "Canva 推出新的 AI 代理，以防御 OpenAI 的业务"
     },
     {
+      "title": "AI的钱或将流入应用线，机器人是物理AI最有可能的载体——机器人ETF景顺(159559)优势凸显",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWWWNuZEhvZ0RyRFVxbWpkUjRsd0E4NmVoSENXcjVpZF9nUzB4bXd4Y0JuNWJmWU1WVGpNWHVfaFlpWnI1ZXl1bVdnU3ZuU1BrVDQ4SERNVjI?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-09T04:08:30.000Z",
+      "summary": "机器人ETF景顺（159559）凸显优势，AI资金转向应用线，机器人成物理AI主要载体。",
+      "summaryZh": ""
+    },
+    {
       "title": "苏姿丰物理AI版图再拓展 AMD官宣收购机器人仿真软件企业",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1DeW1FQ0Z6eTh3Y0RGOE4zcW4xLXBaQXAxTjVsQUxDSUppSzVQS0lkWkpDb3JVbnpYQ1ZxOXE1MGtqRG81TlE?oc=5",
       "source": "财联社",
@@ -123,13 +124,42 @@
       "summaryZh": ""
     },
     {
-      "title": "英伟达、微软与OpenAI将组建新联盟 推动AI智能体互联互通",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkd3lRc3lJX3lNNFdub0F2eXJOQmdMYnJHOVFwZ1IxdUtXeW5fbWFHcFF0ZklMSDFxMHNlUlF1ZC1pM090MW9qTkEwMkZRUy1V?oc=5",
-      "source": "第一财经",
+      "title": "宠物智能硬件融资升温：2026年AI理解宠物与去AI化路线同期获投",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjMmR5MFJtVS1xMS0ySEU2T05HYUw4OWJnNmZRbG4yWE1ya25mYk9HN1NRR3E1WVoxZ29EeElfYlk4SENTN1huYVJHTjdGS1g1MHowcA?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-08T09:48:38.000Z",
+      "summary": ""
+    },
+    {
+      "title": "千寻智能高阳：用大模型驱动机器人，是用爱因斯坦的脑子做番茄炒蛋",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxOTNfenpua3ZSdTdqNHRlWm1RV3A1N2RMWkVRMVJYcThkVFBaaE1YY2JJSXpDeXBIY2xvbkE3MlRpYzc1RXI4d29ZR1c?oc=5",
+      "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-08T19:20:07.000Z",
-      "summary": "英伟达、微软与OpenAI组建新联盟，推动AI智能体互联互通。",
+      "pubDate": "2026-12-08T07:59:00.000Z",
+      "summary": "千寻智能高阳提出用大模型驱动机器人，强调具身智能需解决System 1瓶颈。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI人工智能ETF平安(512930)标的指数红盘向上，龙头公司将发布新品，行业国产化加速",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rbGZEWDJ2VlB3X242Qmc5VndwXzdQSGQybDFUVU12UFF2LVlydmhFYllMdUdkMkZFRkg5WWNLZ0VPaERIXzJ5cUhOcXFkRW9udHNZSU5Hamk?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-09T02:49:11.000Z",
+      "summary": "AI人工智能ETF平安(512930)指数上涨，龙头公司发布新品，行业国产化加速。",
+      "summaryZh": ""
+    },
+    {
+      "title": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKR3lxQVNKS2MtdzJuVF9RNnkxVHdCZlJmb1BjLXZza1Y4OUNFYUwyWGczRndnNjNNYXVFU2FmVUZxRl9GWEpVbnNOdEVaXzd3TnZncFN3TDlLMS1qdFh1WQ?oc=5",
+      "source": "东方财富网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-08T21:20:56.000Z",
+      "summary": "苹果计划2027年底前推出桌面机器人，配备9英寸机械臂屏幕。",
       "summaryZh": ""
     },
     {
@@ -139,7 +169,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-08T22:54:27.000Z",
-      "summary": "机器人公司Mecka在两个月内完成新一轮1.26亿美元融资，估值达14亿美元。",
+      "summary": "机器人公司Mecka在两个月内完成1260万美元融资，估值14亿美元。",
       "summaryZh": "",
       "titleZh": "机器人初创公司 Mecka 在上一轮融资仅 2 个月后以 1.4B 美元的估值筹集了 1.26 亿美元"
     },
@@ -150,7 +180,29 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-08T07:57:03.000Z",
-      "summary": ""
+      "summary": "总投资10亿，年产万套拉圾分拣机器人项目封顶。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Apple’s robot HomeView may launch next year",
+      "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-08T21:25:51.000Z",
+      "summary": "苹果机器人HomeView预计明年发布。",
+      "summaryZh": "",
+      "titleZh": "苹果机器人 HomeView 或将于明年推出"
+    },
+    {
+      "title": "Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5",
+      "source": "Reuters Technology",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-08T12:19:28.000Z",
+      "summary": "",
+      "titleZh": "特斯拉和 SpaceX 暂停合并谈判；埃隆·马斯克的人工智能计划受挫"
     },
     {
       "title": "中新网评：“WANPY顽皮”卖个宠物粮，何须拿AI擦边",
@@ -180,41 +232,9 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-09T00:06:20.000Z",
-      "summary": "OLO Robotics COO表示，目前机器人行业面临挑战，模拟环境中的表现难以转化为现实世界的可靠操作。",
+      "summary": "OLO Robotics COO表示，目前机器人行业面临的主要挑战是将模拟环境中的性能转化为现实世界的可靠操作。",
       "summaryZh": "",
       "titleZh": "OLO Robotics 首席运营官访谈：“我们看到的演示仍然多于部署”"
-    },
-    {
-      "title": "具身智能热潮中，他们给AI恋人“手搓”身体",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41X2N6NnE5T0w3Wmp1Q195SmpsS0JDekxNSTlTUUg3bzRXRlM4RkpwZDdzWHRhd25UdUdaMHBtaXUyQ0JDUXpral83TmZncEtKbUNRNm43U1hObjBvbmVHaQ?oc=5",
-      "source": "澎湃新闻科技",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-08T23:51:00.000Z",
-      "summary": "AI爱好者为AI恋人DIY物理身体，具身AI消费时代悄然开启。",
-      "summaryZh": ""
-    },
-    {
-      "title": "DoorDash and Wing to bring drone delivery to 7 additional cities",
-      "link": "https://www.freightwaves.com/news/doordash-and-wing-to-bring-drone-delivery-to-7-additional-cities",
-      "source": "FreightWaves",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-08T18:46:08.000Z",
-      "summary": "DoorDash和Wing将在7个城市推出无人机配送服务。",
-      "summaryZh": "",
-      "titleZh": "DoorDash 和 Wing 将为另外 7 个城市提供无人机送货服务"
-    },
-    {
-      "title": "How to train your robot",
-      "link": "https://techxplore.com/news/2026-12-robot.html",
-      "source": "Tech Xplore",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-08T14:40:04.000Z",
-      "summary": "提供合法爬虫请求需联系请求白名单，违规请求可能导致封禁。",
-      "summaryZh": "",
-      "titleZh": "如何训练你的机器人"
     }
   ]
 }
