@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI & 机器人日报 · 2026-12-10</title>
+<style>
+  :root{color-scheme:light;--ink:#14171c;--muted:#6b7280;--line:#e7e9ec;--bg:#f2f3f5;--card:#ffffff;--accent:#e5484d;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  .topbar{background:#111418;color:#fff;border-bottom:3px solid var(--accent);}
+  .topbar-inner{max-width:1120px;margin:0 auto;padding:0.95rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  .brand{font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:0.5rem;}
+  .brand .dot{color:var(--accent);}
+  .masthead-meta{font-size:0.8rem;color:#a9afb8;font-variant-numeric:tabular-nums;}
+  .nav{max-width:1120px;margin:0 auto;padding:0.6rem 1.5rem;display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;font-size:0.82rem;}
+  .nav a,.nav input{background:#fff;border:1px solid var(--line);border-radius:8px;padding:0.35rem 0.85rem;color:#374151;font-weight:600;transition:all .15s;}
+  .nav a:hover{border-color:var(--accent);color:var(--accent);}
+  .nav .spacer{flex:1;}
+  .wrap{max-width:1120px;margin:0 auto;padding:1.4rem 1.5rem 3rem;}
+
+  .hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.7rem 1.9rem;box-shadow:0 1px 2px rgba(16,24,40,.05);}
+  .hero .kicker{display:inline-flex;align-items:center;gap:.4rem;font-size:0.72rem;font-weight:800;letter-spacing:.08em;color:#fff;background:var(--accent);padding:0.24rem 0.65rem;border-radius:6px;margin-bottom:0.9rem;}
+  .hero h2{font-size:1.75rem;line-height:1.25;font-weight:800;letter-spacing:-0.015em;}
+  .hero .trans{margin-top:0.5rem;}
+  .hero .head{margin-top:0.95rem;}
+
+  /* Sticky jump-tab bar */
+  .tabs{position:sticky;top:0;z-index:20;display:flex;gap:0.5rem;flex-wrap:wrap;background:var(--bg);padding:0.8rem 0 0.7rem;margin:0.8rem 0 0.2rem;border-bottom:1px solid var(--line);}
+  .tab{background:#fff;border:1px solid var(--line);border-radius:999px;padding:0.5rem 1.05rem;font-family:inherit;font-size:0.94rem;font-weight:700;color:#4b5563;cursor:pointer;display:flex;align-items:center;gap:0.5rem;transition:all .15s;}
+  .tab:hover{border-color:#c7cbd1;color:var(--ink);}
+  .tab .ic{font-size:1rem;}
+  .tab .n{font-size:0.72rem;font-weight:800;opacity:.65;font-variant-numeric:tabular-nums;}
+  .tab.active{color:#fff;border-color:transparent;box-shadow:0 2px 8px rgba(16,24,40,.12);}
+  .tab.active .n{opacity:.95;}
+  .tab[data-cat="ai"].active{background:#2563eb;}
+  .tab[data-cat="robotics"].active{background:#7c3aed;}
+  .tab[data-cat="application"].active{background:#0d9488;}
+
+  /* Stacked sections */
+  .section{scroll-margin-top:72px;margin-top:1.7rem;}
+  .sec-head{display:flex;align-items:center;gap:0.5rem;margin-bottom:0.95rem;font-size:1.18rem;font-weight:800;letter-spacing:-0.01em;}
+  .sec-head .bar{width:4px;height:1.2rem;border-radius:2px;flex:none;}
+  .sec-head .ic{font-size:1.15rem;}
+  .sec-head .n{margin-left:0.15rem;font-size:0.74rem;font-weight:800;color:var(--muted);background:#eceef1;border-radius:999px;padding:0.08rem 0.55rem;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;}
+
+  .item{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0.95rem 1.1rem;transition:border-color .15s,box-shadow .15s,transform .15s;}
+  .item:hover{border-color:#d3d6db;box-shadow:0 6px 18px rgba(16,24,40,.07);transform:translateY(-1px);}
+  .head{display:flex;align-items:center;gap:0.45rem;font-size:0.74rem;color:var(--muted);margin-bottom:0.5rem;}
+  .head .cdot{width:7px;height:7px;border-radius:50%;flex:none;}
+  .head .src{font-weight:700;color:#4b5563;}
+  .head .sep{color:#cbd0d6;}
+  .head .time{color:#9aa1ab;font-variant-numeric:tabular-nums;}
+  .title{font-size:1.02rem;font-weight:680;line-height:1.42;color:var(--ink);display:block;}
+  .item:hover .title{color:var(--accent);}
+  .trans{display:block;margin-top:0.4rem;font-size:0.85rem;line-height:1.5;color:#8b9199;font-style:italic;}
+  .trans b{font-style:normal;font-weight:700;color:#9aa1ab;background:#f1f2f4;padding:0.02rem 0.4rem;border-radius:4px;margin-right:0.45rem;font-size:0.72rem;letter-spacing:.02em;}
+  .desc{margin-top:0.5rem;font-size:0.85rem;line-height:1.55;color:#565d68;}
+  .hero .desc{font-size:0.98rem;color:#3a4150;margin-top:0.65rem;}
+
+  footer{max-width:1120px;margin:0 auto;padding:1.5rem;text-align:center;color:#9aa1ab;font-size:0.78rem;border-top:1px solid var(--line);}
+  @media(max-width:760px){.grid{grid-template-columns:1fr;}.hero h2{font-size:1.35rem;}.wrap{padding:1rem;}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+  <a href="../index.html" class="brand"><span class="dot">●</span> AI &amp; 机器人日报</a>
+  <span class="masthead-meta">2026-12-10 · 每日精选 20 条</span>
+</div></div>
+<div class="nav">
+  <a href="../index.html">🏠 首页</a>
+  <a href="2026-12-09.html">← 前一天</a>
+  <a href="2026-12-11.html">后一天 →</a>
+  <span class="spacer"></span>
+  <input type="date" value="2026-12-10" onchange="if(this.value)window.location.href=this.value+'.html'">
+</div>
+<div class="wrap">
+  <div class="hero"><span class="kicker">🔥 今日头条</span><h2><a href="https://zhidx.com/p/618654.html" target="_blank" rel="noopener">Meta最小模型斩杀GPT-6 Luna！比DeepSeek更便宜，网友直呼能打</a></h2><p class="desc">Meta发布最小模型Muse Ember 1.1，性能超越GPT-6 Luna，成本更低。</p><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">智东西</span><span class="sep">·</span><span class="time">2026-12-09</span></div></div>
+  <div class="tabs"><a class="tab active" data-cat="ai" href="#sec-ai"><span class="ic">🖥️</span>AI 人工智能<span class="n">8</span></a><a class="tab" data-cat="robotics" href="#sec-robotics"><span class="ic">🤖</span>机器人<span class="n">10</span></a><a class="tab" data-cat="application" href="#sec-application"><span class="ic">🏪</span>商业应用<span class="n">1</span></a></div>
+  <section class="section" id="sec-ai" data-cat="ai">
+      <div class="sec-head"><span class="bar" style="background:#2563eb"></span><span class="ic">🖥️</span>AI 人工智能<span class="n">8 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">钛媒体</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://www.tmtpost.com/8234374.html" target="_blank" rel="noopener">单卡时薪118元，DeepSeek打开AI算力新想象</a><p class="desc">DeepSeek开源华为昇腾AI算力代码，单卡时薪达118元。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">量子位</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://www.qbitai.com/2026/12/516148.html" target="_blank" rel="noopener">信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内</a><p class="desc">MiniMax M4成为全球大模型评测前十中唯一国产模型。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">第一财经</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HT0YxckRPTFoxakxoNXVkWDl2MHlhbnpsUXdDS0xrM0prV3Bpa21DUG9QaHNydnNyekMwQ0JFVXV5dlhUaWhEOG1IVk1lNzZlWkE?oc=5" target="_blank" rel="noopener">一财主播说|网安需求再升温！AI巨头宣布禁用Claude破解加密技术</a><p class="desc">AI巨头Anthropic禁止旗下AI工具Claude用于破解加密技术，网络安全板块受提振。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">财联社</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFSXB1d1hLaVM4cUY0a3RyaDhDQ2FNUXlxcmpmTTBjMG9tX0pXNWF0TmJZSjJqYjByRXhsTlRaZ0Q2TFloLVhDQw?oc=5" target="_blank" rel="noopener">Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术</a><p class="desc">Anthropic禁止用户使用Claude破解加密技术。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">Bloomberg</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmlIU2E2STJjM2RvSjQ2UDI4a3QzajU3N1RyY0pQLUhLc3NKMmRXWUFJUnJjS1hLem52T2plRkUyQml4TDloVEdPLXpSaFV6Zi1MQ0hVazE4S0tlMnVqcmRXUzNUdS1ZRHptRWp1d3lpNk5JV28tUkY4ZXhPMWNhREkwcGoxcG4wUHNjRUd5aHB1aU1Ec0NBS2pZTjRITl9kQlpTZmk0VUhEb0hMbkZ2Z1hLWUt5UQ?oc=5" target="_blank" rel="noopener">Canva Unveils New AI Agent in Bid to Defend Business From OpenAI</a><span class="trans"><b>中文翻译</b>Canva 推出新的 AI 代理，以防御 OpenAI 的业务</span><p class="desc">Canva推出新AI助手以应对OpenAI的挑战。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aMVdvMFZJbkJWNVhZSU9MWGJyZXNqRG9faDg5MUw4aVdDWWpfS2oteFdZLXkzYWRXUGZ3bTh4cnhIM1RON0x6TzVFWUNBUQ?oc=5" target="_blank" rel="noopener">只差5个百分点，中国大模型杀进美国最赚钱的腹地，这次不是价格战</a></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tV1ZLSzZRandEelVDSjE0czFEdEVQYUpSVXVQbURFWlBSV1h2RkM0ZHFzeHpHOGxzODZPVHRFN0tTTjFPS0ZuY2RhdEpoUQ?oc=5" target="_blank" rel="noopener">中国大模型内幕：200人掌控核心权力，清北天才徘徊在门外</a></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">虎嗅</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5bTVHS1c3T0VJeDdhOFpWVVRkcHdmVjNnMndCRVAwRUFzSFFwNldQWDBnWGlUS3pnT1dYOXhYc2ZlblhTcXVROXBmWUN0aFBnZU1Ncw?oc=5" target="_blank" rel="noopener">抖音CLI上线一天后大幅收紧权限，AI Agent接入内容平台引发开放与风控讨论</a><p class="desc">抖音CLI权限收紧，从开放到风控权衡。</p></div></div>
+    </section><section class="section" id="sec-robotics" data-cat="robotics">
+      <div class="sec-head"><span class="bar" style="background:#7c3aed"></span><span class="ic">🤖</span>机器人<span class="n">10 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://www.ithome.com/1/039/545.htm" target="_blank" rel="noopener">地平线发布 HWM-0 具身基座世界模型：让机器人拿着衣架自主挂衣服，八项仿真评测领跑</a><p class="desc">地平线发布HWM-0具身基座世界模型，机器人可自主挂衣服，八项仿真评测领先。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">量子位</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://www.qbitai.com/2026/12/516225.html" target="_blank" rel="noopener">国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！</a><p class="desc">国产灵巧手公司Hyperhands在迪拜GITEX Global 2026上发布旗舰产品F1，引发关注。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">东方财富网</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKR3lxQVNKS2MtdzJuVF9RNnkxVHdCZlJmb1BjLXZza1Y4OUNFYUwyWGczRndnNjNNYXVFU2FmVUZxRl9GWEpVbnNOdEVaXzd3TnZncFN3TDlLMS1qdFh1WQ?oc=5" target="_blank" rel="noopener">苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕</a><p class="desc">苹果计划2027年底前推出桌面机器人，配备9英寸机械臂屏幕。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">TechCrunch</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/" target="_blank" rel="noopener">Reflection Robotics’ new model aims to one-shot electronics manufacturing</a><span class="trans"><b>中文翻译</b>Reflection Robotics的新模型旨在一次性电子制造</span><p class="desc">Reflection Robotics发布RM-1模型，旨在实现一次性电子制造。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">与非网</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uRFVPaXNtWENwRGhtdHlJbUhzYWdSOVdJMy00N1RIbTgwOVI4WThrQXlKTnYtT0VSSEgzNDl5TG1wSFJyOHpDSXhtX05wNTlaVFBPdHA3VQ?oc=5" target="_blank" rel="noopener">ABB机器人自动获取海康相机N点标定的物理坐标（3）</a><p class="desc">ABB机器人实现与海康相机自动获取N点标定物理坐标。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">IEEE Spectrum Robotics</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMilgJBVV95cUxPcXJDR3R3elFscjlnNkk3cGc3R3VNcGZGZHFuZDROUjc5ODE2bTI0TGJYSS1pUGlpQnlMMWRUNFdsd0czVHpTQnF3NmktQldmTnNWYVRuTHJTU2pVM0xncW8wMU0xak1HclhvcU02SmR4cWNLemgyd1JmT2RhRkU5V2dhQmRNOGMyNWx2ZGV5RDNNNmJrZEZZYnRUM0Q3Zm1Hc3BOOWFFTzh2dGphb0gzdGNxVWU1ZzYwb3pMMW0wYVRmZWVpZ3MwS2VjOUtvbkVsRFpFczFWWVR3d0dMeEZBWjhXQzBVN0MyQnhIck51b09qYUItX3lFRjNka2ZRUlMxVlJ6YTVaRUtVaUVVVkd0MDB5cU5Vdw?oc=5" target="_blank" rel="noopener">What Robotics Experts Think of Tesla’s Optimus Robot</a><span class="trans"><b>中文翻译</b>机器人专家对特斯拉擎天柱机器人的看法</span><p class="desc">特斯拉Optimus机器人获机器人专家评价。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">The Robot Report</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/" target="_blank" rel="noopener">A surgeon’s take on J&amp;J’s Monarch robot for kidney stones</a><span class="trans"><b>中文翻译</b>外科医生对强生 Monarch 肾结石机器人的看法</span><p class="desc">泌尿外科专家评价J&amp;J Monarch机器人治疗肾结石，首例手术成功完成。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">金融界</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Qcmhmd0NwUGE3UHV0TkQzVk9XUFlRQ0lObDMxRDRoVDJlZWlpNFJFOFN3bjNRQVcwckxNVVRXQXdBT3BmVTFjbkNMSkQyNjIyWlFmRUlyVnJPTHhRWkN6SGt1VQ?oc=5" target="_blank" rel="noopener">全球最强AI公司，也在造机器人了</a><p class="desc">全球领先AI公司Anthropic涉足机器人领域，招聘机器人安全研究员。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Robotics &amp; Automation News</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://roboticsandautomationnews.com/2026/12/09/pudu-robotics-unveils-upgraded-d9-humanoid-and-multi-robot-smart-mall-at-gitex/108342/" target="_blank" rel="noopener">Pudu Robotics unveils upgraded D9 humanoid and multi-robot Smart Mall at GITEX</a><span class="trans"><b>中文翻译</b>Pudu Robotics在GITEX推出升级版D9人形多机器人智能商城</span><p class="desc">Pudu Robotics在GITEX展示升级版D9人形机器人和多机器人智能商场。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">澎湃新闻科技</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE41X2N6NnE5T0w3Wmp1Q195SmpsS0JDekxNSTlTUUg3bzRXRlM4RkpwZDdzWHRhd25UdUdaMHBtaXUyQ0JDUXpral83TmZncEtKbUNRNm43U1hObjBvbmVHaQ?oc=5" target="_blank" rel="noopener">具身智能热潮中，他们给AI恋人“手搓”身体</a><p class="desc">AI爱好者为AI恋人DIY物理身体，开启具身AI大众消费时代。</p></div></div>
+    </section><section class="section" id="sec-application" data-cat="application">
+      <div class="sec-head"><span class="bar" style="background:#0d9488"></span><span class="ic">🏪</span>商业应用<span class="n">1 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#0d9488"></span><span class="src">中国经营网</span><span class="sep">·</span><span class="time">2026-12-09</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxUFZzVnhmZTZSaUw5dTNFV2tiakNQYzhrXy0zNzhUR0RGSnhHYmRoYWltVE9DdGw3TVJCdnhwUzh3QmdwZjQ3d01iVktIQVd3SkF5N01Lbjg1MFl2QWJZLTVB?oc=5" target="_blank" rel="noopener">消费品国标升级方案发布 潮玩、宠物、智能消费等成布局重点</a></div></div>
+    </section>
+</div>
+<footer>数据来源：80+ 中英文科技与产业媒体（中文优先）· 自动生成于 2026/12/10 01:18:20（北京时间）</footer>
+<script>
+  (function(){
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+    var map = {}; tabs.forEach(function(t){ map[t.getAttribute('data-cat')] = t; });
+    var secs = Array.prototype.slice.call(document.querySelectorAll('.section'));
+    if(!secs.length || !('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var cat = en.target.getAttribute('data-cat');
+          tabs.forEach(function(x){ x.classList.remove('active'); });
+          if(map[cat]) map[cat].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-72px 0px -55% 0px', threshold: 0 });
+    secs.forEach(function(s){ obs.observe(s); });
+  })();
+</script>
+</body>
+</html>
