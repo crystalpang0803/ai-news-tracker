@@ -1,27 +1,16 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T09:47:25.316Z",
+  "generatedAt": "2026-12-10T10:50:19.112Z",
   "items": [
     {
-      "title": "谷歌 Gemini Notebook 升级 Gemini 4 模型，幻觉减少 93%",
-      "link": "https://www.ithome.com/1/039/890.htm",
-      "source": "IT之家",
+      "title": "AI落地最后一公里：海光新沙箱调度方案，守住智能体执行的安全、效率关卡",
+      "link": "https://zhidx.com/p/618943.html",
+      "source": "智东西",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-10T07:25:24.000Z",
-      "summary": "谷歌升级Gemini Notebook的Gemini 4模型，幻觉减少93%。",
+      "pubDate": "2026-12-10T10:34:31.000Z",
+      "summary": "海光推出新沙箱调度方案，保障AI智能体执行安全与效率。",
       "summaryZh": ""
-    },
-    {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-09T23:19:04.000Z",
-      "summary": "ChatGPT更新干预措施，应对可能引发暴力对话。",
-      "summaryZh": "",
-      "titleZh": "OpenAI 表示 ChatGPT 针对涉及他人“暴力风险”的对话采取了新的干预措施"
     },
     {
       "title": "G7易流翟学魂：不造机器人的物理AI，让现场的人被看见、有帮手、有回报",
@@ -30,21 +19,31 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-10T08:20:39.000Z",
-      "summary": "G7易流AI技术应用于物流，提升现场服务质量和效率。",
+      "summary": "G7易流AI技术应用于物流，提升服务质量和效率。",
       "summaryZh": ""
     },
     {
-      "title": "重点布局机器人、低空经济、量子科技等前沿赛道，国务院国资委成立第四批创新联合体",
-      "link": "https://www.ithome.com/1/039/904.htm",
+      "title": "大疆农业发布 T120 农业无人机、智能补给站与 SV 智能灌溉系统",
+      "link": "https://www.ithome.com/1/040/012.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-10T08:05:43.000Z",
-      "summary": "国务院国资委成立第四批创新联合体，聚焦机器人、低空经济、量子科技等前沿领域。",
+      "pubDate": "2026-12-10T09:28:09.000Z",
+      "summary": "大疆农业发布T120农业无人机、智能补给站与SV智能灌溉系统，覆盖空中植保和田间灌溉。",
       "summaryZh": ""
     },
     {
-      "title": "博通CEO陈福阳：AI算力需求持续强劲，前沿大模型厂商自研定制芯片已是长期趋势",
+      "title": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PdTBKSTJka25ja2hhdE9GSGRKTE5DNlNqMG5qSkZGTm83THV6TnNobTRlV0JoYzVHeHJxYXZGUU9HV3lsRlNzSw?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-10T01:46:29.000Z",
+      "summary": "苹果计划2027年底前推出桌面机器人，机械臂可移动9英寸屏幕。",
+      "summaryZh": ""
+    },
+    {
+      "title": "博通CEO陈福阳：AI算力需求持续强劲，前沿大模型厂商自研定制芯片已是长期趋势-36氪",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RQWp3SHJINHhhQlFULXYzQXhUWEJkeUVHbTdQYjF4OU5NR1pCZHBQYTRUcUFSeV9nUTd1NG9RcnRRdFhIZnRaX0VOY2VHNW0xRjZDLXJlRjA?oc=5",
       "source": "36氪",
       "lang": "zh",
@@ -63,6 +62,26 @@
       "summaryZh": ""
     },
     {
+      "title": "雷神科技确认参展 CES 2027，全场景电竞与 AI 算力硬件同台亮相",
+      "link": "https://www.ithome.com/1/040/024.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-10T09:34:45.000Z",
+      "summary": "雷神科技CES 2027展将展示全场景电竞与AI算力硬件。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI算力的产业远征：CANN开源社区一年，拓路、育人、共建生态",
+      "link": "https://zhidx.com/p/619011.html",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-10T09:20:48.000Z",
+      "summary": "CANN开源社区一年，非华为开发者贡献代码超华为，拓路育人共建AI算力生态。",
+      "summaryZh": ""
+    },
+    {
       "title": "墨芯人工智能出席2027 WAIC HONG KONG：以稀疏计算助力下一代AI算力基础设施建设",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03U1pNcjBGRG1vSVhIcWtLR19mblp2d3RsRlh6U3dWcXFWNndwMEVmUHZpczZqTmViLU5MUm1ZSG53TWxfUFY2OENVbFo0b0pqUHRGclREUDE?oc=5",
       "source": "界面新闻",
@@ -73,13 +92,23 @@
       "summaryZh": ""
     },
     {
+      "title": "国内AI算力产业链核心环节自主可控需求迫切，人工智能ETF华富(515980)标的指数连续3日上涨",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XNldOeTlXTWNUb0VCOTRpMG9HQXo1V2M3TmJhVkRzSG9hRUt4WkpZWG9tSTVrMUNSa3BCaGNUak1uNVU4eW5fOHFqc2MtSnJwXzhOUXJYa2Y?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-10T05:37:30.000Z",
+      "summary": "人工智能ETF华富(515980)标的指数连续3日上涨，显示AI算力产业链自主可控需求迫切。",
+      "summaryZh": ""
+    },
+    {
       "title": "Google is rolling out its Gemini AI agent for work",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWcmlNVnJxcHM1SXFqQklOc1JBSll3OXUxTGFJeDU0N2M2V1FNN0d4MHNsN0RxNzF1U255MkFSLUR2dW10NFphb21ZdEMxeDhUMVRjZ3ZmQkNyVXRjazZiLWxSUFFnZEI4eS15UVN5NllQWTlZWXdNQkdOYw?oc=5",
       "source": "The Verge",
       "lang": "en",
       "category": "ai",
       "pubDate": "2026-12-09T14:30:00.000Z",
-      "summary": "Google推出Gemini AI工作代理。",
+      "summary": "Google推出面向工作的Gemini AI代理。",
       "summaryZh": "",
       "titleZh": "谷歌正在推出 Gemini AI 工作代理"
     },
@@ -90,38 +119,26 @@
       "lang": "en",
       "category": "ai",
       "pubDate": "2026-12-09T15:01:49.000Z",
-      "summary": "Google Workspace推出支持Anthropic、OpenAI的Gemini Agent及个人版Minis助手。",
-      "summaryZh": "",
-      "titleZh": "谷歌推出 Gemini Agent for Workspace，支持 Anthropic、OpenAI 以及面向员工的新“Minis”"
+      "summary": "",
+      "titleZh": "谷歌推出 Gemini Agent for Workspace，支持 Anthropic、OpenAI 和面向员工的新“Minis”"
     },
     {
-      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qOU1xRi1yWHJnSGlDTENLMzlIaU4wM1l2Skx2c0g3TW1YbHQtU2xEeGpQQk11MkNWZ0N6SWdDLXNmeTZEMEliRkpLeWszeW1SZjZQWA?oc=5",
-      "source": "量子位",
+      "title": "智慧养老标准与成果转化平台集中落地",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DSi04VExXNDJOUWdlUkFvUVNwXzM1Ty1IVEJ3c214UjJjMHNJWmhWRFF5MW5uSmxOVWhsMlJzY0JCNVQ2NFlUTEtld0RleXFxNF9SeTRZemNoVW4tbU1jODNR?oc=5",
+      "source": "中国经营网",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-10T03:56:41.000Z",
-      "summary": "清华系公司千诀科技机器人PoliAct-CA1在RoboMME-Plus评测中夺冠，连续攻克国际机器人评测榜单。",
-      "summaryZh": ""
-    },
-    {
-      "title": "抖音CLI上线一天后大幅收紧权限，AI Agent接入内容平台引发开放与风控讨论",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5bTVHS1c3T0VJeDdhOFpWVVRkcHdmVjNnMndCRVAwRUFzSFFwNldQWDBnWGlUS3pnT1dYOXhYc2ZlblhTcXVROXBmWUN0aFBnZU1Ncw?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-09T10:05:40.000Z",
+      "category": "application",
+      "pubDate": "2026-12-10T02:35:00.000Z",
       "summary": ""
     },
     {
-      "title": "Claude自己写程序做测试，差点发现太阳系“第九大行星”",
-      "link": "https://zhidx.com/p/618927.html",
-      "source": "智东西",
+      "title": "全球AI加速进入养老照护：日本SOMPO与NTT推进物理AI，美英企业落地运营与风险监测",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56Zy1uSDJnWTMySlRqX0pmTnJBbW10dHlQZ3ZhRWJ1aHNxU2x6eElIRE5oSkZ4VkRmTUhTcy1UQjdrZXZvSFdYVUp2NXdfcHRLYU9SOQ?oc=5",
+      "source": "虎嗅",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-09T11:26:06.000Z",
-      "summary": "AI程序辅助发现太阳系新候选矮行星。",
-      "summaryZh": ""
+      "category": "application",
+      "pubDate": "2026-12-09T13:16:03.000Z",
+      "summary": ""
     },
     {
       "title": "外交部：世界各国应就人工智能治理加强合作",
@@ -134,13 +151,35 @@
       "summaryZh": ""
     },
     {
-      "title": "消费品国标升级方案发布 潮玩、宠物、智能消费等成布局重点",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxUFZzVnhmZTZSaUw5dTNFV2tiakNQYzhrXy0zNzhUR0RGSnhHYmRoYWltVE9DdGw3TVJCdnhwUzh3QmdwZjQ3d01iVktIQVd3SkF5N01Lbjg1MFl2QWJZLTVB?oc=5",
-      "source": "中国经营网",
+      "title": "向英伟达发起挑战，博通拿下5家大模型客户抢占GPU份额",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBMGJsSzMxRnBabEp1VVhPcUtzd2lmczJiU2lvbmwxQkZudmFjeXZKemVHQkx0dXNzWUN3YU4tQzhMZk5zM2d5OHZqSEhycmk2?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-10T05:31:06.000Z",
+      "summary": "博通拿下5家大模型客户，XPU业务快速增长，挑战英伟达GPU份额。",
+      "summaryZh": ""
+    },
+    {
+      "title": "飞猪推出“AI旗舰店”，试点酒店实测：营销效率提升约30%",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HN0k3bDVDMkluandHOGVISXZORzhjQkwtX1Nkc2VGdkxaSVp2X19EV1pEbk5MMVlwU3ZvUWpOZlQ2U2dueUxHY0pzZnB1bGNmd1ZQN2Z6eW80WFNnenNpSUhzcUVkdw?oc=5",
+      "source": "每日经济新闻",
       "lang": "zh",
       "category": "application",
-      "pubDate": "2026-12-09T13:46:00.000Z",
-      "summary": ""
+      "pubDate": "2026-12-10T07:52:00.000Z",
+      "summary": "飞猪AI旗舰店提升试点酒店营销效率约30%。",
+      "summaryZh": ""
+    },
+    {
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-09T17:50:19.000Z",
+      "summary": "谷歌推出AI代理“minis”，Meta的Muse加入Messenger。",
+      "summaryZh": "",
+      "titleZh": "随着 Google 推出人工智能代理“minis”，Meta 的 Muse 也登陆 Messenger"
     },
     {
       "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
@@ -149,7 +188,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-09T15:49:30.000Z",
-      "summary": "国产灵巧手公司Hyperhands在迪拜GITEX Global 2026上亮相，推出旗舰产品F1，引发关注。",
+      "summary": "国产灵巧手公司Hyperhands在迪拜GITEX Global 2026上发布旗舰产品F1，引发关注。",
       "summaryZh": ""
     },
     {
@@ -159,8 +198,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-10T08:00:00.000Z",
-      "summary": "AI、自动驾驶、具身智能领域均需世界模型以理解真实世界。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "Inside Neuralink’s brain-controlled robot arm",
@@ -169,7 +207,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-09T19:41:35.000Z",
-      "summary": "Neuralink宣布N1植入物用户可独立控制机器人手臂。",
+      "summary": "Neuralink宣布其脑机接口N1植入物用户可独立控制机器人手臂。",
       "summaryZh": "",
       "titleZh": "Neuralink 脑控机器人手臂内部"
     },
@@ -180,7 +218,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-09T15:40:38.000Z",
-      "summary": "泌尿外科专家对J&J Monarch机器人治疗肾结石的评价。",
+      "summary": "泌尿外科专家评价J&J Monarch机器人治疗肾结石，首例手术成功完成。",
       "summaryZh": "",
       "titleZh": "外科医生对强生 Monarch 肾结石机器人的看法"
     },
@@ -195,34 +233,14 @@
       "summaryZh": ""
     },
     {
-      "title": "八千万参数游戏AI击败CS2最高难度机器人",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqbXFjVlZNYkEyY0hHLWxTQm9Vb2lLMWlaNl9XSFhFY1FGZUczY1l5NV91N0R5WmhqU21wOFhOb2RyRjlUaktfendXbHp5ckFuQ3dIX0JR?oc=5",
-      "source": "腾讯新闻",
+      "title": "机器人概念10日主力净流入11.12亿元，北纬科技、比亚迪、佰维存储居前",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xZV9WaElMejJmTE91cG9ad0x2UFpJVHB0ZW9mOTd5YzZTLWhEbXpock5XZ0ZmME8yNk1kVHpQNGNYMXJINDNueHFGS0xySG1uZkxSdTIyVFlLY1RuRjFPOEhDRWUzQQ?oc=5",
+      "source": "金融界",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-09T15:49:13.000Z",
-      "summary": "游戏AI Syte80M击败CS2精英级机器人，展现接近职业选手水平。",
+      "pubDate": "2026-12-10T09:20:35.000Z",
+      "summary": "机器人概念股10日主力资金净流入11.12亿元，北纬科技、比亚迪、佰维存储居前。",
       "summaryZh": ""
-    },
-    {
-      "title": "倪光南院士：业界看好RISC-V，把物理AI、智能机器人视为RISC-V的iPhone时刻",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHdWo2Z1BwVmt1Q1RSSjdKYlJXcWdsUE80bHdsLWhEOUluNWtCM3JOUUt4TjlQMUI4N0hLcUUtOE1NcTBydV9NY3FFa1p5VXJhQUFnN1c1UEVrZG9TRC1CbmJR?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-10T07:33:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Logistics warehouse demand to surge in 2027 on power, automation needs",
-      "link": "https://www.freightwaves.com/news/logistics-warehouse-demand-to-surge-in-2027-on-power-automation-needs",
-      "source": "FreightWaves",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-09T19:51:22.000Z",
-      "summary": "2027年物流仓储需求将因电力和自动化需求激增。",
-      "summaryZh": "",
-      "titleZh": "由于电力和自动化需求，2027 年物流仓库需求将激增"
     }
   ]
 }
