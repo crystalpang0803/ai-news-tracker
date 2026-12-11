@@ -1,15 +1,25 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T10:57:34.696Z",
+  "generatedAt": "2026-12-11T11:48:04.487Z",
   "items": [
     {
-      "title": "为AI Agent而生的公网发布工具：花生壳AI版功能与优势全解读",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rcEJFOTZ5LU9HQWE3LVV4aW56UTUzbWszM3hBS3A3ZkZoYTR4ZUNteDYtVDdPVmo2YXM3LUotMFhNUDE1dHZTUGlaa1g?oc=5",
+      "title": "一句话让机器人学会绘画、下棋：宇树 UnitreeRobotSkills 技能库开源，无需训练模型",
+      "link": "https://www.ithome.com/1/040/732.htm",
       "source": "IT之家",
       "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-11T11:21:47.000Z",
+      "summary": "宇树开源机器人技能库，机器人可无需训练模型完成绘画、下棋等任务。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI人工智能ETF平安(512930)交投活跃，具身智能机器人的“GPT 时刻”有望接近临界点",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vOVFnaUpkUDY4QjYwSEVJZW13OVNhSDE0VURTNHNDZWlkaWxyR3loY2pScTktVEcxNDM1N1NSTFhZckdYVE95dmw4dTZab090TEpQazVQY04?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-11T07:05:23.000Z",
-      "summary": "花生壳AI版简化AI内容公网发布，支持内网穿透与静态托管。",
+      "pubDate": "2026-12-11T02:33:00.000Z",
+      "summary": "AI人工智能ETF平安交投活跃，具身智能机器人“GPT时刻”接近临界点。",
       "summaryZh": ""
     },
     {
@@ -24,13 +34,42 @@
       "titleZh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天"
     },
     {
+      "title": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PdTBKSTJka25ja2hhdE9GSGRKTE5DNlNqMG5qSkZGTm83THV6TnNobTRlV0JoYzVHeHJxYXZGUU9HV3lsRlNzSw?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-11T06:06:59.000Z",
+      "summary": "苹果计划2027年底前推出桌面机器人，机械臂可移动9英寸屏幕。",
+      "summaryZh": ""
+    },
+    {
+      "title": "地瓜机器人王丛：具身智能赛道“降温”是必然 行业距大规模落地还有卡点",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14NTBaQlZzMUpTNkFXS0JFd3p0cGtnZUxPY1JEa3Z4WG1aLVU1RlNaWWg0UkhmSzE2TGhJcUVtSnJXTlFGcllkUERLamd0ckJ2eHZ4aGlJZnlxNUpFeTd4LVp3?oc=5",
+      "source": "中国经营网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-11T11:35:00.000Z",
+      "summary": ""
+    },
+    {
       "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EYkcxcWUzdGtNM05tMmozeGFYZW5jckQwam8tWk1MQjRXNy1wbld5N1psU0tTTkhkWjlmXzdia3NxNzBKYXZJeWoxTkphazRvQ2c1Uw?oc=5",
       "source": "量子位",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-11T02:50:22.000Z",
-      "summary": "Claude Duet全量上线，支持云电脑和指挥Claude Code，提供全天候工作协助。",
+      "summary": "Claude Duet全量上线，支持云电脑和指挥Claude Code，提供全天候工作助手功能。",
+      "summaryZh": ""
+    },
+    {
+      "title": "机器人赛道，突然挤满了大模型公司",
+      "link": "https://www.tmtpost.com/8237183.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-11T10:03:12.000Z",
+      "summary": "大模型公司纷纷布局机器人赛道，探索具身智能。",
       "summaryZh": ""
     },
     {
@@ -40,7 +79,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-11T09:25:51.000Z",
-      "summary": "2026 EDGE AWARDS揭晓AIGC技术先驱，表彰生成式AI领域关键技术突破企业。",
+      "summary": "2026 EDGE AWARDS揭晓AIGC技术先驱，表彰在生成式AI领域取得突破的企业。",
       "summaryZh": ""
     },
     {
@@ -54,30 +93,22 @@
       "summaryZh": ""
     },
     {
+      "title": "中兴通讯周建峰：算力产品需求激增，已在生产线引入AI智能体",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CRmQ2SjNLbzg4YlM3Nkh2NlM4a1Y5OGQ3RW5vTUtHTUZxSXNsMGxMYzYyckVabnd1NkhkMk9pWVQ1ZVk1LUMycVhRdmhNY2RMbWlV?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-10T13:04:38.000Z",
+      "summary": "中兴通讯引入AI智能体优化生产线，应对算力产品需求激增。",
+      "summaryZh": ""
+    },
+    {
       "title": "优必选入选海外人形机器人指数基金前十大成份股",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VQ2Joang5MnQydnBGUEs2OEZqdTZPTUUyYWpVRkZjbHFtYVVlcUhoRjdvYVhWbV9xZ2o3bnlyRHcyOW9tYkVHdzRYVzhWU180R1Y0NGw4eVQ0bW41bDM1MHVR?oc=5",
       "source": "中国经营网",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-10T12:02:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "大模型公司，开始重金雇人省钱",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2TVllc2kwTEsxWFBDR3p5UVFNOTVDam5jc285anNmdXZVYnpZOGN3VWhXTUNQUjI2WjNtQWRvRGRqT3NlRlZfWF9hVUZfUQ?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-10T16:37:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "人民日报：国产算力 撑起中国AI下一程-36氪",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95UDZRc1RWdGtkUXpOVy1PSFp2YTlJU29xbDhsTVNJU1FSOWtSRlhXQlhmZmN3and0TEQyTkxJSWNZTlkxYUg1c1FPWWJ1RFJsNkhucFVSSzE?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-11T05:00:37.000Z",
       "summary": ""
     },
     {
@@ -91,16 +122,6 @@
       "summaryZh": ""
     },
     {
-      "title": "黄仁勋承诺收紧AI芯片管控，外交部回应",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13dF8xQWVnenBCRXVucXZHVVpMVHpsRFQ1UEhiWFltX3UzbjZONVFCRWxXRl93aUhCZVlJUmxGWVlCZUxZQTdZdUo3X2xsVnhFTVFnT0NDTTY?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-11T07:33:55.000Z",
-      "summary": "黄仁勋承诺加强AI芯片管控，外交部强调自主创新。",
-      "summaryZh": ""
-    },
-    {
       "title": "美股再遭重挫，AI算力投资面临资金链大考",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsYV9vc1lDUEIwMFdBTFFLZkRtSHR5bzFJTWRfZFZKY2FSZThrSWh5bTdHRUJOQkg1ZlVRbE9ZSWVoYXRVMFh4UmRua1dJT0JObTVR?oc=5",
       "source": "第一财经",
@@ -109,6 +130,27 @@
       "pubDate": "2026-12-11T01:10:11.000Z",
       "summary": "美股重挫，AI算力投资面临资金链压力。",
       "summaryZh": ""
+    },
+    {
+      "title": "人民日报评论：国产算力 撑起中国AI下一程",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51X1U2VU5faUhKSnR5WHFJRXNHNVBXbDNKSkRaa2ZYTVlqaHRVSW9pcFBDSDVuX2tNSzVaZl95TU9HS2ZmREowVQ?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-10T12:42:00.000Z",
+      "summary": "国产算力助力中国AI模型性能提升，MiniMax M4模型在国产芯片上表现优异。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-11T07:41:20.000Z",
+      "summary": "Instinct发布自研应用应对WhatsApp限制。",
+      "summaryZh": "",
+      "titleZh": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序"
     },
     {
       "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
@@ -128,7 +170,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-11T01:53:36.000Z",
-      "summary": "AI、自动驾驶、具身智能领域均需世界模型以提升智能水平。",
+      "summary": "AI、自动驾驶、具身智能领域均需世界模型以提升认知与决策能力。",
       "summaryZh": ""
     },
     {
@@ -149,8 +191,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-11T09:09:36.000Z",
-      "summary": "AI巨头布局具身智能，机器人公司资产价值转向模型工具和场景数据。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "Helm.ai Launches Open Box, Offering Its Perception, AI Policy and Simulation Software to Robotics, Industrial and Automotive Teams",
@@ -164,13 +205,14 @@
       "titleZh": "Helm.ai 推出 Open Box，为机器人、工业和汽车团队提供感知、人工智能策略和仿真软件"
     },
     {
-      "title": "对话玄创机器人CEO傅喆：垂直智能如何找到付费场景",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kanNiX1Z6WmpFLS1qYUJjMWlPT25Zam5OZ1pwbS00ODJ0eXR5OWFVZVBnRUcwWjI2Rzg1UTZveEdHc093MEExcFFDVGxkLWF0NDN1N2I4V01ZaTNqMUlmdXZ3?oc=5",
-      "source": "中国经营网",
+      "title": "美媒：欧洲AI公司花九位数买机器人，想撼动中国制造",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORkE0UWl5QWJ6RGxOVklPV1A0ZE1uRmt5SEJxdF9wSFR4c1hfUTNOMmc5bVdwTVh1SDVRV0Jtb0loa19JQkZpN0gycElycXhoMzhDV2J2eElDdjlMLS04a0c5dlBJTUJlREZUR2lLUldKNUFmeEg4bTc2WE41cXRkZUZyZEtNWlNIQUNpRg?oc=5",
+      "source": "21财经",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-10T11:23:00.000Z",
-      "summary": ""
+      "pubDate": "2026-12-10T12:55:00.000Z",
+      "summary": "欧洲AI公司收购机器人公司，旨在通过物理AI技术减少对中国制造的依赖。",
+      "summaryZh": ""
     },
     {
       "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
