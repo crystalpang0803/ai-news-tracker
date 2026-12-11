@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T08:01:47.357Z",
+  "generatedAt": "2026-12-11T09:07:09.660Z",
   "items": [
     {
       "title": "OpenAI 在华首家子公司“奥链”落地，布局供应链管理、软件开发等业务",
@@ -19,17 +19,87 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-10T10:34:31.000Z",
-      "summary": "海光推出新沙箱调度方案，保障智能体执行安全与效率。",
+      "summary": "海光推出新沙箱调度方案，保障AI智能体执行安全与效率。",
       "summaryZh": ""
     },
     {
-      "title": "SK 会长崔泰源：AI 智能体、人形机器人将重塑存储芯片的使用方式",
-      "link": "https://www.ithome.com/1/040/497.htm",
+      "title": "为AI Agent而生的公网发布工具：花生壳AI版功能与优势全解读",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rcEJFOTZ5LU9HQWE3LVV4aW56UTUzbWszM3hBS3A3ZkZoYTR4ZUNteDYtVDdPVmo2YXM3LUotMFhNUDE1dHZTUGlaa1g?oc=5",
       "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-11T07:05:32.000Z",
-      "summary": "AI智能体和人形机器人将改变存储芯片使用方式。",
+      "pubDate": "2026-12-11T07:05:23.000Z",
+      "summary": "花生壳AI版简化AI内容公网发布，支持内网穿透和静态托管。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI人工智能ETF平安(512930)交投活跃，具身智能机器人的“GPT 时刻”有望接近临界点",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vOVFnaUpkUDY4QjYwSEVJZW13OVNhSDE0VURTNHNDZWlkaWxyR3loY2pScTktVEcxNDM1N1NSTFhZckdYVE95dmw4dTZab090TEpQazVQY04?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-11T02:33:00.000Z",
+      "summary": "AI人工智能ETF平安交投活跃，具身智能机器人发展接近临界点。",
+      "summaryZh": ""
+    },
+    {
+      "title": "南方基金：“人工智能+”加速落地 科技、产业与金融循环更畅通",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DTDRSTTcteHFRMVN0VGo2Q2VtZGhPdjAtSTFrTzV6SlNFNk1sRkdmWE8zYjkzVlAyYi1ENmY4VEwxbHVJWGs1SzU2ejE0WElXNFNUUmZ3?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-11T06:31:32.000Z",
+      "summary": "南方基金推动“人工智能+”落地，促进科技、产业与金融循环。",
+      "summaryZh": ""
+    },
+    {
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-10T21:59:56.000Z",
+      "summary": "HomeView首更支持与ChatGPT、Claude等AI助手聊天。",
+      "summaryZh": "",
+      "titleZh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天"
+    },
+    {
+      "title": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PdTBKSTJka25ja2hhdE9GSGRKTE5DNlNqMG5qSkZGTm83THV6TnNobTRlV0JoYzVHeHJxYXZGUU9HV3lsRlNzSw?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-11T06:06:59.000Z",
+      "summary": "苹果计划2027年底前推出桌面机器人，机械臂可移动9英寸屏幕。",
+      "summaryZh": ""
+    },
+    {
+      "title": "今天，Claude王牌新功能全面开放了，OpenAI反手狙击",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxMklIVFVLaG5PRWpIT2kyUG1SOGRoMlZ4dkRrdWJNUEZHNGlTLWNoOUc3bklwQlVpd0paU3lsSlZCYjFUaTNhY0RrVjJ5dw?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-10T10:14:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EYkcxcWUzdGtNM05tMmozeGFYZW5jckQwam8tWk1MQjRXNy1wbld5N1psU0tTTkhkWjlmXzdia3NxNzBKYXZJeWoxTkphazRvQ2c1Uw?oc=5",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-11T02:50:22.000Z",
+      "summary": "Claude Duet全量上线，支持云电脑和指挥Claude Code，提供全天候工作助手功能。",
+      "summaryZh": ""
+    },
+    {
+      "title": "谷歌发布企业agent，给AI发了一张工牌",
+      "link": "https://www.tmtpost.com/8235717.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-11T09:00:00.000Z",
+      "summary": "谷歌推出企业级AI智能体Gemini Agent，赋予AI独立组织身份。",
       "summaryZh": ""
     },
     {
@@ -39,7 +109,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-10T10:35:48.000Z",
-      "summary": "DeepSeek计划IPO，目标估值约1.67万亿，超阿里巴巴市值。",
+      "summary": "DeepSeek计划IPO，目标估值超1.67万亿，超阿里巴巴市值。",
       "summaryZh": ""
     },
     {
@@ -53,14 +123,34 @@
       "summaryZh": ""
     },
     {
-      "title": "美股再遭重挫，AI算力投资面临资金链大考",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsYV9vc1lDUEIwMFdBTFFLZkRtSHR5bzFJTWRfZFZKY2FSZThrSWh5bTdHRUJOQkg1ZlVRbE9ZSWVoYXRVMFh4UmRua1dJT0JObTVR?oc=5",
-      "source": "第一财经",
+      "title": "Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFSXB1d1hLaVM4cUY0a3RyaDhDQ2FNUXlxcmpmTTBjMG9tX0pXNWF0TmJZSjJqYjByRXhsTlRaZ0Q2TFloLVhDQw?oc=5",
+      "source": "财联社",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-11T01:10:11.000Z",
-      "summary": "美股重挫，AI算力投资面临资金链压力。",
+      "pubDate": "2026-12-10T12:47:20.000Z",
+      "summary": "Anthropic禁止用户使用Claude破解加密技术。",
       "summaryZh": ""
+    },
+    {
+      "title": "优必选入选海外人形机器人指数基金前十大成份股",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VQ2Joang5MnQydnBGUEs2OEZqdTZPTUUyYWpVRkZjbHFtYVVlcUhoRjdvYVhWbV9xZ2o3bnlyRHcyOW9tYkVHdzRYVzhWU180R1Y0NGw4eVQ0bW41bDM1MHVR?oc=5",
+      "source": "中国经营网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-10T12:02:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+      "link": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-10T16:27:27.000Z",
+      "summary": "Teradyne Robotics起诉中国Dobot及其欧洲分销商侵犯协作机器人专利。",
+      "summaryZh": "",
+      "titleZh": "泰瑞达机器人公司就协作机器人专利起诉中国Dobot"
     },
     {
       "title": "AI、自动驾驶、具身智能，为什么都需要世界模型？",
@@ -69,7 +159,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-11T01:53:36.000Z",
-      "summary": "AI、自动驾驶、具身智能领域均需世界模型以提升认知与决策能力。",
+      "summary": "AI、自动驾驶、具身智能领域均需世界模型以提升智能水平。",
       "summaryZh": ""
     },
     {
@@ -84,74 +174,76 @@
       "titleZh": "海机器人如何在三个月内将合同机器人数量增加一倍"
     },
     {
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mZEhta0VpeTlxMnUxUDVqUUdwMXc4MU5uc1A2eXpISWk1NkNobnZBWXV3aXpzVVVhVGNGWEdDLV9ROUVDOGxKOFFVY1RJN3cxMVlPYw?oc=5",
-      "source": "量子位",
+      "title": "机器人及AI视觉领军者，国信证券：首次覆盖给予奥比中光“优于大市”评级",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83OVRPeVctdzNJaVVzcXNCQkpXNVc3SXdFdHV0WHJuSGNHYzZhNUVpTDVBeVg1ZGlqSzNCRWNWdEJyal9sMWxJR3pUckJWY1luaWVaUi1TZGUzcm81THpiNElR?oc=5",
+      "source": "同花顺财经",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-11T05:29:48.000Z",
-      "summary": ""
-    },
-    {
-      "title": "为了维持美国人工智能企业对中国的领先优势，美国中情局被爆在内部专门设组，私下向硅谷五大人工智能巨头投喂中国大模型研发的绝密情报，对此，直新闻特约评论员刘和平进行了四点分析AI",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtbkhqTDR0SHJZZ3pVaVhUb3otb2ZoRkJwblVya2k1WncyVTVfVjJUOF9yUElaX3Y3c3l1bjRGTTRxY2NISkdiVkdsNHI1MkJvNXl2RzZR?oc=5",
-      "source": "腾讯新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-10T14:09:26.000Z",
-      "summary": "美国中情局涉嫌向硅谷AI巨头泄露中国大模型研发情报。",
+      "category": "robotics",
+      "pubDate": "2026-12-11T06:01:31.000Z",
+      "summary": "国信证券首次覆盖奥比中光，给予“优于大市”评级。",
       "summaryZh": ""
     },
     {
-      "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnNleXp6SnNDUXhqQmVMaHVkMG00TjJwb2JtXzJ6YzRNTDJoakFNMlFnVDVCNmg2TElrU2doSDdEYjE3LTNXdW0tdU1CWUxvUWxGcGR3X19tcjRfN3B1RVQxX3FaNURPaXpxZHRMMEs5S3VZY1RKRzBYMWhzVzNpWGczenNYYTZEbHg2WDFLWHB6bmZvZ2VyeGYwQkRpWUVLZExtUGgzeHh4c0lxZ2x2amVpRnQ2SW5hLWdJ?oc=5",
-      "source": "Reuters Technology",
+      "title": "继峰股份：物理AI机器人进入生产车间 两款机型已参与实际作业",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KVnJRUkRybVJGc1NHLWlDcW5WZm9CRnFhZm1jbE5ldXo4TENTbXo1bHJuWlVKRHFWcnlmdHJMT3MtZm5GS3dTUnZWVkJya0J6?oc=5",
+      "source": "凤凰财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-11T03:06:57.000Z",
+      "summary": "继峰股份两款物理AI机器人已投入生产车间实际作业。",
+      "summaryZh": ""
+    },
+    {
+      "title": "河北馆陶：中医AI机器人免费服务辨体质",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oMHBzcS1YdDNOdGtGLU5ydUJJT3g0ODNMS00zUHJHV1FJTTJiZjJBbHpwYm9yaU5nNU9mR0JkNng4bkctLXF6bGM0SlM3QlRMVzBTb0F3VVdyeFowNVMzdFVLX3ZhV1FHYmRhR2h0Yw?oc=5",
+      "source": "中国新闻网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-10T10:33:20.000Z",
+      "summary": "河北馆陶推出中医AI机器人免费服务，可辨体质。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Helm.ai Launches Open Box, Offering Its Perception, AI Policy and Simulation Software to Robotics, Industrial and Automotive Teams",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLXF0Ui1LZkIxS2trQ0djWV9vNVJlaWxib2JFMU1GdzNlVXc2U1FsOTdhdnVhbEJKVXJFUVFpeVBObDBEVWJXVF9WaXZ1VDNtSFF6NG9rWXd4RW5oWk51aElxV2pkN1BEU2ZGcHBTMVlLMmd2Tk1nbW5OQmNaNV9pbTRMZmtvaHo5Ym0tS3I0Wnltc1RjOHl3aUpSLWhEbS1kaUJtX1drUDY3Vk1LbFRqWGp0Q1N4YlRoTlVLSWhpVXVXU3VmQ1B1VW5MQU96WkJ6c3hJVkpySFRpc0wxYzFHdUJxX0ppLXYtSGRkOU9IT0g?oc=5",
+      "source": "VentureBeat",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-11T05:32:46.000Z",
-      "summary": "中国航展展示人形机器人士兵，实战应用尚需时日。",
+      "pubDate": "2026-12-10T14:00:31.000Z",
+      "summary": "Helm.ai推出Open Box，为机器人、工业和汽车团队提供感知、AI策略和仿真软件。",
       "summaryZh": "",
-      "titleZh": "人形机器人士兵在中国航展上大放异彩，但战斗使用可能还需要数年时间"
+      "titleZh": "Helm.ai 推出 Open Box，为机器人、工业和汽车团队提供感知、人工智能策略和仿真软件"
     },
     {
-      "title": "2026年底腾讯、字节、阿里密集调整组织：AI算力投入倒逼大厂收权与拆BU",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xeUpfRW1xQ0lzRE0xT0FMc3hLRFZMeHNtWjlFb0JMRTVPam1kT05WNFNTOXp6Q21jZGtUaVc4Z3daZjNZTE1ja25reTlLRTNzZURBQw?oc=5",
-      "source": "虎嗅",
+      "title": "对话玄创机器人CEO傅喆：垂直智能如何找到付费场景",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kanNiX1Z6WmpFLS1qYUJjMWlPT25Zam5OZ1pwbS00ODJ0eXR5OWFVZVBnRUcwWjI2Rzg1UTZveEdHc093MEExcFFDVGxkLWF0NDN1N2I4V01ZaTNqMUlmdXZ3?oc=5",
+      "source": "中国经营网",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-11T00:19:09.000Z",
+      "category": "robotics",
+      "pubDate": "2026-12-10T11:23:00.000Z",
       "summary": ""
     },
     {
-      "title": "全球股市大范围抛售：AI融资担忧与美联储鹰派加息预期共同施压",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YNkVDejk0YXNpUDh2bXZMY1hxZGJDV2RvS2JMNXlLdWU4R2lOaERzV2w4dklQdHYway1UalNzTWUzZ1JoYmpyZjluUENMTHdvaXN3Ug?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-11T04:00:32.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFRERVNKeEwyLWM2SjBibXlpS3BkMGpUdDdPd0hvbWdHamc4WlpWdWhIM3ZUQUx0ZGRRbU4xMDZuaTV0Mlc2N0Q1MUxZdmlEN255OXJIWUo0WWJnQ0J5cU15Z3Nsb1lfb0hYRG9EWFBBck9uS2VJeW9DcDJvYjZDdTQ2Qjl0M1XSAYwBQVVfeXFMT01EdWc2UTlOZUhzMVMxemFsdUtfSHUzbEJySndLbmx2alFUTHdQXzVqU2RtdW5tYjJtblB1ZmNDU1pGN3lxNWNLSU92MWpRaHN2Wld0Y2xTRHA1YjFXbzhfMERkMzF3OENNTWVKbG5XUVFJSzY1V0x5REdmVDM4TGl4ZDU4WG1SYmp5SmQ?oc=5",
+      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+      "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
       "source": "CNBC Tech",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-10T16:55:21.000Z",
-      "summary": "美国议员在闭门听证会后批评英伟达CEO黄仁勋。",
+      "pubDate": "2026-12-11T06:00:01.000Z",
+      "summary": "英国对AI工程师需求旺盛，年薪超10万英镑，部分职位高达20万英镑。",
       "summaryZh": "",
-      "titleZh": "闭门听证会后立法者猛烈抨击英伟达首席执行官黄仁勋"
+      "titleZh": "前沿部署的工程师：六位数的人工智能职位公司无法填补"
     },
     {
-      "title": "Gebrüder Weiss increases warehouse throughput fivefold with automation",
-      "link": "https://roboticsandautomationnews.com/2026/12/10/gebruder-weiss-increases-warehouse-throughput-fivefold-with-automation/108454/",
-      "source": "Robotics & Automation News",
+      "title": "Robot Reality Check: How U.S. Trade Policy & Chinese Imports Affect Industrial Robotics Adoption",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOXVoUHVpc18yUzktQUU5cHU1Vko5UWhJWHRrb2F0YlRyaHc3VVhVOHp4TV9MTm9xZXF1UXJxQW0wRWd1UjFjdjdZM3FlY0tYdWxwT1htVFdfbFJnRHdIc1NfaV9sUG1jbXhlZU9DOXg1X1Bka2pQNUY3cV9XYkkzZlRySXdlZTJxRlNwQ3BCYUxVTnZFZFBVSHJVdG1ZS0NlXzRMVG1NV3BOMnlZUG1Ma3hOa2txZGl6TU85VnBVbGFhdWNCNmY5X2w4ZU1JTExKeG5kQkhOWHBYUTU0YXJUOXRpWHVCUi1ZS0pMWGlR?oc=5",
+      "source": "Automation World",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-10T22:33:53.000Z",
-      "summary": "物流公司Gebrüder Weiss通过自动化提升仓储吞吐量五倍。",
+      "pubDate": "2026-12-10T17:17:28.000Z",
+      "summary": "美国贸易政策和中国进口影响工业机器人应用。",
       "summaryZh": "",
-      "titleZh": "吉布达伟士通过自动化将仓库吞吐量提高了五倍"
+      "titleZh": "机器人现实检验：美国贸易政策和中国进口如何影响工业机器人的采用"
     }
   ]
 }
