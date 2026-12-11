@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI & 机器人日报 · 2026-12-12</title>
+<style>
+  :root{color-scheme:light;--ink:#14171c;--muted:#6b7280;--line:#e7e9ec;--bg:#f2f3f5;--card:#ffffff;--accent:#e5484d;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  .topbar{background:#111418;color:#fff;border-bottom:3px solid var(--accent);}
+  .topbar-inner{max-width:1120px;margin:0 auto;padding:0.95rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  .brand{font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:0.5rem;}
+  .brand .dot{color:var(--accent);}
+  .masthead-meta{font-size:0.8rem;color:#a9afb8;font-variant-numeric:tabular-nums;}
+  .nav{max-width:1120px;margin:0 auto;padding:0.6rem 1.5rem;display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;font-size:0.82rem;}
+  .nav a,.nav input{background:#fff;border:1px solid var(--line);border-radius:8px;padding:0.35rem 0.85rem;color:#374151;font-weight:600;transition:all .15s;}
+  .nav a:hover{border-color:var(--accent);color:var(--accent);}
+  .nav .spacer{flex:1;}
+  .wrap{max-width:1120px;margin:0 auto;padding:1.4rem 1.5rem 3rem;}
+
+  .hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.7rem 1.9rem;box-shadow:0 1px 2px rgba(16,24,40,.05);}
+  .hero .kicker{display:inline-flex;align-items:center;gap:.4rem;font-size:0.72rem;font-weight:800;letter-spacing:.08em;color:#fff;background:var(--accent);padding:0.24rem 0.65rem;border-radius:6px;margin-bottom:0.9rem;}
+  .hero h2{font-size:1.75rem;line-height:1.25;font-weight:800;letter-spacing:-0.015em;}
+  .hero .trans{margin-top:0.5rem;}
+  .hero .head{margin-top:0.95rem;}
+
+  /* Sticky jump-tab bar */
+  .tabs{position:sticky;top:0;z-index:20;display:flex;gap:0.5rem;flex-wrap:wrap;background:var(--bg);padding:0.8rem 0 0.7rem;margin:0.8rem 0 0.2rem;border-bottom:1px solid var(--line);}
+  .tab{background:#fff;border:1px solid var(--line);border-radius:999px;padding:0.5rem 1.05rem;font-family:inherit;font-size:0.94rem;font-weight:700;color:#4b5563;cursor:pointer;display:flex;align-items:center;gap:0.5rem;transition:all .15s;}
+  .tab:hover{border-color:#c7cbd1;color:var(--ink);}
+  .tab .ic{font-size:1rem;}
+  .tab .n{font-size:0.72rem;font-weight:800;opacity:.65;font-variant-numeric:tabular-nums;}
+  .tab.active{color:#fff;border-color:transparent;box-shadow:0 2px 8px rgba(16,24,40,.12);}
+  .tab.active .n{opacity:.95;}
+  .tab[data-cat="ai"].active{background:#2563eb;}
+  .tab[data-cat="robotics"].active{background:#7c3aed;}
+  .tab[data-cat="application"].active{background:#0d9488;}
+
+  /* Stacked sections */
+  .section{scroll-margin-top:72px;margin-top:1.7rem;}
+  .sec-head{display:flex;align-items:center;gap:0.5rem;margin-bottom:0.95rem;font-size:1.18rem;font-weight:800;letter-spacing:-0.01em;}
+  .sec-head .bar{width:4px;height:1.2rem;border-radius:2px;flex:none;}
+  .sec-head .ic{font-size:1.15rem;}
+  .sec-head .n{margin-left:0.15rem;font-size:0.74rem;font-weight:800;color:var(--muted);background:#eceef1;border-radius:999px;padding:0.08rem 0.55rem;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;}
+
+  .item{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0.95rem 1.1rem;transition:border-color .15s,box-shadow .15s,transform .15s;}
+  .item:hover{border-color:#d3d6db;box-shadow:0 6px 18px rgba(16,24,40,.07);transform:translateY(-1px);}
+  .head{display:flex;align-items:center;gap:0.45rem;font-size:0.74rem;color:var(--muted);margin-bottom:0.5rem;}
+  .head .cdot{width:7px;height:7px;border-radius:50%;flex:none;}
+  .head .src{font-weight:700;color:#4b5563;}
+  .head .sep{color:#cbd0d6;}
+  .head .time{color:#9aa1ab;font-variant-numeric:tabular-nums;}
+  .title{font-size:1.02rem;font-weight:680;line-height:1.42;color:var(--ink);display:block;}
+  .item:hover .title{color:var(--accent);}
+  .trans{display:block;margin-top:0.4rem;font-size:0.85rem;line-height:1.5;color:#8b9199;font-style:italic;}
+  .trans b{font-style:normal;font-weight:700;color:#9aa1ab;background:#f1f2f4;padding:0.02rem 0.4rem;border-radius:4px;margin-right:0.45rem;font-size:0.72rem;letter-spacing:.02em;}
+  .desc{margin-top:0.5rem;font-size:0.85rem;line-height:1.55;color:#565d68;}
+  .hero .desc{font-size:0.98rem;color:#3a4150;margin-top:0.65rem;}
+
+  footer{max-width:1120px;margin:0 auto;padding:1.5rem;text-align:center;color:#9aa1ab;font-size:0.78rem;border-top:1px solid var(--line);}
+  @media(max-width:760px){.grid{grid-template-columns:1fr;}.hero h2{font-size:1.35rem;}.wrap{padding:1rem;}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+  <a href="../index.html" class="brand"><span class="dot">●</span> AI &amp; 机器人日报</a>
+  <span class="masthead-meta">2026-12-12 · 每日精选 19 条</span>
+</div></div>
+<div class="nav">
+  <a href="../index.html">🏠 首页</a>
+  <a href="2026-12-11.html">← 前一天</a>
+  <a href="2026-12-13.html">后一天 →</a>
+  <span class="spacer"></span>
+  <input type="date" value="2026-12-12" onchange="if(this.value)window.location.href=this.value+'.html'">
+</div>
+<div class="wrap">
+  <div class="hero"><span class="kicker">🔥 今日头条</span><h2><a href="https://zhidx.com/p/619556.html" target="_blank" rel="noopener">超越GPT-6 Luna！北大系创企开源4B决策模型</a></h2><p class="desc">北大系创企开源4B决策模型，超越GPT-6 Luna，在软件工程决策任务中表现优异。</p><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">智东西</span><span class="sep">·</span><span class="time">2026-12-11</span></div></div>
+  <div class="tabs"><a class="tab active" data-cat="ai" href="#sec-ai"><span class="ic">🖥️</span>AI 人工智能<span class="n">9</span></a><a class="tab" data-cat="robotics" href="#sec-robotics"><span class="ic">🤖</span>机器人<span class="n">9</span></a></div>
+  <section class="section" id="sec-ai" data-cat="ai">
+      <div class="sec-head"><span class="bar" style="background:#2563eb"></span><span class="ic">🖥️</span>AI 人工智能<span class="n">9 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://www.ithome.com/1/040/761.htm" target="_blank" rel="noopener">闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易</a><p class="desc">闲鱼发布AI商品及服务规范，禁止境外大模型账号、Token与API中转交易。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">The Verge</span><span class="sep">·</span><span class="time">2026-12-12</span></div><a class="title" href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank" rel="noopener">OpenAI says GPT-6.3 Astra now natively understands video and audio</a><span class="trans"><b>中文翻译</b>OpenAI 表示 GPT-6.3 Astra 现在可以原生理解视频和音频</span><p class="desc">OpenAI发布GPT-6.3 Astra，原生支持视频和音频理解。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EdG9KbjA1OFhTYXIyQWlOYjFSNlRmQjhtRlZzcDBwakJNcjNzYWF3Z0hDclVLQi1WWE44ZXBvS0liOWZ4bGhBdjFWdkVxU3ZKWmxJcEJjRFA?oc=5" target="_blank" rel="noopener">OpenAI和Anthropic已回复欧盟人工智能办公室信息请求-36氪</a></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WMDZQNjdtV3JLMUNiZ2Vmc0ZYOUpRVlp1Um1wc2p2R3pLY0cxWnU5dUpEdEpiNVFHNnNhT2R2eXEycllfNVhzS0VuUVdQdw?oc=5" target="_blank" rel="noopener">通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？</a></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">量子位</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://www.qbitai.com/2026/12/516523.html" target="_blank" rel="noopener">刚刚，OpenAI被曝解散了数学团队</a><p class="desc">OpenAI解散数学团队，成员转向对模型更有用的事。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xczZJWDhPUlBNMGx1ZkRUQlowRktPeWdqblRXWlJnT0VVSFh5OVcxYXdlLVRVYThneXVOTTlRb21JMzU5U1Mzb1ZNLTE?oc=5" target="_blank" rel="noopener">虚幻引擎 5.9 发布：AI 智能体深度入驻编辑器，植被会被爆炸吹弯</a><p class="desc">虚幻引擎5.9发布，AI智能体深度集成编辑器，植被动态响应爆炸。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">界面新闻</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE91bEZkNGxoUVlQN3E1R1dCWHRZaDF6OVU3T09JVjd6LUJvdl9MS1cxUWIzWHNVc2RxTHE1bVp0ZjYwZUNKclFYMmM1QjZBSE12ZmNzRjRLQ2s?oc=5" target="_blank" rel="noopener">亚马逊拟推出多款移动AI设备，AI人工智能ETF平安(512930)标的指数回调蓄势，板块配置机遇凸显</a><p class="desc">亚马逊计划推出多款移动AI设备，AI人工智能ETF平安指数回调蓄势。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">第一财经</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSY0JfU0N5VXVPZVFsOElza1dxYXBzVFlqaXdDZU1NaFd2X0I3V3Facmpsd25sUVJUZDFTNGVvQ2NqaFVqR0syMkFhMlJVVnRaM2xN?oc=5" target="_blank" rel="noopener">港股“大模型”双雄走强</a><p class="desc">港股“双雄”MINIMAX-W和智谱涨超10%和4%。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">财联社</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lc0FEcHEtdE1ibFJWQlg2NTJiNXlOWW1SU2VJdHBGY0RlMTBydVo5OWlEOWpqbFh0Q20teUJhQWhHcWMxLTRsYQ?oc=5" target="_blank" rel="noopener">AI芯片卖爆了？博通“报喜”：收入同比猛增245%，Q4业绩及指引均超预期！</a><p class="desc">博通Q4业绩超预期，AI芯片业务收入同比增长245%。</p></div></div>
+    </section><section class="section" id="sec-robotics" data-cat="robotics">
+      <div class="sec-head"><span class="bar" style="background:#7c3aed"></span><span class="ic">🤖</span>机器人<span class="n">9 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">财联社</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PdTBKSTJka25ja2hhdE9GSGRKTE5DNlNqMG5qSkZGTm83THV6TnNobTRlV0JoYzVHeHJxYXZGUU9HV3lsRlNzSw?oc=5" target="_blank" rel="noopener">苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕</a><p class="desc">苹果计划2027年底前推出桌面机器人，机械臂可移动9英寸屏幕。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">中国经营网</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE14NTBaQlZzMUpTNkFXS0JFd3p0cGtnZUxPY1JEa3Z4WG1aLVU1RlNaWWg0UkhmSzE2TGhJcUVtSnJXTlFGcllkUERLamd0ckJ2eHZ4aGlJZnlxNUpFeTd4LVp3?oc=5" target="_blank" rel="noopener">地瓜机器人王丛：具身智能赛道“降温”是必然 行业距大规模落地还有卡点</a></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">第一财经</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaVGtzWUtvMXZuVklDelpldERyTmxaZm5YQTVtMkhqMUZTVl9WR255MDJPV05DSEJpWGxkOFk0RFFNZWMzNlZPQWRsQ19Lbm04Z180?oc=5" target="_blank" rel="noopener">华正新材：拟50亿元投资建设高端电子基材及IC载板材料智能制造基地</a><p class="desc">华正新材拟投资50亿元建高端电子基材及IC载板材料智能制造基地。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">The Robot Report</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/" target="_blank" rel="noopener">Black Forest Labs acquires mimic robotics</a><span class="trans"><b>中文翻译</b>黑森林实验室收购模仿机器人</span><p class="desc">Black Forest Labs收购瑞士机器人公司mimic robotics，将其作为独立机器人部门运营。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">IEEE Spectrum Robotics</span><span class="sep">·</span><span class="time">2026-12-12</span></div><a class="title" href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5WUnNMamVsX291a3B4LXVydlVtdnU3V2lXVk83elVONDJQLTcwV0pwWlZ3OWpocWNKSW96NUthenFwRDlCRDJSX2twaEdYbGd3OWNNdjR1NWJXVHFWUm5QRWpnZGo1RGsyWk05Tw?oc=5" target="_blank" rel="noopener">Kangaroo, the Bipedal Robot, Leaves the Lab for the Beach</a><span class="trans"><b>中文翻译</b>双足机器人袋鼠离开实验室前往海滩</span><p class="desc">Kangaroo双足机器人首次走出实验室，在海滩上展示其功能。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">The Verge</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPMnZqV3NIeXcxUFdRUXZ4LU9MQnpZejJhRXM1NnM2YmNIWl9HOW9DYUwwVEo1Q1o4V0FOaWF6bmJxaHZadWY4ZnJmYVV6bVU5U3dReFBMREtpcVdNdWRlNnBBdUhsZU1rVnRxWDFMM0hSMDNDVE9uT2tGVjJmZWp3YVZzVWphZEFLUENtNA?oc=5" target="_blank" rel="noopener">The minimalist phones are starting to figure it out</a><span class="trans"><b>中文翻译</b>极简手机开始解决这个问题</span><p class="desc">极简主义手机开始找到发展方向。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Robotics &amp; Automation News</span><span class="sep">·</span><span class="time">2026-12-12</span></div><a class="title" href="https://roboticsandautomationnews.com/2026/12/11/gitex-announces-dedicated-robotics-and-mobility-show-for-september-2027/108477/" target="_blank" rel="noopener">GITEX announces dedicated robotics and mobility show for September 2027</a><span class="trans"><b>中文翻译</b>GITEX 宣布将于 2027 年 9 月举办专门的机器人和移动展会</span><p class="desc">GITEX将于2027年9月举办为期两天的机器人与移动展。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Robotics &amp; Automation News</span><span class="sep">·</span><span class="time">2026-12-12</span></div><a class="title" href="https://roboticsandautomationnews.com/2026/12/11/new-york-robotics-gathering-highlights-growth-of-physical-ai-ecosystem/108476/" target="_blank" rel="noopener">New York robotics gathering highlights growth of physical AI ecosystem</a><span class="trans"><b>中文翻译</b>纽约机器人聚会凸显物理人工智能生态系统的增长</span><p class="desc">纽约机器人聚会展现物理AI生态系统增长态势。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">腾讯新闻</span><span class="sep">·</span><span class="time">2026-12-11</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xNlhXVUdRcTM3NFBvY2FFd205SXE0b2pfMXN6N08yODNwa1JPU3ZwMWZsTkFoQ25mV3JSNXN5MzNMeTlSRTExWFNuT2w1MFh3dndDTnl3?oc=5" target="_blank" rel="noopener">什么是具身智能？为什么说它是AI的“下半场”？</a><p class="desc">具身智能是AI从数字空间向现实任务扩展的关键，通过感知、决策和执行与环境交互。</p></div></div>
+    </section>
+</div>
+<footer>数据来源：80+ 中英文科技与产业媒体（中文优先）· 自动生成于 2026/12/12 04:03:47（北京时间）</footer>
+<script>
+  (function(){
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+    var map = {}; tabs.forEach(function(t){ map[t.getAttribute('data-cat')] = t; });
+    var secs = Array.prototype.slice.call(document.querySelectorAll('.section'));
+    if(!secs.length || !('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var cat = en.target.getAttribute('data-cat');
+          tabs.forEach(function(x){ x.classList.remove('active'); });
+          if(map[cat]) map[cat].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-72px 0px -55% 0px', threshold: 0 });
+    secs.forEach(function(s){ obs.observe(s); });
+  })();
+</script>
+</body>
+</html>
