@@ -1,17 +1,7 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T08:10:53.126Z",
+  "generatedAt": "2026-12-12T09:25:11.219Z",
   "items": [
-    {
-      "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
-      "link": "https://www.ithome.com/1/040/897.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-12T05:30:51.000Z",
-      "summary": "OpenAI发布GPT-6.3 Astra，ChatGPT Plus等享3倍额度。",
-      "summaryZh": ""
-    },
     {
       "title": "中国人形机器人，会重演无人机的“大疆时刻”吗？",
       "link": "https://www.tmtpost.com/8238044.html",
@@ -19,7 +9,17 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-12T05:31:37.000Z",
-      "summary": "中国厂商人形机器人面临美国新规限制，出货量全球占比高但面临合规挑战。",
+      "summary": "中国厂商人形机器人面临美国新规限制，出货量全球领先。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答",
+      "link": "https://www.ithome.com/1/040/972.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-12T08:32:33.000Z",
+      "summary": "OpenAI发布GPT-6.3 Astra，可按时间要求调整回答速度。",
       "summaryZh": ""
     },
     {
@@ -33,13 +33,41 @@
       "summaryZh": ""
     },
     {
-      "title": "雷柏推出 MT760 PRO 办公鼠标：霍尔磁感应侧滚轮、PAW 3220 传感器，229 元",
-      "link": "https://www.ithome.com/1/040/887.htm",
+      "title": "广汽埃安 2027 款 AION i60 激光雷达版上市三个月，累计交付突破 2 万台",
+      "link": "https://www.ithome.com/1/040/974.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-12T04:37:33.000Z",
-      "summary": "雷柏发布MT760 PRO办公鼠标，霍尔磁感应侧滚轮，229元。",
+      "pubDate": "2026-12-12T08:56:04.000Z",
+      "summary": "广汽埃安2027款AION i60激光雷达版三个月交付量超2万台。",
+      "summaryZh": ""
+    },
+    {
+      "title": "地瓜机器人王丛：具身智能赛道“降温”是必然 行业距大规模落地还有卡点",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14NTBaQlZzMUpTNkFXS0JFd3p0cGtnZUxPY1JEa3Z4WG1aLVU1RlNaWWg0UkhmSzE2TGhJcUVtSnJXTlFGcllkUERLamd0ckJ2eHZ4aGlJZnlxNUpFeTd4LVp3?oc=5",
+      "source": "中国经营网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-11T11:35:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WMDZQNjdtV3JLMUNiZ2Vmc0ZYOUpRVlp1Um1wc2p2R3pLY0cxWnU5dUpEdEpiNVFHNnNhT2R2eXEycllfNVhzS0VuUVdQdw?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-11T09:50:16.000Z",
+      "summary": ""
+    },
+    {
+      "title": "通用大模型之外，机器人还需“养成”物理直觉",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sNlNwaUl3cjFYVHR6UjZiNkRlMzFnUFA0Vjgwb1BOajVJMldvZFdnSmdyemMwREZ5YWtGSzVUMF9fQzNGSWpBR1hBdWdRb3hKMThqTg?oc=5",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-12T04:21:43.000Z",
+      "summary": "机器人需独立物理智能体系以应对真实世界变化。",
       "summaryZh": ""
     },
     {
@@ -49,7 +77,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-12T01:56:50.000Z",
-      "summary": "2026中国文化产业投资（深圳）年会聚焦文化产业发展趋势，探讨人工智能与文化产业融合。",
+      "summary": "2026中国文化产业投资（深圳）年会聚焦人工智能与文化产业发展趋势。",
       "summaryZh": ""
     },
     {
@@ -59,27 +87,27 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-11T12:13:24.000Z",
-      "summary": "OpenAI和Anthropic回复欧盟人工智能办公室信息请求。",
+      "summary": "OpenAI和Anthropic回复了欧盟人工智能办公室的信息请求。",
       "summaryZh": ""
     },
     {
-      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-      "source": "Reuters Technology",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-11T21:45:07.000Z",
-      "summary": "",
-      "titleZh": "OpenAI 推出 GPT-6.3 Astra，寻求与 Anthropic 保持同步"
-    },
-    {
-      "title": "宁波落地全市首单人工智能服务责任险 为AI创新兜底",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNX19pcWtVYk1wZVFuaEFvY0g4czcyUmlSZGVSSkpyUFZsOXdXTXUzRzJGQ1VzU254R3ktTzFyWVpVanZBNGdJLVViVTF0d0xRd0ZsWDN6NGZNVUJTWlZhSVZySTM0ejRsNEZfeXdNcw?oc=5",
-      "source": "央广网",
+      "title": "AI芯片卖爆了？博通“报喜”：收入同比猛增245%，Q4业绩及指引均超预期！",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lc0FEcHEtdE1ibFJWQlg2NTJiNXlOWW1SU2VJdHBGY0RlMTBydVo5OWlEOWpqbFh0Q20teUJhQWhHcWMxLTRsYQ?oc=5",
+      "source": "财联社",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-11T12:09:31.000Z",
-      "summary": "宁波首单AI服务责任险落地，为AI创新提供保障。",
+      "pubDate": "2026-12-11T12:57:56.000Z",
+      "summary": "博通Q4业绩超预期，AI芯片业务收入同比猛增245%。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI中国首家实体公司来了：不做大模型，专攻供应链",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqZktFcml0LTZQZF9uT3BfUG9ILW9hU3paTU5udVlHd1BfSy1qVUhvODUtamswOXJBQkFwN09VZFo2OUpZNjdmdk5ZRENGZl94MnB2N2d6cXNBN1p2ZFJUdA?oc=5",
+      "source": "东方财富网",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-11T15:23:47.000Z",
+      "summary": "OpenAI在中国成立首家实体公司，专攻供应链管理与硬件业务。",
       "summaryZh": ""
     },
     {
@@ -89,29 +117,8 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-11T09:35:15.000Z",
-      "summary": "梁文锋投资机器人公司温宇瓦力，DeepSeek领投其种子轮融资。",
+      "summary": "梁文锋投资机器人公司温宇瓦力，DeepSeek领投种子轮融资。",
       "summaryZh": ""
-    },
-    {
-      "title": "“大模型训练搬上天”尚不现实 王兴兴看好的太空算力卡在哪",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IUmdESXh2dXdDV080alRaSnE1b1ZIemcxNkNXaW0yR2F1SVZUNVFkWG5Fbl9aN1FvckNFLUtubDZSdktnLWJjX1hpSUdLS1VXT0gwSTJPdFZpY3FNU0MycE94MWVWZw?oc=5",
-      "source": "每日经济新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-11T13:09:00.000Z",
-      "summary": "太空算力发展面临能源、通信等挑战，与具身智能结合尚需时日。",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-      "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-      "source": "CNBC Tech",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-11T19:00:01.000Z",
-      "summary": "OpenAI发布GPT-6.3 Astra，新模型在编码、专业工作和视觉设计方面表现优异。",
-      "summaryZh": "",
-      "titleZh": "在对其之前的模型反应冷淡之后，OpenAI 宣布推出 GPT-6.3 Astra"
     },
     {
       "title": "AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势",
@@ -122,6 +129,39 @@
       "pubDate": "2026-12-11T16:34:48.000Z",
       "summary": "3000余位嘉宾在深圳探讨AI与机器人产业新趋势。",
       "summaryZh": ""
+    },
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-12T00:11:21.000Z",
+      "summary": "Zoox联合创始人创立新公司Hyprlabs，推出可变形配送机器人Roobot。",
+      "summaryZh": "",
+      "titleZh": "Zoox联合创始人的最新项目是变形送货机器人"
+    },
+    {
+      "title": "Matic is making a robot with arms",
+      "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-11T20:46:00.000Z",
+      "summary": "Matic公司正在研发一款具备机械臂的机器人。",
+      "summaryZh": "",
+      "titleZh": "Matic 正在制造一个有手臂的机器人"
+    },
+    {
+      "title": "Kangaroo, the Bipedal Robot, Leaves the Lab for the Beach",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WUnNMamVsX291a3B4LXVydlVtdnU3V2lXVk83elVONDJQLTcwV0pwWlZ3OWpocWNKSW96NUthenFwRDlCRDJSX2twaEdYbGd3OWNNdjR1NWJXVHFWUm5QRWpnZGo1RGsyWk05Tw?oc=5",
+      "source": "IEEE Spectrum Robotics",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-11T17:33:04.000Z",
+      "summary": "Kangaroo双足机器人首次走出实验室，在海滩上展示其功能。",
+      "summaryZh": "",
+      "titleZh": "双足机器人袋鼠离开实验室前往海滩"
     },
     {
       "title": "Humanoid CEO outlines predictions for humanoid robotics in 2027",
@@ -151,41 +191,8 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-12T01:03:00.000Z",
-      "summary": "自动驾驶新能源汽车规模应用预计2030年实现。",
+      "summary": "自动驾驶新能源汽车将在2030年实现规模应用。",
       "summaryZh": ""
-    },
-    {
-      "title": "The minimalist phones are starting to figure it out",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMnZqV3NIeXcxUFdRUXZ4LU9MQnpZejJhRXM1NnM2YmNIWl9HOW9DYUwwVEo1Q1o4V0FOaWF6bmJxaHZadWY4ZnJmYVV6bVU5U3dReFBMREtpcVdNdWRlNnBBdUhsZU1rVnRxWDFMM0hSMDNDVE9uT2tGVjJmZWp3YVZzVWphZEFLUENtNA?oc=5",
-      "source": "The Verge",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-11T15:00:00.000Z",
-      "summary": "极简主义手机开始找到发展方向。",
-      "summaryZh": "",
-      "titleZh": "极简手机开始解决这个问题"
-    },
-    {
-      "title": "Interview with AMC Robotics CEO: ‘We’d rather be measured on deployments than demos’",
-      "link": "https://roboticsandautomationnews.com/2026/12/11/interview-with-amc-robotics-ceo-wed-rather-be-measured-on-deployments-than-demos/108590/",
-      "source": "Robotics & Automation News",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-11T22:37:47.000Z",
-      "summary": "AMC Robotics CEO强调以实际部署而非演示来衡量公司成就。",
-      "summaryZh": "",
-      "titleZh": "AMC Robotics 首席执行官专访：“我们更愿意通过部署而不是演示来衡量”"
-    },
-    {
-      "title": "AI debt fears and rate hikes slam markets",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbUxwWXYyc3ExYnFySVEtUUYzQXNDQXQ5NWxtSlB3bnc1czk1NnBybHlXMXJkZU10RWMyMnZ3R1BBdENfYW05NHoxZTFaeDk3bEoxZl9mVUtQTG5Pa29VRzZUVEVJaHlKYkxrLWZxR20tT3l5dDVIcFFnRHU1SkNCSDVfdVR4TmlnQ3B5dw?oc=5",
-      "source": "CNBC Tech",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-11T08:20:00.000Z",
-      "summary": "AI债务担忧和利率上升重创市场。",
-      "summaryZh": "",
-      "titleZh": "人工智能债务担忧和加息冲击市场"
     }
   ]
 }
