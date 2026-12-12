@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T11:14:50.631Z",
+  "generatedAt": "2026-12-12T11:59:43.356Z",
   "items": [
     {
       "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
@@ -19,7 +19,17 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-12T05:31:37.000Z",
-      "summary": "中国厂商人形机器人面临美国新规，出货量占比高却面临合规挑战。",
+      "summary": "中国厂商人形机器人面临美国新规限制，出货量全球占比高。",
+      "summaryZh": ""
+    },
+    {
+      "title": "3倍用量！GPT-6.3 Astra干爆Claude，奥尔特曼求原谅，赛博义父又重置了",
+      "link": "https://zhidx.com/p/619745.html",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-11T23:05:40.000Z",
+      "summary": "OpenAI发布GPT-6.3 Astra，性能超越Claude，奥尔特曼称其为真正实力体现。",
       "summaryZh": ""
     },
     {
@@ -29,7 +39,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-12T10:07:22.000Z",
-      "summary": "鹿明机器人获数亿融资，定位为数据工厂，为机器人产业提供数据服务。",
+      "summary": "鹿明机器人获数亿融资，定位为数据工厂，逆势发展。",
       "summaryZh": ""
     },
     {
@@ -40,6 +50,26 @@
       "category": "robotics",
       "pubDate": "2026-12-12T08:56:04.000Z",
       "summary": "广汽埃安2027款AION i60激光雷达版三个月交付量超2万台。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1SaWdzTDB1RnRoVlpmc29aZ1VkTzhCR25HN3h1RDRZT01PTDNzV3Q5bmZsdmtiWjdMdUNNZjhWZGF5clNiT3p3cQ?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-12T01:56:29.000Z",
+      "summary": "马斯克预测，两三年后AI智能体消耗token量将达人类千倍。",
+      "summaryZh": ""
+    },
+    {
+      "title": "GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jNVkwVVFVeEFmaG1kQ3lvempoa1VNdmpoWkxVZXVzcEV0OVpvMVRtU3RZT1Zja2lUaEhLTUswd1RTZVF3Tkw3Zw?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-11T21:34:38.000Z",
+      "summary": "OpenAI发布GPT-6.3 Astra，实现原生音视频理解与自主工作一整天。",
       "summaryZh": ""
     },
     {
@@ -67,17 +97,27 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-12T04:21:43.000Z",
-      "summary": "机器人需独立物理智能体系以应对真实世界变化。",
+      "summary": "机器人需独立物理智能体系以应对现实世界变化。",
       "summaryZh": ""
     },
     {
-      "title": "宇树开源了16项绝活儿！DeepSeek Harness上也能用",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSUDlWWUtxNF9mcURvNHlmLTI5N2xsWjBlVWdqY0FzUTczMWpBUzRzeVNHMXlqSVl1ZXo5LTh1X2xtX05tZi1pMw?oc=5",
-      "source": "智东西",
+      "title": "OpenAI 11月底ARR为500亿美元且环比持平，AI算力链预期承压",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13WV82UFVKZlEyR0FmcW1JSkg0MXN1OVN6aDMyOWgtTDNSZ2dNT2tVNHQzQm1nV25QT1c3R3hiLUltakJOMVd5VTA0TjNMTG9RNW5RZw?oc=5",
+      "source": "虎嗅",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-12T03:08:23.000Z",
-      "summary": "宇树开源机器人技能库，支持多种AI Agent和模型。",
+      "pubDate": "2026-12-12T11:10:55.000Z",
+      "summary": "OpenAI 11月底ARR为500亿美元，远低于预期，算力链投资预期承压。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI算力技术迭代催生新需求，部分PCB设备企业排产至2027年年底",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2TlI3dDFvUUwzeHhZN2Q3NXprSHREZTBXdUs2ZnRrLXNTaXc2OEV1V1B4eDVXYTM5OEliTVl4QnBzM0kwZ2xRSm1hTVk5TVYwVktCMDR4U3k?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-12T00:29:33.000Z",
+      "summary": "部分PCB设备企业订单排至2027年底，景气度持续高位。",
       "summaryZh": ""
     },
     {
@@ -87,37 +127,27 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-12T01:56:50.000Z",
-      "summary": "2026中国文化产业投资（深圳）年会聚焦人工智能与文化产业发展趋势。",
+      "summary": "2026中国文化产业投资（深圳）年会聚焦文化产业发展趋势，探讨人工智能与文化产业融合。",
       "summaryZh": ""
     },
     {
-      "title": "OpenAI和Anthropic已回复欧盟人工智能办公室信息请求",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DOVFnOFc0d2V6MFhkYlBLU1VnS2NSZVdwUlJBdmg0SzM4NFp6dldXaW9jUThPNVJnR0JlQVgtQkF0dlh3cXBpenU5QWx6bzhOLWhuNHVrSTE?oc=5",
-      "source": "界面新闻",
+      "title": "炬芯科技携手艾聆科技，推动端侧AI个人硬件规模化落地",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzQ3JPNVNZeGptUDRHSzRwc3R4WUltWURMaXBDbE91elJGeWxuUmNjbWdtY3lONG4ycnRGb1BtOXZqeU83Ml9LODZCOTV4bkhZblFGTXdobi01eGQwVU1HRkZXdlM?oc=5",
+      "source": "新京报",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-11T12:13:24.000Z",
-      "summary": "OpenAI和Anthropic回复了欧盟人工智能办公室的信息请求。",
+      "category": "application",
+      "pubDate": "2026-12-12T05:56:00.000Z",
+      "summary": "炬芯科技与艾聆科技合作，推动端侧AI个人硬件规模化应用。",
       "summaryZh": ""
     },
     {
-      "title": "只租不卖，英伟达从芯片供应商变身“算力房东”，影响几何？",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85X2dza3lSb1hGZzM5a0pWcHF1QlcwNXRMd3ZsOGM4VE9EN3JNWlp4dE5FODdUYnE3MWFRVGhHUHFva1dDRl9lbXA2bGV1MlZBOGln?oc=5",
-      "source": "第一财经",
+      "title": "打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PeVRrM2NZSmdFU0lBRmg3RDhqdjI4bjFYeEJ4MlZmTWxTem1Va3NCRTZhTnVmcm9KTFhvWFFUYWJFczJpMXlMNXdJcVNnN0hG?oc=5",
+      "source": "凤凰财经",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-11T15:00:44.000Z",
-      "summary": "英伟达转型为算力租赁方，保留计算系统所有权，面临芯片使用寿命和租赁价格波动挑战。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI芯片卖爆了？博通“报喜”：收入同比猛增245%，Q4业绩及指引均超预期！",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lc0FEcHEtdE1ibFJWQlg2NTJiNXlOWW1SU2VJdHBGY0RlMTBydVo5OWlEOWpqbFh0Q20teUJhQWhHcWMxLTRsYQ?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-11T12:57:56.000Z",
-      "summary": "博通Q4业绩超预期，AI芯片业务收入同比激增245%。",
+      "category": "robotics",
+      "pubDate": "2026-12-12T07:45:19.000Z",
+      "summary": "蚂蚁ATEC2026在香港举办，机器人完成上山“越野”挑战，检验具身智能能力。",
       "summaryZh": ""
     },
     {
@@ -128,16 +158,6 @@
       "category": "robotics",
       "pubDate": "2026-12-12T03:28:00.000Z",
       "summary": "大湾区探索将“老师傅”经验转化为机器人智慧。",
-      "summaryZh": ""
-    },
-    {
-      "title": "自动驾驶新能源汽车将规模应用",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XOHdhVllKY0Z2ckZyeUdzaDBEOE1wdXZ1NzlBVF9oN0VkX212Q2Rvb0pKbnNXdGVJc1RZdFlCSTJlczF6OE1yMk5zU3JBb2tYZEdhZUdzNHVnbDJWckdNSGtzSEF0bzFxcHotTngzQmFzdkQ4YW1Z?oc=5",
-      "source": "中国经济网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-12T01:03:00.000Z",
-      "summary": "自动驾驶新能源汽车将在2030年实现规模应用。",
       "summaryZh": ""
     },
     {
@@ -158,7 +178,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-11T20:46:00.000Z",
-      "summary": "Matic公司正在研发一款配备机械臂的机器人。",
+      "summary": "Matic公司正在研发一款具有机械臂的机器人。",
       "summaryZh": "",
       "titleZh": "Matic 正在制造一个有手臂的机器人"
     },
@@ -184,6 +204,16 @@
       "summaryZh": ""
     },
     {
+      "title": "自动驾驶新能源汽车将规模应用",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XOHdhVllKY0Z2ckZyeUdzaDBEOE1wdXZ1NzlBVF9oN0VkX212Q2Rvb0pKbnNXdGVJc1RZdFlCSTJlczF6OE1yMk5zU3JBb2tYZEdhZUdzNHVnbDJWckdNSGtzSEF0bzFxcHotTngzQmFzdkQ4YW1Z?oc=5",
+      "source": "中国经济网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-12T01:03:00.000Z",
+      "summary": "自动驾驶新能源汽车将在2030年实现规模应用。",
+      "summaryZh": ""
+    },
+    {
       "title": "FMC³ Robotics wins both RoboSynChallenge stages",
       "link": "https://roboticsandautomationnews.com/2026/12/12/fmc%c2%b3-robotics-wins-both-robosynchallenge-stages/108603/",
       "source": "Robotics & Automation News",
@@ -204,16 +234,6 @@
       "summary": "AMC Robotics CEO强调以实际部署而非演示来衡量公司实力。",
       "summaryZh": "",
       "titleZh": "AMC Robotics 首席执行官专访：“我们更愿意通过部署而不是演示来衡量”"
-    },
-    {
-      "title": "[第十六届中国航展特别报道]AI赋能无人机 超强挂载搭配自主决策",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaZlhmUWVLckItRVQtd1BrVW5lZWM5VDhpMEZhQktQdy1FdERaODFFeHBDU2RPZ2VqZGNOem9FUXd4OFFoelo2RUR3d1VITERIQnhFNF90cFFFSXF6TzJveE5pWjBMMnBjOVcyb3draFVtUXl6bWc?oc=5",
-      "source": "央视网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-12T04:48:00.000Z",
-      "summary": "航展展示AI赋能无人机，具备超强挂载与自主决策能力。",
-      "summaryZh": ""
     }
   ]
 }
