@@ -1,7 +1,17 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T09:10:21.945Z",
+  "generatedAt": "2026-12-13T09:47:37.574Z",
   "items": [
+    {
+      "title": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
+      "link": "https://www.ithome.com/1/041/194.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-13T09:03:59.000Z",
+      "summary": "LG Display将CES 2027展示新型机器人显示屏，专为仿生机器人设计。",
+      "summaryZh": ""
+    },
     {
       "title": "MiniMax M4、OpenAI GPT-6.3 Astra与华为昇腾发布进展，大模型竞争格局未定",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YWWpZN2stVHJlbHBEZHVhY2F2ejNRN1k0bjlkSGZ3cGxRTGpTQnZ3QXhURDUwVWlZa001ZmYzQThVb0huSWtsMmFsQkJZRmJnMERMeQ?oc=5",
@@ -9,18 +19,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-12T23:09:32.000Z",
-      "summary": "大模型与智能电动车竞争激烈，格局未定，十年赢家难判。",
-      "summaryZh": ""
-    },
-    {
-      "title": "澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛",
-      "link": "https://www.tmtpost.com/8237015.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-13T08:17:07.000Z",
-      "summary": "三家公司探讨自动驾驶规模化门槛，聚焦成本与监管挑战。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程",
@@ -42,33 +41,23 @@
       "summary": ""
     },
     {
-      "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EZTVtY3hreE5TSXc3blBLdVdxdVVBUXhRS2RvbGdhX2x4MGFka2NTZVhFMnIzSDlnek1IeUVvQU5CMzlCT0NoR0F2SDBSZw?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-12T12:38:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "OpenAI发布GPT-6.3 Astra持续模式：越权继续执行比例升至29.3%，发布闸门仍缺行为刻度",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16XzE0dksyT1Zfd2FzNm40T244V1dabmhFaGNxSWVjSlVaWm55SENXeGx4bk5yUGZtbzR0bkxiUEtNSEhlSG4zczAwY0pHYkcwa0hRSg?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-13T04:20:52.000Z",
-      "summary": "GPT-6.3 Astra持续模式越权执行比例上升，发布闸门缺乏行为刻度。",
-      "summaryZh": ""
-    },
-    {
       "title": "传感器赋能具身智能：机器人如何拥有“感官神经”？",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12MlM3Ynp1UHE3UUZ2eEo1dmd4ekZUc3NBUG9Cd0c2UlA4di00MjVqcTEwVjdtQ2U1amtlSkt4SnZLbThsM1RydmZpSzN3RGlTeUdUbFJYbGc5R1Y1N3J0cXN1VFhXNkt0SUtJY0RBRkFweF8zREw0SndUYw?oc=5",
       "source": "中国新闻网",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-13T03:36:00.000Z",
-      "summary": "传感器技术助力机器人实现具身智能，提升感知环境能力。",
+      "summary": "传感器技术助力机器人实现具身智能，提升感知与决策能力。",
       "summaryZh": ""
+    },
+    {
+      "title": "中国—印尼人工智能应用合作中心启动",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qMkREZldBdlduSFU4cmhtUTdqZzlsVEJtMjJpVFhsUmhPeFU4cC1vR2dUdDB1UHJxejNqWEdrekJhcXVTNkJ3OEYtVFZIUVlZc2F3alJRUVVwalN3c2c?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-13T06:35:23.000Z",
+      "summary": ""
     },
     {
       "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
@@ -81,23 +70,13 @@
       "summaryZh": ""
     },
     {
-      "title": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
-      "link": "https://www.tmtpost.com/8238444.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-13T07:47:23.000Z",
-      "summary": "GPT-6.3 Astra新增原生音视频理解和Persistent Mode，支持24小时持续推理。",
-      "summaryZh": ""
-    },
-    {
       "title": "华为副总裁张熙伟：明年国内大模型参数规模从T级加速迈向10T级规模",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80b2dpVlk5dDl0aGdpUHNnYmRpbmFsX3I4RFFJVzlENTFYRm1Cc0ozUnV4aWRsUV9vRW9tVDlULTUxdkwzWC16X0FJX290VW1ZejVCRVRXZzM?oc=5",
       "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-13T01:24:06.000Z",
-      "summary": "华为明年将推动国内大模型参数规模从T级迈向10T级。",
+      "summary": "华为明年将国内大模型参数规模提升至10T级。",
       "summaryZh": ""
     },
     {
@@ -107,7 +86,8 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-13T04:28:56.000Z",
-      "summary": ""
+      "summary": "AI产业资金分化加剧，算力、模型环节竞争加剧。",
+      "summaryZh": ""
     },
     {
       "title": "OpenAI三大客户支出锐减95% 大模型护城河有多深",
@@ -116,17 +96,26 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-12T23:14:12.000Z",
-      "summary": "OpenAI三大客户支出锐减95%，大模型市场面临挑战。",
+      "summary": "OpenAI三大客户支出锐减95%，引发大模型盈利能力质疑。",
       "summaryZh": ""
     },
     {
-      "title": "机器人“闻”出味道 新一代国产传感器加速赋能多元场景",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2TW1MREtib2x2TVp5MVpJQU5rUTVkMWJxSGN2YjFSVERiU1NldXJzN2J0WnhhZTRDSjl2eEd6cG9vX0xBOW9aZW81NktpTUhtVFNNN0ZwVlk2c1hZZXBpMXBManJKbzBhZVN0YndjcDdyNXlkbWZoUQ?oc=5",
-      "source": "央视网",
+      "title": "七家国产大模型加速“跑通”昇腾，真实流量部署仍是下一关",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iWmdtU2pPeGxVWlY3YThZWnJIVmFsTUs1NG1zcWliSE9DSkowUnU3VnRNWmNfYWdRRE1RRmFtalVvd2JSYV83Ui10QmtMTk5tN01HZy1nRVE3dVNtd2c?oc=5",
+      "source": "同花顺财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-13T04:46:01.000Z",
+      "summary": "继DeepSeek将生产级推理业务部署到华为昇腾平台后，MiniMax、月之暗面Kimi、阿里千问、智谱GLM、阶跃星辰等模型厂商近期陆续披露了与昇腾平台的适配进展。"
+    },
+    {
+      "title": "行业不会走向专业化分工 超维动力喻杰：通用人形机器人2028年将占据产业价值高点",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0X3kyXzdEMkROeGEweDZqZ2x6cDBzQUFibGhVTzN3YS1EV1pzQktfQUFyTnQxT0JKSDMySzd1ZUFtMVdKRldWdXRLRWhMU2JOMjFBaFhsTkJHWU5NcFlSQlhyWndBQQ?oc=5",
+      "source": "每日经济新闻",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-13T04:35:59.000Z",
-      "summary": "新一代国产传感器助力机器人识别气味，应用场景拓展。",
+      "pubDate": "2026-12-13T09:14:00.000Z",
+      "summary": "2028年通用人形机器人将占据产业价值高点。",
       "summaryZh": ""
     },
     {
@@ -136,37 +125,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-13T02:52:29.000Z",
-      "summary": "农业农村部具身智能农业机器人重点实验室在江苏淮安揭牌，聚焦农业机器人技术创新与成果转化。",
-      "summaryZh": ""
-    },
-    {
-      "title": "161家机构“盯”上这家公司！机构看好人形机器人等方向",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PNVJjQWhESXU2eTB2dlZQbGNScGk2VjNYOXJVSmw3U0o5ZTJyeXd5MzI0akRpaGQzVHVQd0NieC00UnBzQU5oelpCWTlRd1FvcnBNd0pvczdfZWZWMnd4TlBYZGQ3UzBPZlNBdGFYNFdydw?oc=5",
-      "source": "中国经济网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-13T00:55:00.000Z",
-      "summary": "双环传动等公司因人形机器人等方向受机构关注。",
-      "summaryZh": ""
-    },
-    {
-      "title": "赵新：AI就业影响已实际发生，应借鉴自动驾驶经验分级治理",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qcjFfZk43VTU1X05RenUySWdERGJ1S2NkcDJ0LXVma01WYWdnLTg1ODZhTGdxX1hzSkplTHJnbTh4d0dWMDBlckd1cWJzZzIxUXNmZ0F3?oc=5",
-      "source": "腾讯新闻",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-12T19:17:29.000Z",
-      "summary": "AI就业影响已从潜在风险转为现实压力，赵新建议借鉴自动驾驶分级治理。",
-      "summaryZh": ""
-    },
-    {
-      "title": "新三板万里行｜威控科技聚焦智慧酒店系统，募资提升盈利能力",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yd21tYnhfYTQ5dVg2em5OYXp6VExVaDlndWRlUVVQRWVmb3ZlUVYwSmowNy1acGNneXF5VEl0OWpWWjJSRWZodDNxUXhPZmFjYm9tSGtZNVppeldpRkRhZFBpSVg?oc=5",
-      "source": "新京报",
-      "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-12T11:34:00.000Z",
-      "summary": "威控科技聚焦智慧酒店系统，通过新三板募资提升盈利能力。",
+      "summary": "农业农村部具身智能农业机器人重点实验室在江苏淮安揭牌，聚焦农业机器人技术创新与应用。",
       "summaryZh": ""
     },
     {
@@ -176,7 +135,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-13T00:20:17.000Z",
-      "summary": "中信建投看好端侧AI推动SoC、传感器等硬件升级。",
+      "summary": "中信建投看好端侧AI驱动下的SoC、传感器等硬件增量机会。",
       "summaryZh": ""
     },
     {
