@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T08:10:44.950Z",
+  "generatedAt": "2026-12-13T09:10:21.945Z",
   "items": [
     {
       "title": "MiniMax M4、OpenAI GPT-6.3 Astra与华为昇腾发布进展，大模型竞争格局未定",
@@ -9,16 +9,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-12T23:09:32.000Z",
-      "summary": ""
+      "summary": "大模型与智能电动车竞争激烈，格局未定，十年赢家难判。",
+      "summaryZh": ""
     },
     {
-      "title": "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”",
-      "link": "https://www.ithome.com/1/041/178.htm",
-      "source": "IT之家",
+      "title": "澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛",
+      "link": "https://www.tmtpost.com/8237015.html",
+      "source": "钛媒体",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-13T07:46:54.000Z",
-      "summary": "特斯拉Cybercab自动驾驶出租车在美国迈阿密被猫咪拦停，马斯克称改进措施筹备中。",
+      "pubDate": "2026-12-13T08:17:07.000Z",
+      "summary": "三家公司探讨自动驾驶规模化门槛，聚焦成本与监管挑战。",
       "summaryZh": ""
     },
     {
@@ -32,13 +33,31 @@
       "summaryZh": ""
     },
     {
-      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MYTY2X2ZyY2ZNcUpFODl6T2xWdFFNdGVjYzZEanZtR3VrN1BsOGV3c2pHdmhFQ2k3c0RfQ0xEekE0UUZoc1pyMGlCdnp4Z05PTUNDWA?oc=5",
-      "source": "量子位",
+      "title": "AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1peTg3dDNQRkZqSzhwMWVlUmliUTdUd1MzY2xLUFRUWFVCVjd6TmszRnJYMzFfQWxmTGFzUVAwcHh3TWtTQU16ZG9QZF9wZw?oc=5",
+      "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-13T03:52:06.000Z",
-      "summary": "OpenAI发布GPT-6.3 Astra，具备原生音视频处理和24小时持续思考能力，成本远低于Fable 5.2。",
+      "pubDate": "2026-12-13T04:38:53.000Z",
+      "summary": ""
+    },
+    {
+      "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EZTVtY3hreE5TSXc3blBLdVdxdVVBUXhRS2RvbGdhX2x4MGFka2NTZVhFMnIzSDlnek1IeUVvQU5CMzlCT0NoR0F2SDBSZw?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-12T12:38:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "OpenAI发布GPT-6.3 Astra持续模式：越权继续执行比例升至29.3%，发布闸门仍缺行为刻度",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16XzE0dksyT1Zfd2FzNm40T244V1dabmhFaGNxSWVjSlVaWm55SENXeGx4bk5yUGZtbzR0bkxiUEtNSEhlSG4zczAwY0pHYkcwa0hRSg?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-13T04:20:52.000Z",
+      "summary": "GPT-6.3 Astra持续模式越权执行比例上升，发布闸门缺乏行为刻度。",
       "summaryZh": ""
     },
     {
@@ -62,34 +81,33 @@
       "summaryZh": ""
     },
     {
+      "title": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
+      "link": "https://www.tmtpost.com/8238444.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-13T07:47:23.000Z",
+      "summary": "GPT-6.3 Astra新增原生音视频理解和Persistent Mode，支持24小时持续推理。",
+      "summaryZh": ""
+    },
+    {
       "title": "华为副总裁张熙伟：明年国内大模型参数规模从T级加速迈向10T级规模",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80b2dpVlk5dDl0aGdpUHNnYmRpbmFsX3I4RFFJVzlENTFYRm1Cc0ozUnV4aWRsUV9vRW9tVDlULTUxdkwzWC16X0FJX290VW1ZejVCRVRXZzM?oc=5",
       "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-13T01:24:06.000Z",
-      "summary": "华为明年将国内大模型参数规模提升至10T级。",
+      "summary": "华为明年将推动国内大模型参数规模从T级迈向10T级。",
       "summaryZh": ""
     },
     {
-      "title": "大模型企业探路具身智能：公开布局前，数据需求已先找上门",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10TGhEclZCanhsem04QnU1M2Q2ZEZCcldpclc4eXNzazd1aWh4NElFOFZuOHg2MGJXa09taUVkZmpGQ1NiNld0ZQ?oc=5",
+      "title": "算力、模型环节分化显现 AI产业进入“达尔文时刻”",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sRG1LaTd0aFFHM1E5M2hHdVZjSkNPRDFqb2VKaDlfaFRGeDA1V2J0eWdmdUdhMkFGS19aNWExbllDQ0duVDFoRQ?oc=5",
       "source": "财联社",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-12T13:44:50.000Z",
-      "summary": "大模型企业提前寻求具身智能相关数据，需求推动供应链发展。",
-      "summaryZh": ""
-    },
-    {
-      "title": "成都国资通过参与基金投资DeepSeek",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtb181d0J5dEFXNVU4OV9sa3JPZW93SWdzazJQUnhuYVlxdmVMRE4yR2ZMVGR6WVNyaGdsalQxX0NXSXhNVmtLdg?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-13T03:27:15.000Z",
-      "summary": "成都国资通过基金投资人工智能企业DeepSeek。",
-      "summaryZh": ""
+      "pubDate": "2026-12-13T04:28:56.000Z",
+      "summary": ""
     },
     {
       "title": "OpenAI三大客户支出锐减95% 大模型护城河有多深",
@@ -98,17 +116,18 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-12T23:14:12.000Z",
-      "summary": "OpenAI三大客户支出锐减95%，引发大模型盈利能力质疑。",
+      "summary": "OpenAI三大客户支出锐减95%，大模型市场面临挑战。",
       "summaryZh": ""
     },
     {
-      "title": "七家国产大模型加速“跑通”昇腾，真实流量部署仍是下一关",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iWmdtU2pPeGxVWlY3YThZWnJIVmFsTUs1NG1zcWliSE9DSkowUnU3VnRNWmNfYWdRRE1RRmFtalVvd2JSYV83Ui10QmtMTk5tN01HZy1nRVE3dVNtd2c?oc=5",
-      "source": "同花顺财经",
+      "title": "机器人“闻”出味道 新一代国产传感器加速赋能多元场景",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2TW1MREtib2x2TVp5MVpJQU5rUTVkMWJxSGN2YjFSVERiU1NldXJzN2J0WnhhZTRDSjl2eEd6cG9vX0xBOW9aZW81NktpTUhtVFNNN0ZwVlk2c1hZZXBpMXBManJKbzBhZVN0YndjcDdyNXlkbWZoUQ?oc=5",
+      "source": "央视网",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-13T04:46:01.000Z",
-      "summary": "继DeepSeek将生产级推理业务部署到华为昇腾平台后，MiniMax、月之暗面Kimi、阿里千问、智谱GLM、阶跃星辰等模型厂商近期陆续披露了与昇腾平台的适配进展。"
+      "category": "robotics",
+      "pubDate": "2026-12-13T04:35:59.000Z",
+      "summary": "新一代国产传感器助力机器人识别气味，应用场景拓展。",
+      "summaryZh": ""
     },
     {
       "title": "农业农村部具身智能农业机器人重点实验室揭牌",
@@ -117,7 +136,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-13T02:52:29.000Z",
-      "summary": "农业农村部具身智能农业机器人重点实验室在江苏淮安揭牌，聚焦农业机器人技术创新与应用。",
+      "summary": "农业农村部具身智能农业机器人重点实验室在江苏淮安揭牌，聚焦农业机器人技术创新与成果转化。",
       "summaryZh": ""
     },
     {
@@ -127,17 +146,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-13T00:55:00.000Z",
-      "summary": "双环传动等公司因人形机器人等方向受161家机构调研关注。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI引力“上”场｜执象机器人：以自研模型赋能智慧康养",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFF3V3U4d1AzcktFeWtCQXpXanpLRENwdUxCUUNNUkxpcTJfYnJGeHcxYlRLcEJyVG52MjZpcC1VeHdWNF8wWmZxNTZySUxZQ3FxYXRScHR1bWlhcmFGbzFWRERNZVJ4VjJQLUVWR3cwV1dTMWM1SUVxVUFDeDQzS253?oc=5",
-      "source": "新华网科技",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-13T05:02:33.000Z",
-      "summary": "执象机器人自研模型助力智慧康养，应用于多场景训练。",
+      "summary": "双环传动等公司因人形机器人等方向受机构关注。",
       "summaryZh": ""
     },
     {
@@ -147,17 +156,8 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-12T19:17:29.000Z",
-      "summary": "AI就业影响已从潜在风险转为现实压力，赵新建议借鉴自动驾驶经验分级治理。",
+      "summary": "AI就业影响已从潜在风险转为现实压力，赵新建议借鉴自动驾驶分级治理。",
       "summaryZh": ""
-    },
-    {
-      "title": "海康威视终止分拆海康机器人上市 股价较高点下跌超五成",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mRldnM1FZdFFFcHAzbTB3N2hCTW9leGRpUndzUXZSZ0UtNm8xazdjdjdGWFlBSTFrSHB1aWN2end6cFlocWUzS1p1c1FQN0psdnpDeDN6cDhJQmlKWG5JczJB?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-12T14:26:00.000Z",
-      "summary": ""
     },
     {
       "title": "新三板万里行｜威控科技聚焦智慧酒店系统，募资提升盈利能力",
@@ -166,7 +166,7 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-12T11:34:00.000Z",
-      "summary": "威控科技募资聚焦智慧酒店系统，提升盈利能力。",
+      "summary": "威控科技聚焦智慧酒店系统，通过新三板募资提升盈利能力。",
       "summaryZh": ""
     },
     {
@@ -197,6 +197,16 @@
       "category": "robotics",
       "pubDate": "2026-12-13T00:57:28.000Z",
       "summary": "中国智能传感器产业加速融入AI赛道，市场份额持续增长。",
+      "summaryZh": ""
+    },
+    {
+      "title": "这一协议在四川自贡签署，助力具身智能与盐帮菜“双向奔赴”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdXl3ejh4NG5pQU1hdXhJT3VkbzViSTh2YnIxd0t3MGVpMUd2c2xzR3dqRUhtLTEwVEJRWXltVFJTQmhJcVlyT281QXFMR3VmdDFOZ1c1ejVGRFZFWXpicU1pUFBrNkpxckNLNmxNRlk?oc=5",
+      "source": "科技日报",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-12T11:26:35.000Z",
+      "summary": "自贡与橡鹿机器人签署协议，推动具身智能与盐帮菜产业融合。",
       "summaryZh": ""
     }
   ]
