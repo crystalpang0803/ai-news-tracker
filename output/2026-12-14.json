@@ -1,16 +1,15 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T08:45:19.385Z",
+  "generatedAt": "2026-12-14T09:33:33.965Z",
   "items": [
     {
-      "title": "小鹏人形机器人定价超30万元：何小鹏的机器人会比汽车更赚钱吗？",
-      "link": "https://www.tmtpost.com/8238912.html",
+      "title": "GPT-6.3影视级大片刷屏，LLM正在吞噬视频模型？",
+      "link": "https://www.tmtpost.com/8239199.html",
       "source": "钛媒体",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-14T03:48:23.000Z",
-      "summary": "小鹏人形机器人定价超30万元，何小鹏称机器人业务利润有望超汽车业务。",
-      "summaryZh": ""
+      "category": "ai",
+      "pubDate": "2026-12-14T05:20:18.000Z",
+      "summary": "这场较量的终局，远非谁“吞噬”谁，而是一场深度的分工与合流。"
     },
     {
       "title": "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人",
@@ -20,6 +19,16 @@
       "category": "robotics",
       "pubDate": "2026-12-14T08:10:36.000Z",
       "summary": "2027年北京亦庄人形机器人半马取消遥控操作和备用机器人，强调自主性和稳定性。",
+      "summaryZh": ""
+    },
+    {
+      "title": "赛力斯发布物理 AI 品牌 AIROB，12 月 17 日将发布首款消费级四足机器人",
+      "link": "https://www.ithome.com/1/041/560.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-14T07:18:37.000Z",
+      "summary": "赛力斯发布物理AI品牌AIROB，12月17日将发布首款消费级四足机器人。",
       "summaryZh": ""
     },
     {
@@ -42,13 +51,22 @@
       "summary": ""
     },
     {
+      "title": "测完 GPT-6.3 Astra，我连夜加入 OpenAI 粉丝团",
+      "link": "https://www.tmtpost.com/8239333.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-14T07:44:09.000Z",
+      "summary": "模型卷到今天，跑分已经卷出边际效应了，交互和信任反而成了最稀缺的东西。"
+    },
+    {
       "title": "不止DeepSeek，Kimi、Minimax等多家大模型厂商和昇腾合作",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zaWdPTk8wUG9MTmVlV2xsXzJ3anZ0Smc4U25ZeUR1OG5CVHlaY2diUGdqV016QW16RzVXZ2pzQWpQc1ZMWl9qcw?oc=5",
       "source": "财联社",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-14T01:53:16.000Z",
-      "summary": "多家大模型厂商与昇腾合作，共同推进AI模型预训练和开源软件生态建设。",
+      "summary": "多家大模型厂商与昇腾合作，共同推进AI技术发展。",
       "summaryZh": ""
     },
     {
@@ -58,18 +76,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-13T09:56:00.000Z",
-      "summary": "MiniMax凭借大模型M4实现股价反弹，跻身国产AI模型前列。",
+      "summary": "MiniMax凭借大模型M4股价反弹，市值回升，成为国产AI模型新标杆。",
       "summaryZh": ""
     },
     {
-      "title": "对齐原厂，阿里云百炼平台将调整 DeepSeek 模型闲时策略",
-      "link": "https://www.ithome.com/1/041/573.htm",
-      "source": "IT之家",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "link": "https://www.qbitai.com/2026/12/516805.html",
+      "source": "量子位",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-14T07:55:40.000Z",
-      "summary": "阿里云百炼平台调整DeepSeek模型闲时策略，扩大空闲时段优惠覆盖范围。",
-      "summaryZh": ""
+      "pubDate": "2026-12-13T14:35:32.000Z",
+      "summary": "量子计算将以“双指数规律”增长。"
     },
     {
       "title": "中信证券：GPT-6.3 Astra升级音视频感知，推动机器人研发与验证提速",
@@ -79,6 +96,15 @@
       "category": "ai",
       "pubDate": "2026-12-14T05:07:22.000Z",
       "summary": "中信证券：GPT-6.3 Astra升级音视频感知，推动机器人研发与验证提速。"
+    },
+    {
+      "title": "“AI 已经破解了RSA-2048，”这条传闻刚传开，OpenAI 和 Anthropic 就罕见地发布了联合声明，随后，Anthropic 又限制了用户用Claude 研究破解主流密码技术的新方法， 研究都开始设限了，RSA 真的出事了吗？ 两家公司提到在测试中发现了部分在用密码技术的弱点",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BN3U4WW10cWI1cHhvYXFEbloydWctZE1lbktYWDV0dTl5LVZZWlNzQVFHU0pqcmllZXNfQ2hJdHo4TGhGSVNWUjNJa3hwdW9qVmc5VlZn?oc=5",
+      "source": "腾讯新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-13T12:51:48.000Z",
+      "summary": "“AI 已经破解了 RSA-2048。"
     },
     {
       "title": "国投智能：公司相关AI技术已在保安机器人等对应场景落地应用",
@@ -91,8 +117,17 @@
       "summaryZh": ""
     },
     {
-      "title": "突发，MiniMax开源黑科技，AI PC能让SSD跑大模型了？-36氪",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vaVVYckJ6bF8xZ1ZBTGZxcEVMTUNFWFdiZjRWZlZucllLRU9VV3R4bERma1JPVE4tS002UVU0R1NjUVBxaWxPVE9JSlRIc3Y3?oc=5",
+      "title": "“一老一小”政策落地，养老机器人迎来“体验区时代”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LVTNZSGtycDFKNVNCU3JTRTQ0cmRxS3NkOGVUUkxDaGVNTWRsOEFwb29ocm40M21vZDlmOWs3STdKX1RVaW53cS1jRUE3RldyNFdnSlhCRlZKc0g5ajdNTzhxQ28?oc=5",
+      "source": "光明网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-14T04:03:48.000Z",
+      "summary": "国家发展改革委等四部门印发《“一老一小”服务体系建设实施方案》提出支持养老、托育机构、应用智能管理服务、智慧消防安防等系统推动养老机构配置智能健康监测、辅助器具等设备鼓励发展适合养老场景的人工智能体、服务机器人、智能穿戴设备…"
+    },
+    {
+      "title": "突发，MiniMax开源黑科技，AI PC能让SSD跑大模型了？",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HSjJGdDhvLXBTUGlfa1c2X1hfS0VXRUZremtLNU50ekNweFdWUHZSc3pyR2Z4cnB6ODFCa0QwYVRTRHhfZmJVUnpBRUNHUQ?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
@@ -100,23 +135,62 @@
       "summary": ""
     },
     {
-      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rZW55akJ3VmtvYXBjYTl3Nmhja01rcW0xaU1SbWotNnd2QllEUW1aemcwbnM1SloxRzJLVFNtWTRKald5QlZVRkU2QmxrT2o1VHNHeg?oc=5",
-      "source": "量子位",
+      "title": "新加坡与AWS签署谅解备忘录，深化数据中心及人工智能领域合作",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkeXh0c0p2OGotRGZSdnNqR05PYmRIUVpYeUw4anpET0VEcG92dmxMN0ZNUDIwdDM2cHFycmszMnlUQll0emU0TjJ3OC01bmY1bWJzUFl4b0Q?oc=5",
+      "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-13T14:35:32.000Z",
+      "pubDate": "2026-12-14T03:08:52.000Z",
       "summary": ""
     },
     {
-      "title": "AI进化速递丨MiniMax订阅上线DeepSeek Flash模型",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83eDBrUFc3d1c3cWNLZXRaY1VwZllZRGc5VWl2bWdmRmR1ZUI0a2x6c2FPbmdFNmdLV2ZOSTMzcFQ4OHM5djhlR0FxMkRfazNh?oc=5",
-      "source": "第一财经",
+      "title": "增强伺服实时控制下沉关节端，ADI全集成伺服电机驱控芯片赋能灵巧手开发升级",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuSFVoLUVTSzd4VUJRaXh2MmVkd0pKTFhGV0NWNkh0Y3Nqd2hRUzc4VkdyR2pEYnZsYWdIcHpzV1o2MXV2SjAtaENaemctVWJsUVhXbUtuUQ?oc=5",
+      "source": "与非网",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-13T12:52:16.000Z",
-      "summary": "MiniMax订阅推出DeepSeek Flash模型。",
+      "category": "robotics",
+      "pubDate": "2026-12-14T01:30:00.000Z",
+      "summary": "ADI全集成伺服电机驱控芯片助力灵巧手开发升级。",
       "summaryZh": ""
+    },
+    {
+      "title": "物理AI高开！阶段反弹11%，12月人形机器人缘何走强？",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVnczblVCOXRTcEtNTy1COU9TVEl2cmN0X2pmcVZaLTFpVHVrZS1XUDE2eHJaaXZ4S2FWUXY1UjdHMy1lY29tSllLVUN5M1BjeXh4NlZNMmlkS0xxaTVfMmh1NFowYnVWR1ZsN3kzejZsOFVELUtVQU5PcUFlVUYydGVhZ29kN2xUVmNtWQ?oc=5",
+      "source": "21财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-14T02:18:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "农业农村部具身智能农业机器人重点实验室在淮安揭牌",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10LV9lQTZUUUgtYTdSNHc4cFZPdVZUb3BxYndLYmRYOTBwUjBRQUNrUGZDTVY2ZUpwMXlSYlV0bWJ2NkJKZGluUzlOSlRtNlNmTGJuMWkzcWNabGI0b3RNcmJNVjItb2szOE1oclQ0TlE?oc=5",
+      "source": "央广网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-14T05:32:02.000Z",
+      "summary": "农业农村部具身智能农业机器人重点实验室在淮安揭牌。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI 爆改的外卖“必吃榜”，正在给所有人“投毒”",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wX3h1Skg2NEoxbTJoT2hOdVc0NzFUWWQtRlVNTXZZYW9TRGxCY0RUSGJyZ1JIM1lEcml3eXJsOFBMSV90SkE1TzBINUt0RFNYbU5PaA?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-13T11:50:54.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Why agriculture is a healthy proving ground for AI and robotics",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcFdIU1dsZi01SWQwa05aRWtibXBZRTNUVXp0dmxKcVFiZ21mcEZ2UEs1VkppSE9wUWM2dFZWelpiV3hvWHVoQW4xc0RHcmo1cTNrX2JGa29QVkladDhnRXZNSU1hMHBkOXJEa0h4cjBVR2lQNGpydTFROGNnSERDdlUxdXMzaWFDXy1LMHM5YkNjMWNkZ290TnNwS0hDOVdL?oc=5",
+      "source": "TechCrunch",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-13T20:00:00.000Z",
+      "summary": "农业成为AI和机器人技术测试的严苛环境。",
+      "summaryZh": "",
+      "titleZh": "为什么农业是人工智能和机器人技术的健康试验场"
     },
     {
       "title": "机器人穿汉服起舞， “AI+电商”在曹县碰撞出什么火花？",
@@ -135,75 +209,8 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-14T01:21:20.000Z",
-      "summary": "身边的·消费新潮丨这个“掌勺”机器人，我打9分！"
-    },
-    {
-      "title": "大模型时代提升主流媒体传播效能的基本认识与关键环节",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGdkVtNU5zZENaank4SzdJUXN2MnBoWFVaVkVvcGlVb1hKRTYtb25Ma0w0UDR0V1dNdV9yS2ZnYUtiMlhTUGRMZ0NkandoUDNMRDZxTUNWN01KczN4NDVVRA?oc=5",
-      "source": "澎湃新闻科技",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-14T07:29:13.000Z",
-      "summary": "大模型时代主流媒体需适应新传播逻辑，提升议程设置与传播效能。",
+      "summary": "太原机器人餐厅实现全自动化烹饪，顾客可观看机器人炒菜。",
       "summaryZh": ""
-    },
-    {
-      "title": "当机器人陪伴我们长大、变老，人与机器如何相处？",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wYTJxMW4wNkRLRGhYUktXRkNMS2haeklvM1NFZlpkdjVfS3JoRXdFTnB1WnlDZjN4alNwd3Zlc3RSUlBma0tkOHBrNTIwMHFydS1GdExlQ1gwUXhjMVRSd2F1ekdQM1hTSEM4RUdEMHN5Xzc5bi05QU12Nm5MUQ?oc=5",
-      "source": "新华网科技",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-14T06:48:10.000Z",
-      "summary": "探讨人工智能时代人与机器相处之道。",
-      "summaryZh": ""
-    },
-    {
-      "title": "听证会黄仁勋再次被要求下台，另一边中国机器人产业被盯上",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Yd0M1VmtDZExGd2Y1NmFZa09tNTFzN3lLUXhIcVF0TDU3X1pfQktMZk44VThhT0doRFFoamNIdy14ZWNTazR0blBJMnl2OEJ6RVJUblBLVQ?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-14T01:43:33.000Z",
-      "summary": ""
-    },
-    {
-      "title": "苹果被曝筹备AI眼镜和桌面机器人；微软总裁警告AI安全面临“完美风暴”",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yZGczY09Nb01zRllXcnZlYVBTRmQ5ejBTVXJFcS1TSEJobFZkUTltSnRhUFV1Mml3eVE3enBBcXFKbGlMUHM5cXQ4aWRjOUZN?oc=5",
-      "source": "凤凰财经",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-14T00:27:58.000Z",
-      "summary": "苹果筹备AI眼镜和桌面机器人，微软总裁警告AI安全挑战。",
-      "summaryZh": ""
-    },
-    {
-      "title": "机器人“上岗”前先在仿真环境里练手，光轮智能发布RoboFinals RL Envs",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrVVVyS01kdmllZVNjQ2tHWE5sYXcyUzJuSUw5UERwMWViMGxhbEg3REJuTnZJcXFGQ2ZsWFhpMjhJcDRsUjdQRWM5YjJxSjhiVWRfbEVYLU1tNEhKRFNNU2lybzN3djJJZGlwQlM5bw?oc=5",
-      "source": "央广网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-14T07:46:44.000Z",
-      "summary": "光轮智能发布RoboFinals RL Envs，为机器人提供仿真学习环境。",
-      "summaryZh": ""
-    },
-    {
-      "title": "三亚文旅携手天九领航打造具身智能消费新场景",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDTW9PTUFUN2Npa2dIYTg1UWRxMnc0WWxuVUdNM25DbG9QYnFKRG5VanRxeXpPZ2EtLTJLNi16ejRyMUtKcXpGeWNaVU1QOVhJUzY4V0xFN3VqZDM2RmpZcjl0ZUkwbzRiZ3ZrNnU4TlgwOThjSWNJ?oc=5",
-      "source": "中国经济网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-14T05:54:00.000Z",
-      "summary": "三亚文旅与天九领航合作打造具身智能消费新场景。",
-      "summaryZh": ""
-    },
-    {
-      "title": "灵心巧手苏洋：机器人技能有望成为独立定价的商品",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RbkZVZDRWUXk0bjJRMEw1a01QaDB0dHVHbkpTeWVPc2NEM0Nfd3lHUy1MNG1RT3IzT1dELXR4N3k4U3Jnanh6eFc3MkVRM0pwTzNJOHFwY0Y4aW5ZQzJLUUVn?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-14T07:11:00.000Z",
-      "summary": ""
     }
   ]
 }
