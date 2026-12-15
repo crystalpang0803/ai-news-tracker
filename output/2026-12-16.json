@@ -1,7 +1,17 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T16:15:22.643Z",
+  "generatedAt": "2026-12-15T19:35:56.619Z",
   "items": [
+    {
+      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+      "link": "https://www.qbitai.com/2026/12/517336.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-15T08:30:13.000Z",
+      "summary": "正行创新开源Lento 1.0，真机端到端闭环决策速度比GPT-6 Astra快12.5倍。",
+      "summaryZh": ""
+    },
     {
       "title": "OpenAI再推重磅新功能 用户开口就能让ChatGPT操控电脑",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ra2hmOGVmdW1pckx1NTlxcjl2ZVdkNEhpRHNzVy1WMENKOEEwOTBtT1RHb1NWNDdNSHZZbEZib2hUNEFuWmlJeg?oc=5",
@@ -10,16 +20,6 @@
       "category": "ai",
       "pubDate": "2026-12-14T20:54:45.000Z",
       "summary": "OpenAI推出Skydive，ChatGPT可语音操控电脑，操作速度提升10倍以上。",
-      "summaryZh": ""
-    },
-    {
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12U1J3Tk9sUENxNWNFMGFLeVFIWlhfVVJKenQwV3hPWENOVWV3UkJZeUtoY2l1QVBRWlVXQlY2Y2VFOC1iNlVzTVBnbmphY2dTYWp1Yg?oc=5",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-15T08:30:13.000Z",
-      "summary": "正行创新开源Lento 1.0，真机端到端闭环决策速度比GPT-6 Astra快12.5倍。",
       "summaryZh": ""
     },
     {
@@ -63,26 +63,6 @@
       "summaryZh": ""
     },
     {
-      "title": "对标Muse！谷歌加入个人AI智能体大战 全新Gemini Agent发布",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1OWs5UGlkMmhWOUVZVm1HV29ITjdBR0pHcE5mM1J6M2Y4dTJ3XzlTRGxhREM1amk3aXVJVTRTREZFdFgzWEhYM094ckxxWEJlNXZreVhB?oc=5",
-      "source": "腾讯新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-14T17:56:11.000Z",
-      "summary": "谷歌发布个人AI智能体Gemini Agent，主打持续对话和主动服务。",
-      "summaryZh": ""
-    },
-    {
-      "title": "华为芯片训练的DeepSeek，发布了",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hR2l3RDE1MTl5anNvWS1CTjdvX3d1eGdkekRqcDZrZzJJOWZSRHREWHVkS3dDaFdWRHFsQXlMWURseHZra0hONQ?oc=5",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-15T10:23:24.000Z",
-      "summary": "华为发布DeepSeek-V4.1-Flash-1214模型，性能提升显著。",
-      "summaryZh": ""
-    },
-    {
       "title": "港股大模型股拉升，智谱涨超4%",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xS3FMNXd0MExZaTNjN1pLSXY3OG05RFhEQncyWnpPcHlabkI0WHotRGwtVVMxMXZ2VGZGOUxuUVctWGpRLVVzNlY5US0ydmRoNWNaZFJUblI?oc=5",
       "source": "界面新闻",
@@ -90,6 +70,16 @@
       "category": "ai",
       "pubDate": "2026-12-15T02:52:33.000Z",
       "summary": "智谱涨超4%，港股大模型股拉升。",
+      "summaryZh": ""
+    },
+    {
+      "title": "快手可灵4.5预览版上线，AI人工智能ETF平安(512930)交投活跃",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IajJDb3p4SmtEWjJnY3BDaXpjTzVWcFRvVk9wYlA2VHU3WUhpU0tIUGlIXzdWcUdGekZLQ0RxdGphVlZmSGZ1c1FTWlpCYW5nNUlNLW14d3k?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-15T02:33:00.000Z",
+      "summary": "快手发布可灵4.5预览版，AI人工智能ETF平安交投活跃。",
       "summaryZh": ""
     },
     {
@@ -109,27 +99,48 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-15T03:27:05.000Z",
-      "summary": "工业机器人创新效应持续累积，安全验证技术助力发展。",
+      "summary": "工业机器人创新效应持续累积，安全验证技术提升效率。",
       "summaryZh": ""
     },
     {
-      "title": "公司在具身智能和物理AI方面有哪些布局？彩讯股份回应",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DbUNLX3Iza3FId2djaWh3eGFuSWhJWXNiR2NpZEQ2eDNkY2dhYXRvU2EyMTNlNW9tSEF6SDdsbDcxOWFrMWFPaG9iY25CY3N2T013?oc=5",
-      "source": "第一财经",
+      "title": "A股午评：创业板指震荡半日跌0.57%，人形机器人、半导体、电池板块表现活跃",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1leUNvUjhRbkVpV0UwTk1lY0RKZmR5cTJoTEZhNVJpWmMtNGk0dHYzNWZSUkZ0Q216dWl4aUVsT1ZFaks0YVV5ZUxYOEJKSE9VM0pwV3BObDU1a2FNNGF3NjJyRFlEcVJkTHdxVm15MA?oc=5",
+      "source": "金融界",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-15T04:51:06.000Z",
-      "summary": "彩讯股份布局物理AI，推进机器人场景APP交互管控能力，部分功能已上线。",
+      "pubDate": "2026-12-15T03:31:12.000Z",
+      "summary": "创业板指午盘跌0.57%，人形机器人、半导体、电池板块活跃。",
       "summaryZh": ""
     },
     {
-      "title": "松应科技与海光信息签署战略合作协议，共推具身智能训练平台全栈国产化",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxdURURmpYMW1GTS1IY3RmTEVPWnR1Q3pzMlhpV0dxNUtraElDVGhybDkyMVh3a0ZGdGgtcWd1eFNsSTV0OGc3WGlGbExqdTJ2RXRTMTZGZU54REkyeTl6M2RMbEQtRjZncTFFTzFfYk0?oc=5",
-      "source": "科技日报",
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-15T16:50:53.000Z",
+      "summary": "通用汽车CEO继任计划受AI、自动驾驶和机器人技术影响。",
+      "summaryZh": "",
+      "titleZh": "通用汽车首席执行官继任计划正在由人工智能、自动化和机器人技术制定"
+    },
+    {
+      "title": "押注具身机器人电池，飞毛腿动力拿下全球50%市场！",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41MTlGVkI1djZkYWxJdld4Z3RrYjJUYkpxZEFJUzZrYnN1UEZxd2I4TzFHMUVJWnRjbVI3cGx5UGU3bEZITFd3Z082WGxobTdNc01NeDlGRQ?oc=5",
+      "source": "与非网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-15T06:42:12.000Z",
-      "summary": "松应科技与海光信息合作，推动具身智能训练平台全栈国产化。",
+      "pubDate": "2026-12-15T11:27:07.000Z",
+      "summary": "飞毛腿动力在具身机器人电池市场占据全球50%份额。",
+      "summaryZh": ""
+    },
+    {
+      "title": "预告｜特别呈现下一位24小时照护者，会是机器人吗？",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhb0pGVmR2UTQtcHVuMUlHaDFrZndlOENQR0JQN1o2ckthX2tyUFo3dmE5bXBmTXNCVjcwOF9qQzhGMllicXJLcmRja00tTDNzT2tNck1KSlJaOUdxQzNB?oc=5",
+      "source": "财新网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-15T09:50:00.000Z",
+      "summary": "财新视频将探讨机器人能否填补养老照护缺口。",
       "summaryZh": ""
     },
     {
@@ -142,22 +153,15 @@
       "summary": ""
     },
     {
-      "title": "他山科技付宜晖：灵巧手触觉传感器渗透率有望在未来两三年达到90%",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EdVlmT1BnWUZxblFLVmwtZUFRWFo3OFpLd0c0elpjbFFSZWRzcjlkMnZNN3dDZWxGZEZkNUszUmRocWJtVWJyYWVmejk1bUJxeHF2ODZoeFpOdjBILTZyYWpB?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-15T15:16:00.000Z",
-      "summary": ""
-    },
-    {
       "title": "Lyric Robot’s logistics, warehousing robots reach $274M in deliveries",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb04zZEU1Sm9rOGswR3JzeC1rcHMzTTVZaTNsUktjTFdmWWVMMll2SFdRdHRONTZaZ2NUenhWSExQdlZ3bEhwOF9PaFFvVFVScU9Oc2NyQWVOQlQxRmRtWTc0eEFmbHFrb1JEekpua0loVmNGZTA4aWZIa3FLQ0pDckEyZldEZ0xUSHlRVFNYMVVfa2JEQ0ozMFl2UFpVUQ?oc=5",
       "source": "The Robot Report",
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-14T23:20:01.000Z",
-      "summary": ""
+      "summary": "物流仓储机器人交付额达2.74亿美元。",
+      "summaryZh": "",
+      "titleZh": "利元亨的物流、仓储机器人交付额达到 2.74 亿美元"
     },
     {
       "title": "REWE uses Cimcorp automation, Success Services in produce supply chain",
@@ -166,47 +170,19 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-14T20:09:36.000Z",
-      "summary": ""
+      "summary": "",
+      "titleZh": "REWE 在农产品供应链中使用 Cimcorp 自动化和 Success Services"
     },
     {
-      "title": "拒绝看起来像：文德数慧以实正虚，探索具身智能数据融合新路径",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNXzYzQ3g3dkZLR1kxVWhXVk8zMV9oOTlvZXNqUkljQjZOQXZfbkxabndJWkc5RVNiYXZ1MU9fQzl6VGxISkpwZEpQai0?oc=5",
-      "source": "极客公园",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-14T19:29:49.000Z",
-      "summary": "文德数慧探索具身智能数据融合新路径，以实正虚双向赋能，解决仿真数据虚与真机数据贵问题。",
-      "summaryZh": ""
-    },
-    {
-      "title": "宇树科技工业总监谢一鹏谈物理AI如何走进工厂：从来料检测入手",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HZVg5ZDNHNTR5SUIxdmpqeV9CTXJ0ejRwWVdtY1pLdkFBMlJYVGx5VUtvcjVqdjVlUTNoeFVQcEs5ZEtFLWl0ckw3M29fTWNiRDU1bHBwbHZiVVJpS09FRklkR2lFdw?oc=5",
-      "source": "每日经济新闻",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-15T10:23:00.000Z",
-      "summary": "宇树科技工业总监谢一鹏提出，通过物理AI从来料检测入手，指导工业生产实践。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Baby born after sperm selected by autonomous robot for IVF",
-      "link": "https://roboticsandautomationnews.com/2026/12/15/baby-born-after-sperm-selected-by-autonomous-robot-for-ivf/108699/",
+      "title": "CyberHero showcases EngineAI humanoid robot teleoperation in Shenzhen",
+      "link": "https://roboticsandautomationnews.com/2026/12/15/cyberhero-showcases-engineai-humanoid-robot-teleoperation-in-shenzhen/108743/",
       "source": "Robotics & Automation News",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-15T02:56:59.000Z",
-      "summary": "自主机器人辅助选精成功助孕，婴儿于2026年9月6日出生。",
-      "summaryZh": ""
-    },
-    {
-      "title": "MolinX releases Neso robot-control models, dataset and code",
-      "link": "https://roboticsandautomationnews.com/2026/12/15/molinx-releases-neso-robot-control-models-dataset-and-code/108702/",
-      "source": "Robotics & Automation News",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-15T02:35:18.000Z",
-      "summary": "MolinX发布Neso机器人控制模型、数据集和代码。",
-      "summaryZh": ""
+      "pubDate": "2026-12-15T18:26:36.000Z",
+      "summary": "CyberHero在深圳展示EngineAI人形机器人远程操控技术。",
+      "summaryZh": "",
+      "titleZh": "Cyber​​Hero在深圳展示EngineAI仿人机器人远程操作"
     }
   ]
 }
