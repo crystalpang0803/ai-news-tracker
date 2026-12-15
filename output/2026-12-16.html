@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI & 机器人日报 · 2026-12-16</title>
+<style>
+  :root{color-scheme:light;--ink:#14171c;--muted:#6b7280;--line:#e7e9ec;--bg:#f2f3f5;--card:#ffffff;--accent:#e5484d;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  .topbar{background:#111418;color:#fff;border-bottom:3px solid var(--accent);}
+  .topbar-inner{max-width:1120px;margin:0 auto;padding:0.95rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  .brand{font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:0.5rem;}
+  .brand .dot{color:var(--accent);}
+  .masthead-meta{font-size:0.8rem;color:#a9afb8;font-variant-numeric:tabular-nums;}
+  .nav{max-width:1120px;margin:0 auto;padding:0.6rem 1.5rem;display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;font-size:0.82rem;}
+  .nav a,.nav input{background:#fff;border:1px solid var(--line);border-radius:8px;padding:0.35rem 0.85rem;color:#374151;font-weight:600;transition:all .15s;}
+  .nav a:hover{border-color:var(--accent);color:var(--accent);}
+  .nav .spacer{flex:1;}
+  .wrap{max-width:1120px;margin:0 auto;padding:1.4rem 1.5rem 3rem;}
+
+  .hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.7rem 1.9rem;box-shadow:0 1px 2px rgba(16,24,40,.05);}
+  .hero .kicker{display:inline-flex;align-items:center;gap:.4rem;font-size:0.72rem;font-weight:800;letter-spacing:.08em;color:#fff;background:var(--accent);padding:0.24rem 0.65rem;border-radius:6px;margin-bottom:0.9rem;}
+  .hero h2{font-size:1.75rem;line-height:1.25;font-weight:800;letter-spacing:-0.015em;}
+  .hero .trans{margin-top:0.5rem;}
+  .hero .head{margin-top:0.95rem;}
+
+  /* Sticky jump-tab bar */
+  .tabs{position:sticky;top:0;z-index:20;display:flex;gap:0.5rem;flex-wrap:wrap;background:var(--bg);padding:0.8rem 0 0.7rem;margin:0.8rem 0 0.2rem;border-bottom:1px solid var(--line);}
+  .tab{background:#fff;border:1px solid var(--line);border-radius:999px;padding:0.5rem 1.05rem;font-family:inherit;font-size:0.94rem;font-weight:700;color:#4b5563;cursor:pointer;display:flex;align-items:center;gap:0.5rem;transition:all .15s;}
+  .tab:hover{border-color:#c7cbd1;color:var(--ink);}
+  .tab .ic{font-size:1rem;}
+  .tab .n{font-size:0.72rem;font-weight:800;opacity:.65;font-variant-numeric:tabular-nums;}
+  .tab.active{color:#fff;border-color:transparent;box-shadow:0 2px 8px rgba(16,24,40,.12);}
+  .tab.active .n{opacity:.95;}
+  .tab[data-cat="ai"].active{background:#2563eb;}
+  .tab[data-cat="robotics"].active{background:#7c3aed;}
+  .tab[data-cat="application"].active{background:#0d9488;}
+
+  /* Stacked sections */
+  .section{scroll-margin-top:72px;margin-top:1.7rem;}
+  .sec-head{display:flex;align-items:center;gap:0.5rem;margin-bottom:0.95rem;font-size:1.18rem;font-weight:800;letter-spacing:-0.01em;}
+  .sec-head .bar{width:4px;height:1.2rem;border-radius:2px;flex:none;}
+  .sec-head .ic{font-size:1.15rem;}
+  .sec-head .n{margin-left:0.15rem;font-size:0.74rem;font-weight:800;color:var(--muted);background:#eceef1;border-radius:999px;padding:0.08rem 0.55rem;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;}
+
+  .item{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0.95rem 1.1rem;transition:border-color .15s,box-shadow .15s,transform .15s;}
+  .item:hover{border-color:#d3d6db;box-shadow:0 6px 18px rgba(16,24,40,.07);transform:translateY(-1px);}
+  .head{display:flex;align-items:center;gap:0.45rem;font-size:0.74rem;color:var(--muted);margin-bottom:0.5rem;}
+  .head .cdot{width:7px;height:7px;border-radius:50%;flex:none;}
+  .head .src{font-weight:700;color:#4b5563;}
+  .head .sep{color:#cbd0d6;}
+  .head .time{color:#9aa1ab;font-variant-numeric:tabular-nums;}
+  .title{font-size:1.02rem;font-weight:680;line-height:1.42;color:var(--ink);display:block;}
+  .item:hover .title{color:var(--accent);}
+  .trans{display:block;margin-top:0.4rem;font-size:0.85rem;line-height:1.5;color:#8b9199;font-style:italic;}
+  .trans b{font-style:normal;font-weight:700;color:#9aa1ab;background:#f1f2f4;padding:0.02rem 0.4rem;border-radius:4px;margin-right:0.45rem;font-size:0.72rem;letter-spacing:.02em;}
+  .desc{margin-top:0.5rem;font-size:0.85rem;line-height:1.55;color:#565d68;}
+  .hero .desc{font-size:0.98rem;color:#3a4150;margin-top:0.65rem;}
+
+  footer{max-width:1120px;margin:0 auto;padding:1.5rem;text-align:center;color:#9aa1ab;font-size:0.78rem;border-top:1px solid var(--line);}
+  @media(max-width:760px){.grid{grid-template-columns:1fr;}.hero h2{font-size:1.35rem;}.wrap{padding:1rem;}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+  <a href="../index.html" class="brand"><span class="dot">●</span> AI &amp; 机器人日报</a>
+  <span class="masthead-meta">2026-12-16 · 每日精选 21 条</span>
+</div></div>
+<div class="nav">
+  <a href="../index.html">🏠 首页</a>
+  <a href="2026-12-15.html">← 前一天</a>
+  <a href="2026-12-17.html">后一天 →</a>
+  <span class="spacer"></span>
+  <input type="date" value="2026-12-16" onchange="if(this.value)window.location.href=this.value+'.html'">
+</div>
+<div class="wrap">
+  <div class="hero"><span class="kicker">🔥 今日头条</span><h2><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ra2hmOGVmdW1pckx1NTlxcjl2ZVdkNEhpRHNzVy1WMENKOEEwOTBtT1RHb1NWNDdNSHZZbEZib2hUNEFuWmlJeg?oc=5" target="_blank" rel="noopener">OpenAI再推重磅新功能 用户开口就能让ChatGPT操控电脑</a></h2><p class="desc">OpenAI推出Skydive，ChatGPT可语音操控电脑，操作速度提升10倍以上。</p><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">财联社</span><span class="sep">·</span><span class="time">2026-12-15</span></div></div>
+  <div class="tabs"><a class="tab active" data-cat="ai" href="#sec-ai"><span class="ic">🖥️</span>AI 人工智能<span class="n">8</span></a><a class="tab" data-cat="robotics" href="#sec-robotics"><span class="ic">🤖</span>机器人<span class="n">12</span></a></div>
+  <section class="section" id="sec-ai" data-cat="ai">
+      <div class="sec-head"><span class="bar" style="background:#2563eb"></span><span class="ic">🖥️</span>AI 人工智能<span class="n">8 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">量子位</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE12U1J3Tk9sUENxNWNFMGFLeVFIWlhfVVJKenQwV3hPWENOVWV3UkJZeUtoY2l1QVBRWlVXQlY2Y2VFOC1iNlVzTVBnbmphY2dTYWp1Yg?oc=5" target="_blank" rel="noopener">正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍</a><p class="desc">正行创新开源Lento 1.0，真机端到端闭环决策速度比GPT-6 Astra快12.5倍。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">钛媒体</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://www.tmtpost.com/8239519.html" target="_blank" rel="noopener">从制造到调用，187页报告，拆解中美算力布局</a><p class="desc">中美算力布局报告显示，美国在算力生产、装机和使用方面均领先中国，但差距逐层收窄。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://www.ithome.com/1/042/501.htm" target="_blank" rel="noopener">OpenAI：2027 年将成为智能体企业元年</a><p class="desc">OpenAI预测2027年智能体企业将兴起，企业将围绕AI智能体重新设计工作流程。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">财联社</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE85aGdzcFdxbUFGU2w0N1hGOGpJel9sS0R6WmRSdUZfLUJCanc0bVR5UW1zVktSWkxLNjJteXpWYWlwNnNrUjdHYg?oc=5" target="_blank" rel="noopener">郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点</a><p class="desc">OpenAI首款AI硬件明年出货量预计达700万台，或成IPO关键卖点。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">每日经济新闻</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nV0tOMUh1dWpucWt2d2VxYlB2cTAzZ2d1NWZKNkFyX0hVeFlFZjNhM01pT2U0MTV3cy1qSmpXcmhTTXFuaHdjT204aVU2VEpxNktYLVB1c2djMjVVQ1dCSUZCbkM2QQ?oc=5" target="_blank" rel="noopener">谷歌Gemini智能体上线，创业板人工智能ETF华安（159279）聚焦海外AI链</a><p class="desc">谷歌推出Gemini智能体，创业板人工智能ETF华安聚焦海外AI链。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">腾讯新闻</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1OWs5UGlkMmhWOUVZVm1HV29ITjdBR0pHcE5mM1J6M2Y4dTJ3XzlTRGxhREM1amk3aXVJVTRTREZFdFgzWEhYM094ckxxWEJlNXZreVhB?oc=5" target="_blank" rel="noopener">对标Muse！谷歌加入个人AI智能体大战 全新Gemini Agent发布</a><p class="desc">谷歌发布个人AI智能体Gemini Agent，主打持续对话和主动服务。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">智东西</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hR2l3RDE1MTl5anNvWS1CTjdvX3d1eGdkekRqcDZrZzJJOWZSRHREWHVkS3dDaFdWRHFsQXlMWURseHZra0hONQ?oc=5" target="_blank" rel="noopener">华为芯片训练的DeepSeek，发布了</a><p class="desc">华为发布DeepSeek-V4.1-Flash-1214模型，性能提升显著。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">界面新闻</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xS3FMNXd0MExZaTNjN1pLSXY3OG05RFhEQncyWnpPcHlabkI0WHotRGwtVVMxMXZ2VGZGOUxuUVctWGpRLVVzNlY5US0ydmRoNWNaZFJUblI?oc=5" target="_blank" rel="noopener">港股大模型股拉升，智谱涨超4%</a><p class="desc">智谱涨超4%，港股大模型股拉升。</p></div></div>
+    </section><section class="section" id="sec-robotics" data-cat="robotics">
+      <div class="sec-head"><span class="bar" style="background:#7c3aed"></span><span class="ic">🤖</span>机器人<span class="n">12 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://www.ithome.com/1/042/468.htm" target="_blank" rel="noopener">宇树科技拟使用不超 35 亿元闲置募集资金进行现金管理，可在 12 个月内循环滚动使用</a><p class="desc">宇树科技拟用不超35亿闲置募集资金进行现金管理，12个月内可循环使用。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">与非网</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Makg1NHZ6UlljYWJlR3NtMXhBOUhYeGpxeElZdmdjcGVFNEN3aEJxQmJpb2xmSnJPZmRVUzZQR3lDVFBPUUEwVkxOdUJLaXV3aC1ONG9fYw?oc=5" target="_blank" rel="noopener">工业机器人新时代：为何创新效应不断累积</a><p class="desc">工业机器人创新效应持续累积，安全验证技术助力发展。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">第一财经</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DbUNLX3Iza3FId2djaWh3eGFuSWhJWXNiR2NpZEQ2eDNkY2dhYXRvU2EyMTNlNW9tSEF6SDdsbDcxOWFrMWFPaG9iY25CY3N2T013?oc=5" target="_blank" rel="noopener">公司在具身智能和物理AI方面有哪些布局？彩讯股份回应</a><p class="desc">彩讯股份布局物理AI，推进机器人场景APP交互管控能力，部分功能已上线。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">科技日报</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMicEFVX3lxTFAxdURURmpYMW1GTS1IY3RmTEVPWnR1Q3pzMlhpV0dxNUtraElDVGhybDkyMVh3a0ZGdGgtcWd1eFNsSTV0OGc3WGlGbExqdTJ2RXRTMTZGZU54REkyeTl6M2RMbEQtRjZncTFFTzFfYk0?oc=5" target="_blank" rel="noopener">松应科技与海光信息签署战略合作协议，共推具身智能训练平台全栈国产化</a><p class="desc">松应科技与海光信息合作，推动具身智能训练平台全栈国产化。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">中国经营网</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE52TTFqaXI5TVEtREVRZVFlcnotc191XzdFNGhEaVliby1PS3ZrbGNRUFRVOWZJTGF4aGp0aG5PZHBVRFkyQ0VaYTJ6NU9TN2xpemlpQTdINEVjWE9UQ3VLdW1xZw?oc=5" target="_blank" rel="noopener">跃小灵家庭守护机器人京东众筹完成率超600%</a></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">中国经营网</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EdVlmT1BnWUZxblFLVmwtZUFRWFo3OFpLd0c0elpjbFFSZWRzcjlkMnZNN3dDZWxGZEZkNUszUmRocWJtVWJyYWVmejk1bUJxeHF2ODZoeFpOdjBILTZyYWpB?oc=5" target="_blank" rel="noopener">他山科技付宜晖：灵巧手触觉传感器渗透率有望在未来两三年达到90%</a></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">The Robot Report</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMingFBVV95cUxNb04zZEU1Sm9rOGswR3JzeC1rcHMzTTVZaTNsUktjTFdmWWVMMll2SFdRdHRONTZaZ2NUenhWSExQdlZ3bEhwOF9PaFFvVFVScU9Oc2NyQWVOQlQxRmRtWTc0eEFmbHFrb1JEekpua0loVmNGZTA4aWZIa3FLQ0pDckEyZldEZ0xUSHlRVFNYMVVfa2JEQ0ozMFl2UFpVUQ?oc=5" target="_blank" rel="noopener">Lyric Robot’s logistics, warehousing robots reach $274M in deliveries</a></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">The Robot Report</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNTXR0T093S3lCYUFJVTJFTG80R0lsXzkzLWtaWHhtMEwxUEtidTRGQ0hSTXJFYlVJcmZrdTZGZlNIbnZnMXVwOU4zUjZfM3lqajM3TV9iV2hVbmJtN25KbDU5dWVYZUZSaE5tODYwUnZMLUhuM2VhTUx3S2ZwMUJneXQ2bXRraENkbHNUWmYyeGoyVmtPc0FfVFlydkVtUjg?oc=5" target="_blank" rel="noopener">REWE uses Cimcorp automation, Success Services in produce supply chain</a></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">极客公园</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNXzYzQ3g3dkZLR1kxVWhXVk8zMV9oOTlvZXNqUkljQjZOQXZfbkxabndJWkc5RVNiYXZ1MU9fQzl6VGxISkpwZEpQai0?oc=5" target="_blank" rel="noopener">拒绝看起来像：文德数慧以实正虚，探索具身智能数据融合新路径</a><p class="desc">文德数慧探索具身智能数据融合新路径，以实正虚双向赋能，解决仿真数据虚与真机数据贵问题。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">每日经济新闻</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HZVg5ZDNHNTR5SUIxdmpqeV9CTXJ0ejRwWVdtY1pLdkFBMlJYVGx5VUtvcjVqdjVlUTNoeFVQcEs5ZEtFLWl0ckw3M29fTWNiRDU1bHBwbHZiVVJpS09FRklkR2lFdw?oc=5" target="_blank" rel="noopener">宇树科技工业总监谢一鹏谈物理AI如何走进工厂：从来料检测入手</a><p class="desc">宇树科技工业总监谢一鹏提出，通过物理AI从来料检测入手，指导工业生产实践。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Robotics &amp; Automation News</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://roboticsandautomationnews.com/2026/12/15/baby-born-after-sperm-selected-by-autonomous-robot-for-ivf/108699/" target="_blank" rel="noopener">Baby born after sperm selected by autonomous robot for IVF</a><p class="desc">自主机器人辅助选精成功助孕，婴儿于2026年9月6日出生。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Robotics &amp; Automation News</span><span class="sep">·</span><span class="time">2026-12-15</span></div><a class="title" href="https://roboticsandautomationnews.com/2026/12/15/molinx-releases-neso-robot-control-models-dataset-and-code/108702/" target="_blank" rel="noopener">MolinX releases Neso robot-control models, dataset and code</a><p class="desc">MolinX发布Neso机器人控制模型、数据集和代码。</p></div></div>
+    </section>
+</div>
+<footer>数据来源：80+ 中英文科技与产业媒体（中文优先）· 自动生成于 2026/12/16 00:15:22（北京时间）</footer>
+<script>
+  (function(){
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+    var map = {}; tabs.forEach(function(t){ map[t.getAttribute('data-cat')] = t; });
+    var secs = Array.prototype.slice.call(document.querySelectorAll('.section'));
+    if(!secs.length || !('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var cat = en.target.getAttribute('data-cat');
+          tabs.forEach(function(x){ x.classList.remove('active'); });
+          if(map[cat]) map[cat].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-72px 0px -55% 0px', threshold: 0 });
+    secs.forEach(function(s){ obs.observe(s); });
+  })();
+</script>
+</body>
+</html>
