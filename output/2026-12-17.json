@@ -1,16 +1,27 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-16T23:00:52.958Z",
+  "generatedAt": "2026-12-16T23:57:41.499Z",
   "items": [
     {
-      "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
-      "link": "https://www.ithome.com/1/043/183.htm",
+      "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件，冲刺春季上市",
+      "link": "https://www.ithome.com/1/043/194.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-16T16:16:02.000Z",
-      "summary": "谷歌发布Gemini Titanium网络安全模型，Chrome漏洞发现量超竞品5倍，实行定向审查准入。",
+      "pubDate": "2026-12-16T23:21:16.000Z",
+      "summary": "OpenAI讨论最早明年2月底递交IPO文件，冲刺春季上市。",
       "summaryZh": ""
+    },
+    {
+      "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5",
+      "source": "Bloomberg",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-16T19:33:31.000Z",
+      "summary": "更多网站开放ChatGPT AI代理访问权限。",
+      "summaryZh": "",
+      "titleZh": "OpenAI 表示更多网站允许访问 ChatGPT AI 代理"
     },
     {
       "title": "2026年，Agent安全正在成为AI规模化落地的“第一命题”",
@@ -19,7 +30,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-16T01:54:09.000Z",
-      "summary": "2026年，AI规模化落地面临Agent安全挑战，微步在线等企业提供持续护航能力。",
+      "summary": "2026年，AI规模化落地面临Agent安全挑战，安全成为关键命题。",
       "summaryZh": ""
     },
     {
@@ -33,13 +44,24 @@
       "summaryZh": ""
     },
     {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-16T16:33:19.000Z",
+      "summary": "OpenAI认为AI代理需要简化设计。",
+      "summaryZh": "",
+      "titleZh": "OpenAI 认为人工智能代理需要变得更简单"
+    },
+    {
       "title": "北汽 L3 级自动驾驶上路通行试点运营满一周年：累计订单里程破 20.8 万公里，0 违章、0 事故",
       "link": "https://www.ithome.com/1/043/159.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-16T14:32:29.000Z",
-      "summary": "北汽L3级自动驾驶试点运营一周年，累计订单里程超20.8万公里，无违章事故。",
+      "summary": "北汽L3级自动驾驶试点运营周年，累计订单里程超20.8万公里，无违章事故。",
       "summaryZh": ""
     },
     {
@@ -73,6 +95,15 @@
       "summaryZh": ""
     },
     {
+      "title": "群核科技黄晓煌最新发声全文：通用大模型无法吞噬空间智能",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44azd0N3Vzb19ab2RhQnVOTUtHN3h4TUdQVFdrNFQ5OVpWQ1p1dG14NGdmSnFvdjRRZzhURTdJa2JXVklhbzBkUjRrcndPZw?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-16T09:38:14.000Z",
+      "summary": ""
+    },
+    {
       "title": "量化，会成为金融大模型的“Coding”吗？",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VRDNkOUpJVzlHYVFyTnZRa0hvUS1oWXJVU01EVURMdTNNWE56dElEZWszV2xhaEJOS2Z2MVZJNWNUOUpFalExOXUyOA?oc=5",
       "source": "36氪",
@@ -102,55 +133,44 @@
       "summaryZh": ""
     },
     {
-      "title": "[ 掘金ETF ] 通信与AI算力ETF高弹性反弹，持续性几何？",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53R0NYVk9JVHVmS196OUcwaXRUVlhLOXpYOHFjM0kzZF9lSXA5bWd6UjIydmlqbW8xOVBZMHpwdlJPVENyYkN1Nk1OdEVHQUZZai1PbWlPVmo?oc=5",
+      "title": "SpaceX正与博通合作开发自研AI芯片",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXRndncXJnSjNGLUZNNVgtSThMc3QzMk14RlJJdV9hQ0huMWpqX1VMQzl3TXJURy13S1BjUExCTnB6Ync1N0VVM3Ffa3hvb3JaSVRZ?oc=5",
       "source": "第一财经",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-16T06:55:38.000Z",
-      "summary": "通信与AI算力ETF反弹强劲，持续性待观察。",
+      "pubDate": "2026-12-16T22:12:17.000Z",
+      "summary": "SpaceX与博通合作开发自研AI芯片，计划2028年中推出。",
       "summaryZh": ""
     },
     {
-      "title": "字节大模型业务ARR超过500亿人民币",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBJVzl4a0xUWTNBd2pmcmlZVm44Vy14dkR4bVd1c1BmZUhCT0ZCdnRpcXhiS1hyMUdTdmxnWWR1ZEwyc1RuTVYycA?oc=5",
+      "title": "人民日报评论：国产算力 撑起中国AI下一程",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51X1U2VU5faUhKSnR5WHFJRXNHNVBXbDNKSkRaa2ZYTVlqaHRVSW9pcFBDSDVuX2tNSzVaZl95TU9HS2ZmREowVQ?oc=5",
       "source": "财联社",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-16T02:26:33.000Z",
-      "summary": "字节跳动大模型业务ARR超500亿人民币。",
+      "pubDate": "2026-12-16T03:45:20.000Z",
+      "summary": "MiniMax发布M4模型，国产算力提升中国AI竞争力。",
       "summaryZh": ""
     },
     {
-      "title": "国产大模型密集更新，国产算力商业化推进，人工智能ETF易方达（159819）标的指数今日涨1.9%",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4VFIzOURESEZvWVRWeVl1aHJ0ZmFSeUl3aElhckN3SERWY0tyT25MTzhzZUpWLUVGNUR0YjhBUUhDNTREakY2U0otUjZYTmN2clhBM2hkOWdDcGQ1NlJRTG4wTnRQZw?oc=5",
-      "source": "每日经济新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-16T10:32:00.000Z",
-      "summary": "人工智能ETF易方达（159819）标的指数今日上涨1.9%，受益于国产大模型密集更新和算力商业化推进。",
-      "summaryZh": ""
-    },
-    {
-      "title": "重庆银行开州支行首笔算力贷落地",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83dVNEamNWVlBTemdTNGI1dngzZWZXSDFVMnhBWUJkUDBJN21yOUxuT0VJay1fZ29CYzhRTW9pOUxQRXowWU9WLUtLR0JGcXhSWHpROXNUNDhMb3NiNEM0SmJsR3NCZw?oc=5",
-      "source": "央广网",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-16T12:47:10.000Z",
-      "summary": "重庆银行开州支行成功发放首笔算力贷。",
-      "summaryZh": ""
-    },
-    {
-      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-      "source": "Wired",
+      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+      "link": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+      "source": "The Robot Report",
       "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-16T11:00:00.000Z",
-      "summary": "Mira Murati谈创建OpenAI竞争对手及好莱坞电影中的描绘。",
-      "summaryZh": "",
-      "titleZh": "“我没有背叛任何人”：Mira Murati 谈如何打造 OpenAI 竞争对手以及她的好莱坞形象"
+      "category": "robotics",
+      "pubDate": "2026-12-16T23:35:43.000Z",
+      "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October.",
+      "titleZh": "Agility Robotics 预计 2026 年支出为 1.83 亿美元，收入“微不足道”"
+    },
+    {
+      "title": "The best of times, the worst of times: robotics investing in 2026",
+      "link": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-16T20:37:46.000Z",
+      "summary": "Robotics investment hits a record $60B in 2026 via mega-rounds…",
+      "titleZh": "最好的时代，最坏的时代：2026 年的机器人投资"
     },
     {
       "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
@@ -164,14 +184,15 @@
       "titleZh": "乒乓机器人是人形机器人的一项突破"
     },
     {
-      "title": "教皇警告AI战争风险：部分科技公司实力已超过许多国家政府",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10YTBKdDVacVN5Qm9fWmI4a004UVBRZUphMndsdDhfaVFfZXkydHk2VzBEMGI0TVl4X2ExaFhUZlZPWFdqcjJ0YmFULTAtNFZGUDROcVh3?oc=5",
-      "source": "腾讯新闻",
-      "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-15T23:05:09.000Z",
-      "summary": "教皇呼吁建立国际AI监管框架，担忧AI在军事领域应用风险。",
-      "summaryZh": ""
+      "title": "What Robotics Experts Think of Tesla’s Optimus Robot",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMF9mVE01aUNmVDdtNlF1Z3N3SWJSR0h2RVBERUdTclc5YkZDMFhnTTJHY3NTZU9YV1NELWtsd01ad3QtRFJxQkE3a3VEVHlXUmZUMG1lOXpwTUZFdTR0cWJ0UWlnSkNsYlJpalhLVFNXMG5VVFJ1MFptcFJwb2dXTmhyX3hTSHRQRzBxbThTR1Q2Qms1RFhuSEYxaHVfT29LUW5HaGZpSlNwbnF2R00wQTYtYll0TlZSTVdrZEFiZ3kzWmVBa2JLSUdfaDhBelJ2bEFlREFETkVuT21fMXpXcjJTZDV1a21UTEVJUkhfQXkwNVlGQWZSWDczd3RTY2g0aGNMUnE0QnhZM3M?oc=5",
+      "source": "IEEE Spectrum Robotics",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-16T19:14:16.000Z",
+      "summary": "特斯拉Optimus机器人获机器人专家评价。",
+      "summaryZh": "",
+      "titleZh": "机器人专家对特斯拉擎天柱机器人的看法"
     },
     {
       "title": "美国数十家政府网站被黑客攻击 AI加剧安防难度",
@@ -184,24 +205,13 @@
       "summaryZh": ""
     },
     {
-      "title": "Logistics & AS/RS: The Robot Report coverage of automated warehousing",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW5ENnNUd0ZPY3FVd3poZzItSW1RLVdYS0JVbGI4Tm1wc2xTLWdjbEp5X1M2M0tzanZCd2ZYcy1HaGFxcmVaZW5pMGhxbTNzZndONXVhSmVkS2lPZzh3MWhER1BZLWRROGs4VWk1WEVaU2xBUnJkY3lBb0QwY3F3TnUtVmowTF9TbXlxVjkzNDY3SElrRERzdmN2WQ?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
+      "title": "机器人不再只懂聊天 福龙马与华为云把AI送上扫街一线",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jeDloNVBDWnVRTnJhLVBoOWd0RVl2VmJoZlRQZE9iMHF4ZkZIVmVVdUlTVkptMVRZTFVNbDFYaVhNblplUWYzeFh6UUgwMnFCOWEweU45aTg1R2JiX2Q0Y1BB?oc=5",
+      "source": "中国经营网",
+      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-16T01:38:39.000Z",
-      "summary": "",
-      "titleZh": "物流与 AS/RS：《机器人报告》对自动化仓储的报道"
-    },
-    {
-      "title": "Kardex launches SnapVac semi-automated cleaning robot for AutoStore",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZFExM25MaWVoVDZ5cG9JVmx4VHJnU09aVlp5X2lvandMVlVtc2p4Q1p1OHpFNWFLeHc5Nm03NnJUVzdiV2RmZW9tZWxXNU9SOUJPYzlBT0dBQ2h1VG1fY1F3RTMwaFNGMG9NMVhkNHVZX2FtaTYxTHpjeXN6R0hQc1dqcGExMGRvU1djTTdVSlF4OWNROUc1eUg5TQ?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-16T13:47:45.000Z",
-      "summary": "",
-      "titleZh": "卡迪斯推出适用于 AutoStore 的 SnapVac 半自动清洁机器人"
+      "pubDate": "2026-12-16T12:06:00.000Z",
+      "summary": ""
     },
     {
       "title": "Slip Robotics raises $60M to fill trailers without forklifts",
@@ -213,28 +223,6 @@
       "summary": "Slip Robotics获6000万美元投资，实现无叉车装货。",
       "summaryZh": "",
       "titleZh": "Slip Robotics 融资 6000 万美元，无需叉车即可装满拖车"
-    },
-    {
-      "title": "Aktoria Robotics raises $6 million for real-world robot training data",
-      "link": "https://roboticsandautomationnews.com/2026/12/16/aktoria-robotics-6-million-seed-real-world-data/108772/",
-      "source": "Robotics & Automation News",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-16T22:04:38.000Z",
-      "summary": "Aktoria Robotics获600万美元融资，用于收集真实机器人训练数据。",
-      "summaryZh": "",
-      "titleZh": "Aktoria Robotics 筹集 600 万美元用于获取真实世界的机器人训练数据"
-    },
-    {
-      "title": "How a mindset shift helped Walgreens refine its micro-fulfillment strategy",
-      "link": "https://www.supplychaindive.com/news/how-a-mindset-shift-helped-walgreens-refine-its-micro-fulfillment-strategy/882439/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "category": "application",
-      "pubDate": "2026-12-16T15:26:52.000Z",
-      "summary": "沃尔格林通过转变思维优化微配送策略，提升库存管理。",
-      "summaryZh": "",
-      "titleZh": "思维方式转变如何帮助沃尔格林完善其微履行策略"
     }
   ]
 }
