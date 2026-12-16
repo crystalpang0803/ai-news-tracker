@@ -1,7 +1,17 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T23:46:17.405Z",
+  "generatedAt": "2026-12-16T07:41:12.486Z",
   "items": [
+    {
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kRnM1WXI3LXg4QzJET1lTZnhqWGlUX2trN2swaURsOVBGRmJzZkhRNW9lQU1WcVR4T1M0b25KenBodUJCczBQREJTMjRCNmdVQWtxdQ?oc=5",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-16T01:18:27.000Z",
+      "summary": "OpenAI自研芯片Jalapeño在推理性能上超越英伟达，每瓦性能是其17倍。",
+      "summaryZh": ""
+    },
     {
       "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
       "link": "https://www.qbitai.com/2026/12/517336.html",
@@ -13,53 +23,51 @@
       "summaryZh": ""
     },
     {
-      "title": "DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent",
-      "link": "https://www.tmtpost.com/8241990.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-15T14:00:22.000Z",
-      "summary": "DeepSeek首次确认在华为芯片上训练模型，升级AI代理能力。",
-      "summaryZh": ""
-    },
-    {
-      "title": "能开口聊天了，Anthropic 为 Claude Code 推出语音对话功能",
-      "link": "https://www.ithome.com/1/042/535.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-15T23:29:48.000Z",
-      "summary": "Anthropic为Claude Code推出语音对话功能，支持双向交流。",
-      "summaryZh": ""
-    },
-    {
-      "title": "谷歌发布 Gemini Decision 2 前沿决策模型：时延更低，定价不变",
-      "link": "https://www.ithome.com/1/042/530.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-15T23:10:30.000Z",
-      "summary": "谷歌发布更新版决策模型 Gemini Decision 2，时延降低，定价维持。",
-      "summaryZh": ""
-    },
-    {
       "title": "[ 从华尔街到陆家嘴 投资秘籍 GPT-6.3-Astra重磅来袭 通用大模型能否成为人形机器人的“超级大脑”？业绩何时兑现？",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84clJaRm40VDZ5dXlfMWNtQnlqUjJySXdfeFlESzVCeHdKTGQyZElhcm1DcVBWTGtTQXdUU21OemtnNmtaWE1Va2xYR19hR2lNR2ZWZng0dkg?oc=5",
       "source": "第一财经",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-15T13:02:22.000Z",
-      "summary": "OpenAI发布GPT-6.3-Astra，通用大模型技术迭代，市场热议其潜力与业绩兑现。",
+      "summary": ""
+    },
+    {
+      "title": "国产 GPU 训练性能逼近国际主流：天数智芯完成具身智能模型 2 万步零中断训练",
+      "link": "https://www.ithome.com/1/042/751.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-16T06:44:42.000Z",
+      "summary": "天数智芯完成具身智能模型2万步零中断训练，性能逼近国际主流GPU。",
       "summaryZh": ""
     },
     {
-      "title": "钛晨报新一代全国产超节点发布，提升中国算力供给能力；苹果Apple智能首批功能在中国上线；沪市中期分红已派发超6380亿元",
-      "link": "https://www.tmtpost.com/8241929.html",
-      "source": "钛媒体",
+      "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13MWgyUEtjUEY0U0dSOW42aTFZaGluSDZVOFZYRkFxYkRkVExWMlFDM245clF0QmRuLXdHWWhmSTVDVndMWk1TR0VfQS1LQQ?oc=5",
+      "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-15T23:20:00.000Z",
-      "summary": "新一代全国产超节点发布，苹果Apple智能首批功能上线，沪市中期分红超6380亿元。",
+      "pubDate": "2026-12-15T09:07:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "年末国产芯片、大模型密集“上新”，科创创业人工智能ETF华富(588560)跟踪指数盘中反转拉升最高涨超3%",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IRUp6anFUaHBFanVwRDltejYwbU16VjhqVnpvdExkMGZMc2JlMTB6aXA1NDJ2aFVodGYyTmpDYzZ5YnplQXNVUHF2TUxTRlF5ZE5ISmV6M1A?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-16T05:39:23.000Z",
+      "summary": "国产芯片、大模型密集发布，科创创业人工智能ETF华富盘中涨超3%。",
+      "summaryZh": ""
+    },
+    {
+      "title": "谷歌推出新一代AI决策模型Gemini Decision 2，科创AIETF博时(588790)跟踪指数涨超1%",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBodWtsaXp4X0VteDJWbWJVd0JCV0d6bjhEX21pX0c3VFFCWmd2TC1ObmtUNTZYeVdvZVktMDY5YkFrZDd1TElfdnhxcDBrSGRMVTRCdy1nOVY?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-16T04:27:47.000Z",
+      "summary": "谷歌发布AI决策模型Gemini Decision 2，博时科创AIETF指数上涨超1%。",
       "summaryZh": ""
     },
     {
@@ -73,15 +81,6 @@
       "summaryZh": ""
     },
     {
-      "title": "谷歌Gemini智能体上线，创业板人工智能ETF华安（159279）聚焦海外AI链",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nV0tOMUh1dWpucWt2d2VxYlB2cTAzZ2d1NWZKNkFyX0hVeFlFZjNhM01pT2U0MTV3cy1qSmpXcmhTTXFuaHdjT204aVU2VEpxNktYLVB1c2djMjVVQ1dCSUZCbkM2QQ?oc=5",
-      "source": "每日经济新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-15T03:02:00.000Z",
-      "summary": ""
-    },
-    {
       "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYzlFdVBRUmxySnVTY0xnNmJhWFdobDRZNnRGUHRJenV6aUduSUk0dHZDSGJaT29zQ1JELWRvUGtCZ3hLRHhrSjJ1S0lfa2Q0SlQtM0dxa1NHYWVzNVNNSUNfa0tKOUNENFNaRTZNeUhDaEt5S0s1aGtoWjRmWHdhMUpmUnVZakpaOGZBYWZsY1BBOWFuMGV1dEJtNWZwVVNpVGVHVzI4YnFfc2JSUTV2QzkweEVvN0oyWmZzMEJQRW5aTlByVV9Wb3JUa2pfT3lXajFKRkFsUlNna185S2hMR0ZuRndELWUyeFdzMEE0amJXY2RlMHRLNEFR?oc=5",
       "source": "VentureBeat",
@@ -92,53 +91,82 @@
       "titleZh": "您的企业应该使用 DeepSeek V4.1-Flash-1214 还是 OpenAI GPT-6.3 Astra？以下是它们与其他 9 种领先人工智能模型的比较"
     },
     {
+      "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+      "source": "Reuters Technology",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-16T04:35:24.000Z",
+      "summary": "",
+      "titleZh": "OpenAI 的 Skydive 是什么？它如何让 ChatGPT 运行您的计算机？"
+    },
+    {
       "title": "动动嘴就能让AI操作电脑！OpenAI上线新工具，比GPT快26倍，但更烧额度",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtRjdzSXV5Y0dWMkVPdTBibVl4NVJKdGpWT0FmOEZINTJGOHVsRXNsM2FEbWpPd1FsQjBRMWxqeXZvTDJEVExmamZ3ZGstNjBUcTJocEEtUzNyWmgxajZCRQ?oc=5",
       "source": "澎湃新闻科技",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-15T08:54:36.000Z",
-      "summary": "OpenAI推出Skydive，语音控制电脑速度提升26倍，但更耗额度。",
+      "summary": "OpenAI推出新工具，动嘴操作电脑，速度提升26倍，但消耗额度更高。",
       "summaryZh": ""
     },
     {
-      "title": "OpenAI：AI智能体产品已占企业AI输出Token的76%",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KSHB2YzRwRmlBeHMxdnBVbDVpV3hVZW9CbDZqN25rREJxY0lVazg2c2tOLVRIODRud19ic1FCcllPRk1kUTVza3M3bXpZM3I1NXBTRC05c1U0VjVGLXc?oc=5",
+      "title": "中国银河证券机械设备行业2027年度策略：进攻锚定物理AI与机器人，防守布局稳健低估资产",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91ZDZvMHdoeGY2aDZ5OGFlSGQwOWx1ZHE5Z3A2RmxLOE5hQXpYM2w0ejFiUmlBSGlfTHBncDgzdWJjank0bjdIMFgwWGE5UjUwTmg0?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-16T02:34:55.000Z",
+      "summary": "中国银河证券发布2027年机械设备行业策略，主攻物理AI与机器人，辅以低估资产布局。",
+      "summaryZh": ""
+    },
+    {
+      "title": "特别呈现《养老探路》第二季：把晚年交给机器人之前",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5scjRiMjZIMGZQUE5ydlJRNE1xaGFtaXhRZXgyQjZtZ3BDMFpwSjZPTUV1SkZiT3FHZEFkOFEwXzlSNm1EaTJEeHFBNy0xWjkxZlV5U1Q1WVpIUE9CV0Jr?oc=5",
+      "source": "财新网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-16T04:30:00.000Z",
+      "summary": "《养老探路》第二季探讨养老护理员缺口与机器人照护的可能性。",
+      "summaryZh": ""
+    },
+    {
+      "title": "量化，会成为金融大模型的“Coding”吗？",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NYmRoREZvSjFaY0xHZU9BVWdWRnhqRG5UaE1qaUtQYlhGVmRkTXR6R1RnTkF0ZktTaGEyb2tzQVVMbTVqOVBtYnF5b3Rzdw?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-15T23:45:23.000Z",
+      "pubDate": "2026-12-15T10:00:00.000Z",
       "summary": ""
     },
     {
-      "title": "刚刚，海光亮出GPU王牌，造国内最强超节点，能训十万亿参数大模型",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1qRFBNamM0c0RKdDZjNHhlYS1OTGxyaUw1QUZTR1ZyX1RCX2Q3eGZQUFpNcUNadUc5LVVWbGNvcFg5bmdIMFlHZA?oc=5",
+      "title": "华为芯片训练的DeepSeek，发布了",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hR2l3RDE1MTl5anNvWS1CTjdvX3d1eGdkekRqcDZrZzJJOWZSRHREWHVkS3dDaFdWRHFsQXlMWURseHZra0hONQ?oc=5",
       "source": "智东西",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-15T04:24:37.000Z",
-      "summary": "海光发布新一代旗舰GPU，打造国内最强超节点，支持十万亿参数大模型训练。",
+      "pubDate": "2026-12-15T10:23:24.000Z",
+      "summary": "华为发布DeepSeek-V4.1-Flash-1214模型，性能提升显著。",
       "summaryZh": ""
     },
     {
-      "title": "工业机器人新时代：为何创新效应不断累积",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Makg1NHZ6UlljYWJlR3NtMXhBOUhYeGpxeElZdmdjcGVFNEN3aEJxQmJpb2xmSnJPZmRVUzZQR3lDVFBPUUEwVkxOdUJLaXV3aC1ONG9fYw?oc=5",
-      "source": "与非网",
+      "title": "宇树科技回应“拟用不超 35 亿元闲置资金理财”：35 亿元是最大额度，后续也会根据募投项目进度进行调整",
+      "link": "https://www.ithome.com/1/042/776.htm",
+      "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-15T03:27:05.000Z",
-      "summary": "工业机器人创新效应持续累积，安全验证技术提升效率。",
+      "pubDate": "2026-12-16T06:58:55.000Z",
+      "summary": "宇树科技拟用不超35亿元闲置资金理财，后续将根据项目进度调整。",
       "summaryZh": ""
     },
     {
-      "title": "A股午评：创业板指震荡半日跌0.57%，人形机器人、半导体、电池板块表现活跃",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1leUNvUjhRbkVpV0UwTk1lY0RKZmR5cTJoTEZhNVJpWmMtNGk0dHYzNWZSUkZ0Q216dWl4aUVsT1ZFaks0YVV5ZUxYOEJKSE9VM0pwV3BObDU1a2FNNGF3NjJyRFlEcVJkTHdxVm15MA?oc=5",
-      "source": "金融界",
+      "title": "港股募资数月后再启A股IPO 珞石机器人押注具身智能",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxVUtOa3VpM0hKSGlZRUVPb3MwWEw3cE10MHJiaTNVbElzUVBkXzl5NG1qWWVaY09ZVGhva0RTaERDMFRiVDdhSUlIVkRiTC1iTkhlYWlBM2h5bm5TUG9wZlNB?oc=5",
+      "source": "中国经营网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-15T03:31:12.000Z",
-      "summary": "创业板指午盘下跌0.57%，人形机器人、半导体、电池板块活跃。",
-      "summaryZh": ""
+      "pubDate": "2026-12-16T05:54:00.000Z",
+      "summary": ""
     },
     {
       "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
@@ -152,42 +180,13 @@
       "titleZh": "通用汽车首席执行官继任计划正在由人工智能、自动化和机器人技术制定"
     },
     {
-      "title": "周末去商场看机器人“整活”，体验AI成了遛娃新选项",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55amlpWjBYOHpNU2VjX2dBcC1xMDItdTBFMklwalZ6MUJLTzBMa0pFRlZZWURLMTVSSkVXeW0tSnJMb2dzbUtfU3MwSlFIdnFXUUNXbkZaS2UzV1ZwSVJmVw?oc=5",
-      "source": "澎湃新闻科技",
+      "title": "通用AI技术进步有望带动机器人产业化节奏超预期，机器人ETF易方达（159530）标的指数上涨3%",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1keWc5b0gzTFh6X2U5MnFxc0JMRlIxSTJmM2Z6RU1QTVZDaW5mRGEwV1VvTXNwLVhUNElSZ3N3V3cyOGVLUlN1YnVTaVZIR0JFXzVLSEMxczJ4cW1FeVF0NnFQYWtHZw?oc=5",
+      "source": "每日经济新闻",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-15T06:42:02.000Z",
-      "summary": "商场机器人体验成为亲子娱乐新选择。",
-      "summaryZh": ""
-    },
-    {
-      "title": "押注具身机器人电池，飞毛腿动力拿下全球50%市场！",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41MTlGVkI1djZkYWxJdld4Z3RrYjJUYkpxZEFJUzZrYnN1UEZxd2I4TzFHMUVJWnRjbVI3cGx5UGU3bEZITFd3Z082WGxobTdNc01NeDlGRQ?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-15T11:27:07.000Z",
-      "summary": "飞毛腿动力在具身机器人电池市场占据全球50%份额。",
-      "summaryZh": ""
-    },
-    {
-      "title": "灵猴机器人变更为股份公司",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41S1dSZUY2OTFPdzRqTWZqSzRMbFNNa2lqRkpWNFMxNlNHdFUyTkFHZlhWNkx0bFpudVJBSGdUN3FWaWN4MTNfUWxrVVFLdFpnc1lmbmlJRlJPYmVWamlfSWpGamhMQkNMeGVnODd5dw?oc=5",
-      "source": "金融界",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-15T06:35:59.000Z",
-      "summary": ""
-    },
-    {
-      "title": "募资七成投向AI SoC：一微科技的具身智能战略落点",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJekE1TzBtcXVYZ0dYT3NiZU0yOEZDZ3YtOEtiSlFhbzQ4Z1hOYWZLRjE3QzRQY19Oc05udTRXdE9jOThYVU9xMEN3V3FCTC0t?oc=5",
-      "source": "凤凰财经",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-15T11:04:57.000Z",
-      "summary": "一微科技募资七成投入AI SoC，聚焦具身智能与先进感知。",
+      "pubDate": "2026-12-16T05:00:00.000Z",
+      "summary": "通用AI技术进步推动机器人ETF指数上涨3%。",
       "summaryZh": ""
     },
     {
@@ -197,48 +196,60 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-15T20:28:45.000Z",
-      "summary": "周二实验室的Voxel机器人通过可爱外形和表情吸引人们兴趣，有望加速物理AI进入家庭。",
+      "summary": "周二实验室的Voxel机器人通过可爱外形吸引人们兴趣，有望加速物理AI进入家庭。",
       "summaryZh": "",
       "titleZh": "更可爱的机器人会更快地将物理人工智能带入家庭吗？"
     },
     {
-      "title": "松应科技与海光信息签署战略合作协议，共推具身智能训练平台全栈国产化",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxdURURmpYMW1GTS1IY3RmTEVPWnR1Q3pzMlhpV0dxNUtraElDVGhybDkyMVh3a0ZGdGgtcWd1eFNsSTV0OGc3WGlGbExqdTJ2RXRTMTZGZU54REkyeTl6M2RMbEQtRjZncTFFTzFfYk0?oc=5",
-      "source": "科技日报",
-      "lang": "zh",
+      "title": "What Robotics Experts Think of Tesla’s Optimus Robot",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MX3pnRUlFYUZuNGw4OGhLTFFTZ1hLUGlYd0VhdHZENHVpRldlQnhVSy1aU3ZXRDZYVVNGREU1TjFjQkJyVV9fLUlDMFc5WkFQRDk2em9jeXF5UHpoU0hTdTBhZmFsM2xPRHJlM2ExTUs4N2FUcExJQTE4Zk0?oc=5",
+      "source": "IEEE Spectrum Robotics",
+      "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-15T06:42:12.000Z",
-      "summary": "松应科技与海光信息合作，推动具身智能训练平台全栈国产化。",
-      "summaryZh": ""
+      "pubDate": "2026-12-15T19:12:12.000Z",
+      "summary": "特斯拉Optimus机器人获机器人专家评价。",
+      "summaryZh": "",
+      "titleZh": "机器人专家对特斯拉擎天柱机器人的看法"
     },
     {
-      "title": "预告｜特别呈现下一位24小时照护者，会是机器人吗？",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhb0pGVmR2UTQtcHVuMUlHaDFrZndlOENQR0JQN1o2ckthX2tyUFo3dmE5bXBmTXNCVjcwOF9qQzhGMllicXJLcmRja00tTDNzT2tNck1KSlJaOUdxQzNB?oc=5",
-      "source": "财新网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-15T09:50:00.000Z",
-      "summary": "财新网探讨机器人能否填补养老照护员缺口。",
-      "summaryZh": ""
-    },
-    {
-      "title": "跃小灵家庭守护机器人京东众筹完成率超600%",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52TTFqaXI5TVEtREVRZVFlcnotc191XzdFNGhEaVliby1PS3ZrbGNRUFRVOWZJTGF4aGp0aG5PZHBVRFkyQ0VaYTJ6NU9TN2xpemlpQTdINEVjWE9UQ3VLdW1xZw?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-15T01:16:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Expert roundtable to discuss the future of warehouse automation",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNzlkc3d2S3puR0xqb2c2NDA0Ml9pYUFqZWJTVFRqdW5DZkZ6c0lHZEVqSjdoWXhrX2xXV1B3TkYzMlBSNFBLMFBTUjFJbWZkbnp5bHJlMWhRaGtpc1gyZV9fbUwtM0dzWEgxODBpZmhCb2hIX2hJZW1Walc5VEFpRFY5NUtERzJMMi1Fc2hJVQ?oc=5",
+      "title": "KNAPP launches robotics lab targeting logistics applications",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPXzYyYndLX3hOcDVUcEI5bWp5TjFoOS12aVZiSVZuUUl0QlB4NVZfWWNBc0pTdFRVQTZfV3cwZzJxcVN5RUc2Q0Z1bUZCSmViMkhPUk1KTXdGcFVXT3BuWWUtMURKU3N6bnRyNHhjY1JXZGVMVkZYc04yc0twdDZDOGJkTFQ2WkRmdkFxN0htYVJUMlYzb1Vr?oc=5",
       "source": "The Robot Report",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-15T00:04:54.000Z",
+      "pubDate": "2026-12-15T17:37:18.000Z",
       "summary": "",
-      "titleZh": "专家圆桌讨论仓库自动化的未来"
+      "titleZh": "KNAPP 推出针对物流应用的机器人实验室"
+    },
+    {
+      "title": "Anthropic联创杰克·克拉克：明年AI的推进节奏将是今年的10倍，AI即将在科学与机器人领域掀起变革",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RdHVSdGd3bVdYeXpRalR0bHZNYnRVbFN3LVZmZTlaTk1tbFo1c1JkNE55b1pUTmdaUXNKUTdoTjdYSmEwcDd0Tlo4bW92QlVibWQ3UG41cGs4ZkZRaGZKNA?oc=5",
+      "source": "澎湃新闻科技",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-16T03:25:26.000Z",
+      "summary": "Anthropic联创预测明年AI推进速度将大幅提升，AI将在科学与机器人领域引发变革。",
+      "summaryZh": ""
+    },
+    {
+      "title": "明年规模破6000亿？6类机器人概念梳理",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tUU1NbmlzUVZMc2IxN3VMeUZpYmYzLWpncFZNN1JqMXpvYS1TV3VQT1IxLWt2UmFmcVF6OFNnVVBUNzFyakFQLWMyZ2FfbGNVaVZKemRna21JU1NyM0RYaQ?oc=5",
+      "source": "东方财富网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-16T03:56:39.000Z",
+      "summary": "明年机器人市场规模预计突破6000亿，梳理6类机器人概念。",
+      "summaryZh": ""
+    },
+    {
+      "title": "教皇警告AI战争风险：部分科技公司实力已超过许多国家政府",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10YTBKdDVacVN5Qm9fWmI4a004UVBRZUphMndsdDhfaVFfZXkydHk2VzBEMGI0TVl4X2ExaFhUZlZPWFdqcjJ0YmFULTAtNFZGUDROcVh3?oc=5",
+      "source": "腾讯新闻",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-15T23:05:09.000Z",
+      "summary": "教皇呼吁建立国际AI监管框架，防范AI战争风险。",
+      "summaryZh": ""
     }
   ]
 }
