@@ -1,17 +1,7 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T07:41:12.486Z",
+  "generatedAt": "2026-12-16T08:28:35.846Z",
   "items": [
-    {
-      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kRnM1WXI3LXg4QzJET1lTZnhqWGlUX2trN2swaURsOVBGRmJzZkhRNW9lQU1WcVR4T1M0b25KenBodUJCczBQREJTMjRCNmdVQWtxdQ?oc=5",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-16T01:18:27.000Z",
-      "summary": "OpenAI自研芯片Jalapeño在推理性能上超越英伟达，每瓦性能是其17倍。",
-      "summaryZh": ""
-    },
     {
       "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
       "link": "https://www.qbitai.com/2026/12/517336.html",
@@ -23,13 +13,24 @@
       "summaryZh": ""
     },
     {
-      "title": "[ 从华尔街到陆家嘴 投资秘籍 GPT-6.3-Astra重磅来袭 通用大模型能否成为人形机器人的“超级大脑”？业绩何时兑现？",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84clJaRm40VDZ5dXlfMWNtQnlqUjJySXdfeFlESzVCeHdKTGQyZElhcm1DcVBWTGtTQXdUU21OemtnNmtaWE1Va2xYR19hR2lNR2ZWZng0dkg?oc=5",
-      "source": "第一财经",
+      "title": "瑞士CDDS机器人科技企业研发AI自主拦截无人机技术低成本无人机防御方案入选瑞士创新100强",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94Nm5wQ2dWOXY4bVdSb0owa3JlNU5BeENkc2VTd21tcDVOUWFlNWx3bVV6UDVqXzA2OTNUM0ZBaTlmMDRQcTdXNHFEZGRrOTdKSFZJ?oc=5",
+      "source": "36氪",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-15T13:02:22.000Z",
-      "summary": ""
+      "category": "robotics",
+      "pubDate": "2026-12-15T10:10:00.000Z",
+      "summary": "瑞士CDDS研发低成本AI无人机拦截技术，入选瑞士创新100强。",
+      "summaryZh": ""
+    },
+    {
+      "title": "小鹏集团官宣在香港成立研发中心：联动深圳、广州，主攻机器人和通用智能",
+      "link": "https://www.ithome.com/1/042/826.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-16T07:47:41.000Z",
+      "summary": "小鹏集团在香港成立研发中心，聚焦机器人和通用智能。",
+      "summaryZh": ""
     },
     {
       "title": "国产 GPU 训练性能逼近国际主流：天数智芯完成具身智能模型 2 万步零中断训练",
@@ -42,15 +43,6 @@
       "summaryZh": ""
     },
     {
-      "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13MWgyUEtjUEY0U0dSOW42aTFZaGluSDZVOFZYRkFxYkRkVExWMlFDM245clF0QmRuLXdHWWhmSTVDVndMWk1TR0VfQS1LQQ?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-15T09:07:00.000Z",
-      "summary": ""
-    },
-    {
       "title": "年末国产芯片、大模型密集“上新”，科创创业人工智能ETF华富(588560)跟踪指数盘中反转拉升最高涨超3%",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IRUp6anFUaHBFanVwRDltejYwbU16VjhqVnpvdExkMGZMc2JlMTB6aXA1NDJ2aFVodGYyTmpDYzZ5YnplQXNVUHF2TUxTRlF5ZE5ISmV6M1A?oc=5",
       "source": "界面新闻",
@@ -58,16 +50,6 @@
       "category": "ai",
       "pubDate": "2026-12-16T05:39:23.000Z",
       "summary": "国产芯片、大模型密集发布，科创创业人工智能ETF华富盘中涨超3%。",
-      "summaryZh": ""
-    },
-    {
-      "title": "谷歌推出新一代AI决策模型Gemini Decision 2，科创AIETF博时(588790)跟踪指数涨超1%",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBodWtsaXp4X0VteDJWbWJVd0JCV0d6bjhEX21pX0c3VFFCWmd2TC1ObmtUNTZYeVdvZVktMDY5YkFrZDd1TElfdnhxcDBrSGRMVTRCdy1nOVY?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-16T04:27:47.000Z",
-      "summary": "谷歌发布AI决策模型Gemini Decision 2，博时科创AIETF指数上涨超1%。",
       "summaryZh": ""
     },
     {
@@ -81,14 +63,14 @@
       "summaryZh": ""
     },
     {
-      "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYzlFdVBRUmxySnVTY0xnNmJhWFdobDRZNnRGUHRJenV6aUduSUk0dHZDSGJaT29zQ1JELWRvUGtCZ3hLRHhrSjJ1S0lfa2Q0SlQtM0dxa1NHYWVzNVNNSUNfa0tKOUNENFNaRTZNeUhDaEt5S0s1aGtoWjRmWHdhMUpmUnVZakpaOGZBYWZsY1BBOWFuMGV1dEJtNWZwVVNpVGVHVzI4YnFfc2JSUTV2QzkweEVvN0oyWmZzMEJQRW5aTlByVV9Wb3JUa2pfT3lXajFKRkFsUlNna185S2hMR0ZuRndELWUyeFdzMEE0amJXY2RlMHRLNEFR?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
+      "title": "动动嘴就能让AI操作电脑！OpenAI上线新工具，比GPT快26倍，但更烧额度",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtRjdzSXV5Y0dWMkVPdTBibVl4NVJKdGpWT0FmOEZINTJGOHVsRXNsM2FEbWpPd1FsQjBRMWxqeXZvTDJEVExmamZ3ZGstNjBUcTJocEEtUzNyWmgxajZCRQ?oc=5",
+      "source": "澎湃新闻科技",
+      "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-15T21:14:13.000Z",
-      "summary": "",
-      "titleZh": "您的企业应该使用 DeepSeek V4.1-Flash-1214 还是 OpenAI GPT-6.3 Astra？以下是它们与其他 9 种领先人工智能模型的比较"
+      "pubDate": "2026-12-15T08:54:36.000Z",
+      "summary": "OpenAI推出Skydive，语音控制电脑，操作速度提升26倍，但更耗额度。",
+      "summaryZh": ""
     },
     {
       "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
@@ -101,23 +83,13 @@
       "titleZh": "OpenAI 的 Skydive 是什么？它如何让 ChatGPT 运行您的计算机？"
     },
     {
-      "title": "动动嘴就能让AI操作电脑！OpenAI上线新工具，比GPT快26倍，但更烧额度",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtRjdzSXV5Y0dWMkVPdTBibVl4NVJKdGpWT0FmOEZINTJGOHVsRXNsM2FEbWpPd1FsQjBRMWxqeXZvTDJEVExmamZ3ZGstNjBUcTJocEEtUzNyWmgxajZCRQ?oc=5",
-      "source": "澎湃新闻科技",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-15T08:54:36.000Z",
-      "summary": "OpenAI推出新工具，动嘴操作电脑，速度提升26倍，但消耗额度更高。",
-      "summaryZh": ""
-    },
-    {
       "title": "中国银河证券机械设备行业2027年度策略：进攻锚定物理AI与机器人，防守布局稳健低估资产",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91ZDZvMHdoeGY2aDZ5OGFlSGQwOWx1ZHE5Z3A2RmxLOE5hQXpYM2w0ejFiUmlBSGlfTHBncDgzdWJjank0bjdIMFgwWGE5UjUwTmg0?oc=5",
       "source": "第一财经",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-16T02:34:55.000Z",
-      "summary": "中国银河证券发布2027年机械设备行业策略，主攻物理AI与机器人，辅以低估资产布局。",
+      "summary": "中国银河证券发布2027年机械设备行业策略，聚焦物理AI与机器人进攻，布局稳健低估资产。",
       "summaryZh": ""
     },
     {
@@ -127,17 +99,18 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-16T04:30:00.000Z",
-      "summary": "《养老探路》第二季探讨养老护理员缺口与机器人照护的可能性。",
+      "summary": "《养老探路》第二季探讨养老护理员缺口与机器人照护前景。",
       "summaryZh": ""
     },
     {
-      "title": "量化，会成为金融大模型的“Coding”吗？",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NYmRoREZvSjFaY0xHZU9BVWdWRnhqRG5UaE1qaUtQYlhGVmRkTXR6R1RnTkF0ZktTaGEyb2tzQVVMbTVqOVBtYnF5b3Rzdw?oc=5",
-      "source": "36氪",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EaU9VdmM4dmJUMWdBUU85UThkRkFSbnFYZmhMb0g2eGVrM2JFQzkxRk9rbE41ZTdGa1haZjZWeVlXVjBNcmN2V3NKeTRFbkx3ejdOeA?oc=5",
+      "source": "量子位",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-15T10:00:00.000Z",
-      "summary": ""
+      "pubDate": "2026-12-16T00:30:35.000Z",
+      "summary": "大模型Scaling转向计算深度，循环计算成为关键。",
+      "summaryZh": ""
     },
     {
       "title": "华为芯片训练的DeepSeek，发布了",
@@ -150,23 +123,24 @@
       "summaryZh": ""
     },
     {
-      "title": "宇树科技回应“拟用不超 35 亿元闲置资金理财”：35 亿元是最大额度，后续也会根据募投项目进度进行调整",
-      "link": "https://www.ithome.com/1/042/776.htm",
-      "source": "IT之家",
+      "title": "创业板人工智能ETF富国(159246)跟踪指数已处近1年估值低位",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjUzhFTXZTV3U1WVZzRVlBV1ZnZ25hR29PWTVnU0E4c01MWEVOSVVDRTJGX3FfbF96S0lxSGZ3RmpTMGtJN2dIZkJkd2JKN3ZtZjFVRno5MzM?oc=5",
+      "source": "界面新闻",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-16T06:58:55.000Z",
-      "summary": "宇树科技拟用不超35亿元闲置资金理财，后续将根据项目进度调整。",
+      "category": "ai",
+      "pubDate": "2026-12-16T03:03:00.000Z",
+      "summary": "创业板人工智能ETF富国(159246)跟踪指数处近一年估值低位。",
       "summaryZh": ""
     },
     {
-      "title": "港股募资数月后再启A股IPO 珞石机器人押注具身智能",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxVUtOa3VpM0hKSGlZRUVPb3MwWEw3cE10MHJiaTNVbElzUVBkXzl5NG1qWWVaY09ZVGhva0RTaERDMFRiVDdhSUlIVkRiTC1iTkhlYWlBM2h5bm5TUG9wZlNB?oc=5",
-      "source": "中国经营网",
+      "title": "国产算力再迎催化：新一代全国产超节点发布 运营商集采需求加速扩容",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SN28xSWlhYVpfZ1BmeWZ2VUpvZEVqdzUtaXp6aDU2Q1dJQ19aRXU1b3E3MlgzUlhzMU1iZENGUHZRMzhXaVZubA?oc=5",
+      "source": "财联社",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-16T05:54:00.000Z",
-      "summary": ""
+      "category": "ai",
+      "pubDate": "2026-12-15T21:54:56.000Z",
+      "summary": "新一代全国产超节点发布，运营商集采需求加速扩容。",
+      "summaryZh": ""
     },
     {
       "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
@@ -196,7 +170,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-15T20:28:45.000Z",
-      "summary": "周二实验室的Voxel机器人通过可爱外形吸引人们兴趣，有望加速物理AI进入家庭。",
+      "summary": "周二实验室的Voxel机器人通过可爱外形和表情吸引人们兴趣，有望加速物理AI进入家庭。",
       "summaryZh": "",
       "titleZh": "更可爱的机器人会更快地将物理人工智能带入家庭吗？"
     },
@@ -232,13 +206,13 @@
       "summaryZh": ""
     },
     {
-      "title": "明年规模破6000亿？6类机器人概念梳理",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tUU1NbmlzUVZMc2IxN3VMeUZpYmYzLWpncFZNN1JqMXpvYS1TV3VQT1IxLWt2UmFmcVF6OFNnVVBUNzFyakFQLWMyZ2FfbGNVaVZKemRna21JU1NyM0RYaQ?oc=5",
-      "source": "东方财富网",
+      "title": "押注具身机器人电池，飞毛腿动力拿下全球50%市场！",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41MTlGVkI1djZkYWxJdld4Z3RrYjJUYkpxZEFJUzZrYnN1UEZxd2I4TzFHMUVJWnRjbVI3cGx5UGU3bEZITFd3Z082WGxobTdNc01NeDlGRQ?oc=5",
+      "source": "与非网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-16T03:56:39.000Z",
-      "summary": "明年机器人市场规模预计突破6000亿，梳理6类机器人概念。",
+      "pubDate": "2026-12-15T11:27:07.000Z",
+      "summary": "飞毛腿动力在具身机器人电池市场占据全球50%份额。",
       "summaryZh": ""
     },
     {
