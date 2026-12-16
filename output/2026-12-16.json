@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T11:46:37.558Z",
+  "generatedAt": "2026-12-16T14:49:41.783Z",
   "items": [
     {
       "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
@@ -13,13 +13,13 @@
       "summaryZh": ""
     },
     {
-      "title": "不用真人洗车：曝特斯拉要用人形机器人给 Cybercab 做清洁，马斯克点赞“100 分”",
-      "link": "https://www.ithome.com/1/042/964.htm",
+      "title": "地平线发布具身智能体框架 HoloAgent-1，支持 Harness 递归自改进与多机协作",
+      "link": "https://www.ithome.com/1/043/158.htm",
       "source": "IT之家",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-16T09:13:44.000Z",
-      "summary": "特斯拉计划用Optimus人形机器人清洁Cybercab，马斯克点赞。",
+      "category": "ai",
+      "pubDate": "2026-12-16T14:26:37.000Z",
+      "summary": "地平线发布HoloAgent-1框架，支持递归自改进与多机协作。",
       "summaryZh": ""
     },
     {
@@ -33,23 +33,33 @@
       "summaryZh": ""
     },
     {
-      "title": "年末国产芯片、大模型密集“上新”，科创创业人工智能ETF华富(588560)跟踪指数盘中反转拉升最高涨超3%",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IRUp6anFUaHBFanVwRDltejYwbU16VjhqVnpvdExkMGZMc2JlMTB6aXA1NDJ2aFVodGYyTmpDYzZ5YnplQXNVUHF2TUxTRlF5ZE5ISmV6M1A?oc=5",
-      "source": "界面新闻",
+      "title": "山东大学成立全国首个工程机器人系，首届新工科实验班已招收 30 人",
+      "link": "https://www.ithome.com/1/043/145.htm",
+      "source": "IT之家",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-16T05:39:23.000Z",
-      "summary": "国产芯片、大模型密集发布，科创创业人工智能ETF华富盘中涨超3%。",
+      "category": "robotics",
+      "pubDate": "2026-12-16T13:25:36.000Z",
+      "summary": "山东大学成立全国首个工程机器人系，招收首届30人新工科实验班。",
       "summaryZh": ""
     },
     {
-      "title": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85aGdzcFdxbUFGU2w0N1hGOGpJel9sS0R6WmRSdUZfLUJCanc0bVR5UW1zVktSWkxLNjJteXpWYWlwNnNrUjdHYg?oc=5",
-      "source": "财联社",
+      "title": "大模型ARR破500亿，字节AI摊牌了",
+      "link": "https://www.tmtpost.com/8243543.html",
+      "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-15T12:06:34.000Z",
-      "summary": "OpenAI首款AI硬件明年出货量预计达700万台，或成IPO关键卖点。",
+      "pubDate": "2026-12-16T11:02:01.000Z",
+      "summary": "字节跳动大模型业务ARR突破500亿，CEO梁汝波亲自兼任Seed Model负责人。",
+      "summaryZh": ""
+    },
+    {
+      "title": "豆包大模型日均token调用量突破400万亿",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GblZhck40bmlVR1NtZUZiQmROdVNlX21QS2lxNlJGdC1GTkdhMXYzYzU5YjBfSUQwbklxeWwwdm8xcGZBUWhWTXZGZ0lacjMwd0pR?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-16T03:44:06.000Z",
+      "summary": "豆包大模型日均token调用量突破400万亿，同比增六倍。",
       "summaryZh": ""
     },
     {
@@ -59,7 +69,7 @@
       "lang": "en",
       "category": "ai",
       "pubDate": "2026-12-15T21:14:13.000Z",
-      "summary": "DeepSeek V4.1-Flash-1214与OpenAI GPT-6.3 Astra在AI模型测试中表现突出。",
+      "summary": "DeepSeek V4.1-Flash-1214与OpenAI GPT-6.3 Astra在11个AI模型中表现突出。",
       "summaryZh": "",
       "titleZh": "您的企业应该使用 DeepSeek V4.1-Flash-1214 还是 OpenAI GPT-6.3 Astra？以下是它们与其他 9 种领先人工智能模型的比较"
     },
@@ -80,26 +90,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-16T04:30:00.000Z",
-      "summary": "《养老探路》第二季探讨养老护理员缺口与机器人照护的可能性。",
-      "summaryZh": ""
-    },
-    {
-      "title": "群核科技黄晓煌最新发声全文：通用大模型无法吞噬空间智能",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44azd0N3Vzb19ab2RhQnVOTUtHN3h4TUdQVFdrNFQ5OVpWQ1p1dG14NGdmSnFvdjRRZzhURTdJa2JXVklhbzBkUjRrcndPZw?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-16T09:38:14.000Z",
-      "summary": ""
-    },
-    {
-      "title": "大上下文时代即将来临？深度解读AI大模型长文本革命的机遇与挑战",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3eUdNLWJxd1BNa2M0OFpaYVhvZVNmUkZ2a3RKV0FpOTA5aXlDN0gtemRHRXJfV21LUGd2V1JEa3hXa1Ffd1lNOFQtSVpBaGlqX29N?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-15T14:12:00.000Z",
-      "summary": "AI大模型长文本革命推动“大上下文”时代到来，Notion联合巨头倡议上下文互通标准。",
+      "summary": "《养老探路》第二季探讨养老护理员缺口与机器人照护可能性。",
       "summaryZh": ""
     },
     {
@@ -113,14 +104,36 @@
       "summaryZh": ""
     },
     {
-      "title": "韩国“全民人工智能”服务正式上线",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tNEd0VE9BSlN2ZWFaMGQyckw1ZmdWY2kzRHJDbkNlMUd0emROaGZVQUppVEtJaHpqRTREMXFublJnblF1aWdFZ0YwbDdaQ0VJelpSVV90SnQ?oc=5",
-      "source": "界面新闻",
+      "title": "国产算力再迎催化：新一代全国产超节点发布 运营商集采需求加速扩容",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SN28xSWlhYVpfZ1BmeWZ2VUpvZEVqdzUtaXp6aDU2Q1dJQ19aRXU1b3E3MlgzUlhzMU1iZENGUHZRMzhXaVZubA?oc=5",
+      "source": "财联社",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-16T01:23:12.000Z",
-      "summary": "韩国“全民人工智能”服务正式上线，提供多款智能体及公共服务。",
+      "pubDate": "2026-12-15T21:54:56.000Z",
+      "summary": "新一代全国产超节点发布，运营商集采需求加速扩容。",
       "summaryZh": ""
+    },
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-16T13:00:00.000Z",
+      "summary": "ChatGPT的Skydive桌面语音控制展示了AI计算机未来的狂野愿景。",
+      "summaryZh": "",
+      "titleZh": "ChatGPT 的 Skydive 是对人工智能计算机未来的大胆想象"
+    },
+    {
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-16T12:15:53.000Z",
+      "summary": "男子用ChatGPT对抗Airbnb，面临违反法庭命令的制裁。",
+      "summaryZh": "",
+      "titleZh": "ChatGPT 帮助一名男子对抗 Airbnb。但他对人工智能的使用可能会让他付出代价。"
     },
     {
       "title": "无人机除冰机器人10分钟“啃完”500米覆冰",
@@ -150,20 +163,19 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-15T20:28:45.000Z",
-      "summary": "周二实验室的Voxel机器人通过可爱外形和互动吸引公众，助力物理AI进入家庭。",
+      "summary": "周二实验室的Voxel机器人通过可爱外形和互动能力加速家庭AI普及。",
       "summaryZh": "",
       "titleZh": "更可爱的机器人会更快地将物理人工智能带入家庭吗？"
     },
     {
-      "title": "What Robotics Experts Think of Tesla’s Optimus Robot",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MX3pnRUlFYUZuNGw4OGhLTFFTZ1hLUGlYd0VhdHZENHVpRldlQnhVSy1aU3ZXRDZYVVNGREU1TjFjQkJyVV9fLUlDMFc5WkFQRDk2em9jeXF5UHpoU0hTdTBhZmFsM2xPRHJlM2ExTUs4N2FUcExJQTE4Zk0?oc=5",
-      "source": "IEEE Spectrum Robotics",
-      "lang": "en",
+      "title": "Anthropic联创杰克·克拉克：明年AI的推进节奏将是今年的10倍，AI即将在科学与机器人领域掀起变革",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RdHVSdGd3bVdYeXpRalR0bHZNYnRVbFN3LVZmZTlaTk1tbFo1c1JkNE55b1pUTmdaUXNKUTdoTjdYSmEwcDd0Tlo4bW92QlVibWQ3UG41cGs4ZkZRaGZKNA?oc=5",
+      "source": "澎湃新闻科技",
+      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-15T19:12:12.000Z",
-      "summary": "特斯拉Optimus机器人获机器人专家评价。",
-      "summaryZh": "",
-      "titleZh": "机器人专家对特斯拉擎天柱机器人的看法"
+      "pubDate": "2026-12-16T03:25:26.000Z",
+      "summary": "Anthropic联创预测明年AI推进速度将大幅提升，AI将在科学与机器人领域引发变革。",
+      "summaryZh": ""
     },
     {
       "title": "AMD推出Kria AI机器人开发平台开启预购",
@@ -173,6 +185,16 @@
       "category": "robotics",
       "pubDate": "2026-12-16T07:58:49.000Z",
       "summary": "AMD发布Kria AI机器人开发平台，支持多种机器人应用。",
+      "summaryZh": ""
+    },
+    {
+      "title": "无刷舵机启动抖动怎么处理？其利天下机器人舵机驱动方案解析",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uOFEyTUFwNmt2UTVGaDcwdjVwSzRhaUk4d3B1MFB6QmxVN0RDWEZwc2hfQ3Q4Q3duT3ZsUlVYWjhuYmFJWE94RndCb19Ga2s0MGcxQ2d5Zw?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-16T03:39:28.000Z",
+      "summary": "解析无刷舵机启动抖动处理方法及利天下机器人舵机驱动方案。",
       "summaryZh": ""
     }
   ]
