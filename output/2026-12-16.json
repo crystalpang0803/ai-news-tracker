@@ -1,24 +1,55 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:31:51.737Z",
+  "generatedAt": "2026-12-16T09:58:28.383Z",
   "items": [
     {
-      "title": "瑞士CDDS机器人科技企业研发AI自主拦截无人机技术低成本无人机防御方案入选瑞士创新100强",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94Nm5wQ2dWOXY4bVdSb0owa3JlNU5BeENkc2VTd21tcDVOUWFlNWx3bVV6UDVqXzA2OTNUM0ZBaTlmMDRQcTdXNHFEZGRrOTdKSFZJ?oc=5",
-      "source": "36氪",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kRnM1WXI3LXg4QzJET1lTZnhqWGlUX2trN2swaURsOVBGRmJzZkhRNW9lQU1WcVR4T1M0b25KenBodUJCczBQREJTMjRCNmdVQWtxdQ?oc=5",
+      "source": "量子位",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-15T10:10:00.000Z",
-      "summary": ""
+      "category": "ai",
+      "pubDate": "2026-12-16T01:18:27.000Z",
+      "summary": "OpenAI自研芯片Jalapeño在推理性能上超越英伟达，每瓦性能是其17倍。",
+      "summaryZh": ""
     },
     {
-      "title": "小鹏集团官宣在香港成立研发中心：联动深圳、广州，主攻机器人和通用智能",
-      "link": "https://www.ithome.com/1/042/826.htm",
+      "title": "不用真人洗车：曝特斯拉要用人形机器人给 Cybercab 做清洁，马斯克点赞“100 分”",
+      "link": "https://www.ithome.com/1/042/964.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-16T07:47:41.000Z",
-      "summary": "小鹏集团在香港成立研发中心，聚焦机器人和通用智能。",
+      "pubDate": "2026-12-16T09:13:44.000Z",
+      "summary": "特斯拉计划用Optimus人形机器人清洁Cybercab，马斯克点赞。",
+      "summaryZh": ""
+    },
+    {
+      "title": "小鹏的估值，卡在了汽车旧时代与机器人新时代之间",
+      "link": "https://www.tmtpost.com/8242735.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-16T09:26:36.000Z",
+      "summary": "小鹏汽车第三季度营收增长，但亏损扩大，估值受市场质疑。",
+      "summaryZh": ""
+    },
+    {
+      "title": "年末国产芯片、大模型密集“上新”，科创创业人工智能ETF华富(588560)跟踪指数盘中反转拉升最高涨超3%",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IRUp6anFUaHBFanVwRDltejYwbU16VjhqVnpvdExkMGZMc2JlMTB6aXA1NDJ2aFVodGYyTmpDYzZ5YnplQXNVUHF2TUxTRlF5ZE5ISmV6M1A?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-16T05:39:23.000Z",
+      "summary": "国产芯片、大模型密集上新，科创创业人工智能ETF华富盘中涨超3%。",
+      "summaryZh": ""
+    },
+    {
+      "title": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85aGdzcFdxbUFGU2w0N1hGOGpJel9sS0R6WmRSdUZfLUJCanc0bVR5UW1zVktSWkxLNjJteXpWYWlwNnNrUjdHYg?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-15T12:06:34.000Z",
+      "summary": "OpenAI首款AI硬件明年出货量预计达700万台，或成IPO关键卖点。",
       "summaryZh": ""
     },
     {
@@ -39,8 +70,7 @@
       "lang": "en",
       "category": "ai",
       "pubDate": "2026-12-16T08:12:46.000Z",
-      "summary": "OpenAI的Skydive技术使ChatGPT可运行于用户电脑。",
-      "summaryZh": "",
+      "summary": "",
       "titleZh": "OpenAI 的 Skydive 是什么？它如何让 ChatGPT 运行您的计算机？"
     },
     {
@@ -50,7 +80,8 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-16T02:34:55.000Z",
-      "summary": ""
+      "summary": "中国银河证券发布2027年机械设备行业策略，聚焦物理AI与机器人进攻，布局稳健低估资产。",
+      "summaryZh": ""
     },
     {
       "title": "特别呈现《养老探路》第二季：把晚年交给机器人之前",
@@ -59,7 +90,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-16T04:30:00.000Z",
-      "summary": "《养老探路》第二季探讨养老护理员缺口与机器人照护可能性。",
+      "summary": "《养老探路》第二季探讨养老护理员缺口与机器人照护的可能性。",
       "summaryZh": ""
     },
     {
@@ -72,13 +103,22 @@
       "summary": ""
     },
     {
+      "title": "群核科技黄晓煌最新发声全文：通用大模型无法吞噬空间智能",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44azd0N3Vzb19ab2RhQnVOTUtHN3h4TUdQVFdrNFQ5OVpWQ1p1dG14NGdmSnFvdjRRZzhURTdJa2JXVklhbzBkUjRrcndPZw?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-16T09:38:14.000Z",
+      "summary": ""
+    },
+    {
       "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EaU9VdmM4dmJUMWdBUU85UThkRkFSbnFYZmhMb0g2eGVrM2JFQzkxRk9rbE41ZTdGa1haZjZWeVlXVjBNcmN2V3NKeTRFbkx3ejdOeA?oc=5",
       "source": "量子位",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-16T00:30:35.000Z",
-      "summary": "大模型Scaling转向计算深度，循环计算成为关键变量。",
+      "summary": "大模型Scaling转向计算深度，循环计算成为破局关键。",
       "summaryZh": ""
     },
     {
@@ -89,6 +129,16 @@
       "category": "ai",
       "pubDate": "2026-12-15T10:23:24.000Z",
       "summary": "华为发布DeepSeek-V4.1-Flash-1214模型，性能提升显著。",
+      "summaryZh": ""
+    },
+    {
+      "title": "创业板人工智能ETF富国(159246)跟踪指数已处近1年估值低位",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjUzhFTXZTV3U1WVZzRVlBV1ZnZ25hR29PWTVnU0E4c01MWEVOSVVDRTJGX3FfbF96S0lxSGZ3RmpTMGtJN2dIZkJkd2JKN3ZtZjFVRno5MzM?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-16T03:03:00.000Z",
+      "summary": "创业板人工智能ETF富国(159246)跟踪指数处近一年估值低位。",
       "summaryZh": ""
     },
     {
@@ -112,25 +162,6 @@
       "summaryZh": ""
     },
     {
-      "title": "“粤澳双证”落地东莞！人工智能训练师一次考核，两地互认",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaEJ2Y2t5UGV1QUN1V1VHMkVCYUk5cjU4emhBLVU1cGdLYTNaejlFVERabC1pU0NpX2hSb0lIRE5RZF84WU9wdG91ZzFISUJNdGJuY0o3b1BOQ3NKaVBwU2w2TS1ibUlOTWNCd3dadG5hdEM5cl9NTGlnODhhQUg4VkJPdVN2ZzdITm03Qw?oc=5",
-      "source": "21财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-16T08:19:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "完全免费！谷歌最强个人智能体来了，一口气能干15个活儿",
-      "link": "https://zhidx.com/p/620270.html",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-15T12:00:05.000Z",
-      "summary": "谷歌推出免费个人智能体Gemini Agent，可同时执行15项任务。",
-      "summaryZh": ""
-    },
-    {
       "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
       "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
       "source": "TechCrunch",
@@ -142,32 +173,13 @@
       "titleZh": "通用汽车首席执行官继任计划正在由人工智能、自动化和机器人技术制定"
     },
     {
-      "title": "Anthropic联创杰克·克拉克：明年AI的推进节奏将是今年的10倍，AI即将在科学与机器人领域掀起变革",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RdHVSdGd3bVdYeXpRalR0bHZNYnRVbFN3LVZmZTlaTk1tbFo1c1JkNE55b1pUTmdaUXNKUTdoTjdYSmEwcDd0Tlo4bW92QlVibWQ3UG41cGs4ZkZRaGZKNA?oc=5",
-      "source": "澎湃新闻科技",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-16T03:25:26.000Z",
-      "summary": ""
-    },
-    {
-      "title": "明年规模破6000亿？6类机器人概念梳理",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tUU1NbmlzUVZMc2IxN3VMeUZpYmYzLWpncFZNN1JqMXpvYS1TV3VQT1IxLWt2UmFmcVF6OFNnVVBUNzFyakFQLWMyZ2FfbGNVaVZKemRna21JU1NyM0RYaQ?oc=5",
-      "source": "东方财富网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-16T03:56:39.000Z",
-      "summary": "2023年机器人市场规模预计突破6000亿。",
-      "summaryZh": ""
-    },
-    {
       "title": "Will a cuter robot get physical AI into homes faster?",
       "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
       "source": "TechCrunch",
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-15T20:28:45.000Z",
-      "summary": "周二实验室的Voxel机器人通过可爱外形吸引人们兴趣，有望加速物理AI进入家庭。",
+      "summary": "周二实验室的Voxel机器人通过可爱外形和表情吸引人们兴趣，有望加速物理AI进入家庭。",
       "summaryZh": "",
       "titleZh": "更可爱的机器人会更快地将物理人工智能带入家庭吗？"
     },
@@ -178,7 +190,8 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-15T19:12:12.000Z",
-      "summary": "",
+      "summary": "特斯拉Optimus机器人获机器人专家评价。",
+      "summaryZh": "",
       "titleZh": "机器人专家对特斯拉擎天柱机器人的看法"
     },
     {
@@ -192,23 +205,33 @@
       "titleZh": "KNAPP 推出针对物流应用的机器人实验室"
     },
     {
-      "title": "Locus Robotics reaches 6B picks as revenue sets records",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYjVPQ2lELXUwRTlGcHFoby0wLWZTQUt2cldoYzlCWl9DTC05R1Z6TFJQUUV4Y0lWVXRCNHd5SEc3TFhOcDJRT0EtellRNFhqU2ZtZkNEcnI2aVlwUjVCMGY3bUh1XzE1b1lTUmdhcWFmbjg0VFd6VXVZOVF1R3A4UTVUeFM3ZDlHZ3d1Nw?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-15T21:16:04.000Z",
-      "summary": "",
-      "titleZh": "Locus Robotics 获得 6B 选秀权，营收创下纪录"
-    },
-    {
-      "title": "押注具身机器人电池，飞毛腿动力拿下全球50%市场！",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41MTlGVkI1djZkYWxJdld4Z3RrYjJUYkpxZEFJUzZrYnN1UEZxd2I4TzFHMUVJWnRjbVI3cGx5UGU3bEZITFd3Z082WGxobTdNc01NeDlGRQ?oc=5",
-      "source": "与非网",
+      "title": "Anthropic联创杰克·克拉克：明年AI的推进节奏将是今年的10倍，AI即将在科学与机器人领域掀起变革",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RdHVSdGd3bVdYeXpRalR0bHZNYnRVbFN3LVZmZTlaTk1tbFo1c1JkNE55b1pUTmdaUXNKUTdoTjdYSmEwcDd0Tlo4bW92QlVibWQ3UG41cGs4ZkZRaGZKNA?oc=5",
+      "source": "澎湃新闻科技",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-15T11:27:07.000Z",
-      "summary": "飞毛腿动力在具身机器人电池市场占据全球50%份额。",
+      "pubDate": "2026-12-16T03:25:26.000Z",
+      "summary": "Anthropic联创预测明年AI推进速度将大幅提升，AI将在科学与机器人领域引发变革。",
+      "summaryZh": ""
+    },
+    {
+      "title": "明年规模破6000亿？6类机器人概念梳理",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tUU1NbmlzUVZMc2IxN3VMeUZpYmYzLWpncFZNN1JqMXpvYS1TV3VQT1IxLWt2UmFmcVF6OFNnVVBUNzFyakFQLWMyZ2FfbGNVaVZKemRna21JU1NyM0RYaQ?oc=5",
+      "source": "东方财富网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-16T03:56:39.000Z",
+      "summary": "2024年机器人市场规模预计突破6000亿。",
+      "summaryZh": ""
+    },
+    {
+      "title": "教皇警告AI战争风险：部分科技公司实力已超过许多国家政府",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10YTBKdDVacVN5Qm9fWmI4a004UVBRZUphMndsdDhfaVFfZXkydHk2VzBEMGI0TVl4X2ExaFhUZlZPWFdqcjJ0YmFULTAtNFZGUDROcVh3?oc=5",
+      "source": "腾讯新闻",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-15T23:05:09.000Z",
+      "summary": "教皇呼吁建立国际AI监管框架，防止AI战争风险。",
       "summaryZh": ""
     }
   ]
