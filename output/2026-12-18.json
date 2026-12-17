@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-17T21:58:26.153Z",
+  "generatedAt": "2026-12-17T23:03:37.305Z",
   "items": [
     {
       "title": "AI人工智能ETF平安(512930)标的指数涨超1.4%，豆包大模型首次在车载端侧部署",
@@ -19,7 +19,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-17T12:35:22.000Z",
-      "summary": "波士顿动力Atlas机器人在现代汽车工厂一周测试中，零部件排序完成率98%，但速度仍需提升。",
+      "summary": "波士顿动力Atlas机器人在现代汽车工厂一周内完成98%零部件排序，但效率仍需提升。",
       "summaryZh": ""
     },
     {
@@ -29,7 +29,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-17T10:54:26.000Z",
-      "summary": "DeepSeek开源昇腾推理代码，国产大模型助力优化国产芯片。",
+      "summary": "DeepSeek开源昇腾代码，国产大模型助力优化国产芯片。",
       "summaryZh": ""
     },
     {
@@ -39,7 +39,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-17T16:51:28.000Z",
-      "summary": "海外大厂加速AI智能体布局，个人智能体商业化落地进程有望加快。",
+      "summary": "海外大厂加速AI智能体布局，个人智能体商业化进程有望加快。",
       "summaryZh": ""
     },
     {
@@ -49,7 +49,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-17T10:00:11.000Z",
-      "summary": "威云创达推出空间感知智能体，探索物理AI与算力协同新路径。",
+      "summary": "威云创达探索空间智能与算力协同，推动物理AI落地应用。",
       "summaryZh": ""
     },
     {
@@ -79,7 +79,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-17T05:58:43.000Z",
-      "summary": "上海加速推进多模态智能体与AI终端融合应用，培育新型消费终端产品。",
+      "summary": "上海加速多模态智能体与AI终端融合应用，培育新型消费终端产品。",
       "summaryZh": ""
     },
     {
@@ -113,6 +113,17 @@
       "summaryZh": ""
     },
     {
+      "title": "OpenAI’s $1 trillion IPO hinges on ChatGPT ads that are still evolving",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjlMellMZFVzajY1bmRNWExFaVdYNzU5dFZqRW15MGRqZUxKdlpWTUFLNTBCZUJXTDBmU0dOcU5wdDVIeDBhUExrX3FtZlc3S0F5OTFCRUJnbm9BdHp0ZjhaTnFrMlUtLUlJM0pIV3JwckJwbW1aSmJScy16cHNWUXlPaWFubGtJanNFZUU2MTlTcDRLN1B2QzNYX0tmTzYtRXc?oc=5",
+      "source": "eMarketer",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-17T21:07:19.000Z",
+      "summary": "OpenAI计划1万亿美元IPO，ChatGPT广告仍处于发展阶段。",
+      "summaryZh": "",
+      "titleZh": "OpenAI 的 1 万亿美元 IPO 取决于仍在不断发展的 ChatGPT 广告"
+    },
+    {
       "title": "上街扫地的机器人，来了个大玩家！",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLSEJaYVNXX3VWbmVraGpGZTA2dDBpYVJRUXEwdms1TTBXUjhJMkwwREZzMjBObktUbHB3cGphZ05Eal9HWkJnNg?oc=5",
       "source": "智东西",
@@ -142,22 +153,13 @@
       "summary": ""
     },
     {
-      "title": "测算显示AI芯片行业97%收入来自循环融资",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GNGcwckVJb09zczg1MURDT3g3QkZqTlFJeVo2LWdUZkw0TzRhZHlrUDl0OFRrV0V2dDRBVEVTMU5hYUZzYlZQZ2I5UnhTR2t0Q05MaDJXbEhQLWoteXc?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-17T06:56:26.000Z",
-      "summary": ""
-    },
-    {
       "title": "机器人关节无刷电机驱动方案：连续运行温升高怎么办？其利天下解析",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMOHNZQVBlX21iTmhLZU11amlsWHNmY19FZWZUc1h4cUFIc0lRRU5MMjJnb3NZcVNoMTBrdGExVHdwN1RNRDlKVGFyNzJ0M1h2SHNKQW5KQQ?oc=5",
       "source": "与非网",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-17T05:53:40.000Z",
-      "summary": "机器人关节无刷电机驱动方案探讨温升问题及解决方案。",
+      "summary": "机器人关节无刷电机驱动方案安全验证通过，解析温升问题。",
       "summaryZh": ""
     },
     {
@@ -191,7 +193,18 @@
       "titleZh": "REWE 在农产品供应链中使用 Cimcorp 自动化和 Success Services"
     },
     {
-      "title": "Humanoid robot hands face a manufacturing test as production scales",
+      "title": "Pneura develops soft robotic arm for automatic home EV charging",
+      "link": "https://roboticsandautomationnews.com/2026/12/17/pneura-develops-soft-robotic-arm-for-automatic-home-ev-charging/108888/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-17T22:37:51.000Z",
+      "summary": "Pneura研发可自动充电的柔性机械臂，支持特斯拉等车型。",
+      "summaryZh": "",
+      "titleZh": "Pneura 开发用于自动家用电动汽车充电的软机械臂"
+    },
+    {
+      "title": "Interview: Humanoid robot hands face a manufacturing test as production scales",
       "link": "https://roboticsandautomationnews.com/2026/12/17/humanoid-robot-hands-face-a-manufacturing-test-as-production-scales/108841/",
       "source": "Robotics & Automation News",
       "lang": "en",
@@ -199,18 +212,7 @@
       "pubDate": "2026-12-17T18:14:12.000Z",
       "summary": "人形机器人手在量产中面临制造挑战。",
       "summaryZh": "",
-      "titleZh": "随着生产规模的扩大，人形机器人手面临制造考验"
-    },
-    {
-      "title": "Hear That? A Q&A On Acoustic Simulation, Robotics and Voice AI",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR25vdWQ1eHYyYXdXbUhWT3NhdEU0RTc0NEdNWXpmWktILUlwOEJEemJfMEk5Rk1pNVRKUWUxamxIdG9TczdFZ3BmZUJxUjUzSmJLdW1UaHZIak5sTVBWSHVRb1huWTFYM2VnY0VsUXJKbURsSUR4LVM5QjgtcEV3eEtYZHIyY0d2WkRBZjAzVlN1X3RtTnRIR1EwSXVISzFrbS03NFlqU2U2MUE?oc=5",
-      "source": "Automation World",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-17T20:54:02.000Z",
-      "summary": "工业机器人通过声学模拟和语音AI获得听觉能力，提升工作效率。",
-      "summaryZh": "",
-      "titleZh": "听到了吗？关于声学模拟、机器人和语音人工智能的问答"
+      "titleZh": "专访：人形机械手面临生产规模考验"
     }
   ]
 }
