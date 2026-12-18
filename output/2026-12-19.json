@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-18T21:52:16.315Z",
+  "generatedAt": "2026-12-18T23:04:27.005Z",
   "items": [
     {
       "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
@@ -9,19 +9,8 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-18T16:46:18.000Z",
-      "summary": "谷歌发布Gemini Helium模型，编程速度最快达2倍。",
+      "summary": "谷歌发布新模型Gemini Helium，编程速度提升至Hydrogen的两倍。",
       "summaryZh": ""
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-18T16:00:00.000Z",
-      "summary": "OpenAI为ChatGPT新增实时视频聊天功能。",
-      "summaryZh": "",
-      "titleZh": "OpenAI 向 ChatGPT 添加实时视频聊天"
     },
     {
       "title": "机器人也有补贴了，中国会迎来下一个家电时代吗？",
@@ -40,66 +29,37 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-18T14:00:34.000Z",
-      "summary": "Seedance 2.6模型在演技和导演能力上取得显著进步，AI机器人学会通过微表情展现复杂情感。",
+      "summary": "Seedance 2.6模型在演技和导演能力上取得显著进步，AI机器人学会通过眼神和表情表达情感。",
       "summaryZh": ""
     },
     {
-      "title": "视频大模型，一年跑进决赛圈",
-      "link": "https://www.tmtpost.com/8245860.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-18T11:31:26.000Z",
-      "summary": "AI视频大模型领域竞争激烈，近期多款新模型发布，市场前景广阔。",
-      "summaryZh": ""
-    },
-    {
-      "title": "RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s",
-      "link": "https://www.ithome.com/1/044/304.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-18T12:07:54.000Z",
-      "summary": "加州大学伯克利分校推出FreeToken，RTX 4060可运行350亿参数大模型。",
-      "summaryZh": ""
-    },
-    {
-      "title": "小鹏、宇树、徐工都在用，火山引擎大模型开始深入实体业了",
-      "link": "https://zhidx.com/p/621789.html",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-18T07:26:09.000Z",
-      "summary": "火山引擎大模型应用于小鹏、宇树、徐工等实体企业，助力内容创作和生产效率提升。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AIVA ME7座舱完成首秀，豆包大模型首次实现车端侧部署",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOczlLSUdKMjE1ellkWDJLeGVYbUE3Vmw5Qi1vVk03dEVTUFExOFRNRVdPNTFrNkl6U2NDd3Vaa2RNUlliV051YnRiSGNibVJVS05sME56dFlqQmNnMUFzOVZ6ZHhsRjA4MV9ybkR2Qk5FOHJWV3hKeG9iWUdicEphV0dsZFhab3BQZzZtMQ?oc=5",
-      "source": "21财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-18T09:31:00.000Z",
-      "summary": "AIVA ME7座舱首秀，豆包大模型实现车端侧部署。",
-      "summaryZh": ""
-    },
-    {
-      "title": "投资人眼中的2027年：市场告别“AI狂热”，具身智能投资热潮或已结束",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xTWRSYm5xTlE1WEZQV0dpUTN1U3VYUTN1WVk0R0VYdFJJTTE3QnFRSE80dWxhdnBaNzR5eGdodmJTSk13UXVkVi1zRWwwdjJG?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-18T11:14:55.000Z",
-      "summary": ""
-    },
-    {
-      "title": "AI机器人加速进厂，机构预计2030年市场份额超3000亿",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FM3RubGZKbnZfX2dfWU9sa1FtdVF2d000QTFMd3hfQ0dfRW1ySHFOYzBybDhFTkZwdlBOU3loclRqLTZGWWxZbDBuS3VhS1lkdGRB?oc=5",
+      "title": "壹评级：量产排产与模型升级双重催化，机器人设备与灵巧手受益",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83bk1wb2FvUXZ2c3VMbVZTZVdtbkJvN0hpM016WTZaWTI1WUR3TWdXV3ZWZFhob3JoWGZ6X0pxRVJKU2NHTnR1NmlZWjR2Y3lBdUFB?oc=5",
       "source": "第一财经",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-18T10:07:16.000Z",
-      "summary": "AI机器人进厂加速，2030年市场份额预计超3000亿。",
+      "pubDate": "2026-12-18T01:35:25.000Z",
+      "summary": "机器人设备与灵巧手因量产排产与模型升级受益，产业链进入实质验证期。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Anthropic探讨未来是否应赋予AI聊天机器人“人类”权利",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oZEJFVEdERmFKVklvbllXLVpvWGxfUS1qaGloMnFTaXFmRkhrQ3pOdWxPOEdqZHQtb3NDc09SektremxVWkhicjQ3bmwwNGpFVWRkcDhRTVg?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-18T07:59:04.000Z",
+      "summary": "Anthropic探讨为AI聊天机器人赋予“人类”权利的假设情景。",
+      "summaryZh": ""
+    },
+    {
+      "title": "聊天机器人会抢走我们依恋别人的能力？",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wdlAybVBXaDhkTDI3NU51dWFKZUZLZ3ZfbzMtS3VpWlc0Q0NKZ3dfSTk4a1BmajNLUW5BTlc4RF9fZWpmYXozMmVyNE8tMW40MVNz?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-18T01:46:16.000Z",
+      "summary": "研究指出，聊天机器人可能影响人们依恋真实人际关系的能力。",
       "summaryZh": ""
     },
     {
@@ -112,13 +72,13 @@
       "summary": ""
     },
     {
-      "title": "人民日报评论：国产算力 撑起中国AI下一程",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51X1U2VU5faUhKSnR5WHFJRXNHNVBXbDNKSkRaa2ZYTVlqaHRVSW9pcFBDSDVuX2tNSzVaZl95TU9HS2ZmREowVQ?oc=5",
-      "source": "财联社",
+      "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
+      "link": "https://www.ithome.com/1/044/347.htm",
+      "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-18T00:14:01.000Z",
-      "summary": "MiniMax发布M4模型，国产算力提升中国AI竞争力。",
+      "pubDate": "2026-12-18T22:54:36.000Z",
+      "summary": "OpenAI 内部AI在科研中自主决策，关键操作未告知人类。",
       "summaryZh": ""
     },
     {
@@ -142,33 +102,127 @@
       "summaryZh": ""
     },
     {
-      "title": "让数据“活”起来，AI规模化落地呼唤设施底座",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oVUF0NlRuOHB2R3c1S0ltdTRNdFlwVkZvM0NVd0trblFrNWwtNkF4empteWZ4ZmEyN3lWTW5HWC1YamZ3d0tVa2M4VTdjOTFGS0l5b0YwQUhFYVJvUjd2ckVSbHVfb2NY?oc=5",
-      "source": "中国新闻网",
+      "title": "为电力AI落地打造“赛马场”——“国家人工智能应用中试基地观察”系列报道之三",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16NHBYNVZHWE5TQ0hXb3pnWElVVzRVX3pMYWt3REdDWnVpMjdNa2kyX1ZySHBvU1ZQZHBDVHh5OWQ3aHlqMVdUOGxhMmppblVscVM5UmhyeEs1Z0l0MEJ6ZkU5QnRUclh0WTFid0JtSzk?oc=5",
+      "source": "科技日报",
       "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-18T12:18:28.000Z",
-      "summary": "AI规模化落地需数据基础设施升级。",
+      "category": "ai",
+      "pubDate": "2026-12-18T09:57:16.000Z",
+      "summary": "电力AI中试基地搭建桥梁，推动科研成果与实际应用对接。",
       "summaryZh": ""
     },
     {
-      "title": "当所有人都在做 AI 助手，他做了一只会飞的宠物",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KVml1OHctSWE1WHhUM2k5ek9wUE95MnZkMG9lMGJkRHplWjlCWk5URWRpRDhuQUhyc0J3aThYemplLUxfTU5FSkFvZU0?oc=5",
-      "source": "极客公园",
-      "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-18T06:35:39.000Z",
-      "summary": "Ulupia创始人张宇诺研发了一款名为Orbi的飞行宠物机器人。",
-      "summaryZh": ""
-    },
-    {
-      "title": "科创长三角 | 对话大咖机器人CTO徐文强：机器人如何从卖硬件走向卖服务？",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tZ2lPVjNFLXQ4RlRxWW96SnUwRTE1ZUFxTC1NMTJ6UEtFRXpNclJJWFY1VGNrWWY1cXZ0bXY0S1VHX3c0WDVpbGxLZEFub0hvWFR5ejNqNFdvMXhOYzRWcXJn?oc=5",
-      "source": "中国经营网",
+      "title": "九部门发文，人形机器人产业有了“标准路线图”，专家解读",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wd19hUDVrUjVjR0xUWmsxeVR4ZzJnOVZPSHpISnRwVHpzS203WVVZeWtybEx4S3dMLXV3VnNJTEsxT2hKdEFfeXdGYkVZMmVvd0M1eVZyeVp5enppYXJfWFNB?oc=5",
+      "source": "新京报",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-18T01:14:00.000Z",
+      "pubDate": "2026-12-18T15:37:00.000Z",
+      "summary": "九部门联合发布人形机器人产业标准体系建设指南，明确2028年完成至少100项关键标准制定。",
+      "summaryZh": ""
+    },
+    {
+      "title": "“Claude猜想”，暴露AI制药的软肋",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BTlJlSG9aUVpQbUFLQ3FLY1UtY0h3TGZGTjhSZXdsYVloWUhEWVc3enZiZ2F4LUZuZ01hbVdfakNXdXUyM3h5RFJZN0hIcklC?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-18T12:25:13.000Z",
       "summary": ""
+    },
+    {
+      "title": "当AI读懂业务对话：企业工作流智能体如何走进业务现场",
+      "link": "https://zhidx.com/p/621467.html",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-18T08:18:52.000Z",
+      "summary": "企业工作流智能体通过理解业务对话，助力企业提升数据分析和决策效率。",
+      "summaryZh": ""
+    },
+    {
+      "title": "云天励飞牵手海光信息 联合攻坚国产大模型推理算力方案",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLZE9xMmNsaFNPb0E0QkZhWWRRWEFYSmVYQUFDdURiYm5WRGRCd1Q5c1NJVTNILXRtR29nRzlzaWs0ZDRNZmd5dUhMV0t3OHlGbUlBT3JGeW42aVFKN1l0cFpWTDBXUQ?oc=5",
+      "source": "每日经济新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-18T03:43:00.000Z",
+      "summary": "云天励飞与海光信息合作，共同研发国产大模型推理算力方案。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI Agent Teams Event, Jan 20 in SF",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZGdmckwwb2pjODJmeHdfWV8yNEYxa2dtZ0VIN1l3bHpGTmRycDVwU2hSb2hUeEFBc0VvMGVZRDBKeUVsaV9UWF9mNnRnT0dFQThvallRZnNua0FmR0RtVA?oc=5",
+      "source": "VentureBeat",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-18T21:45:10.000Z",
+      "summary": "AI Agent Teams活动将于1月20日在旧金山举行。",
+      "summaryZh": "",
+      "titleZh": "AI 代理团队活动，1 月 20 日在旧金山举行"
+    },
+    {
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-18T17:59:32.000Z",
+      "summary": "欧洲将于2027年开始使用模仿海豚交流的无人机群巡逻海底电缆，同时监视潜艇和海军水雷。",
+      "summaryZh": "",
+      "titleZh": "无人机群像海豚一样说话，在狩猎潜艇时隐藏军事通讯"
+    },
+    {
+      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+      "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-18T20:44:04.000Z",
+      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant…",
+      "titleZh": "波士顿动力公司的目标是在 Atlas 试点之后将速度提高 2 倍"
+    },
+    {
+      "title": "Hai Robotics marks 10 years in warehouse automation",
+      "link": "https://roboticsandautomationnews.com/2026/12/18/hai-robotics-marks-10-years-in-warehouse-automation/108966/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-18T21:32:52.000Z",
+      "summary": "海机器人公司成立10年，专注于仓库自动化，已完成2000多个项目。",
+      "summaryZh": "",
+      "titleZh": "Hai Robotics 庆祝仓库自动化十周年"
+    },
+    {
+      "title": "Symbotic releases next-generation storage automation",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLXYyVTFBY0trSlcwZk5BMWVaSVk2dEFuMndobnA1ckVUb1VLWFdKMklsdTd1N3JRM0dfMWFxb1lLZXcwUVRNY3JoNDBXX0RvZ19KQVVmLVRLUmFCbk1HT19qYWY5UlE5SWVVRjBfeWdqeUtxV1VncDRHak5hbHRjcUdjTDk5RXhQNUF2Yw?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-18T01:49:46.000Z",
+      "summary": "",
+      "titleZh": "Symbotic 发布下一代存储自动化"
+    },
+    {
+      "title": "Grip Robotics raises $3 million to develop robotic waste sorting systems",
+      "link": "https://roboticsandautomationnews.com/2026/12/18/grip-robotics-raises-3-million-to-develop-robotic-waste-sorting-systems/108965/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-18T21:31:53.000Z",
+      "summary": "Grip Robotics获300万美元投资开发机器人垃圾分类系统。",
+      "summaryZh": "",
+      "titleZh": "Grip Robotics 融资 300 万美元用于开发机器人垃圾分类系统"
+    },
+    {
+      "title": "Where should a robot keep its eyes? A smarter way to place LiDAR sensors",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zMEFLN2ZwaHFJcDVwLVRsTGxGU0J0UGhXNHA1blNtQnlYWXRvUjU0Zjd2RnJKTXhTMG5SR2NFTDY4YmpLdjJqamE3V0JJVmdTamRxRWw0RFlvLXE5d3VVaGRjcHgtSERLeFJfTzMwTFZuUVVVXzlkSEl1WXRHdw?oc=5",
+      "source": "Tech Xplore",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-18T16:20:08.000Z",
+      "summary": "",
+      "titleZh": "机器人的眼睛应该放在哪里？放置 LiDAR 传感器的更智能方式"
     }
   ]
 }
