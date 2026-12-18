@@ -1,17 +1,7 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T01:48:37.219Z",
+  "generatedAt": "2026-12-18T05:29:59.525Z",
   "items": [
-    {
-      "title": "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南",
-      "link": "https://www.ithome.com/1/043/827.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-18T01:19:52.000Z",
-      "summary": "工信部等九部门发布《国家人形机器人产业标准体系建设指南（2026版）》，旨在2028年前建立全面标准体系。",
-      "summaryZh": ""
-    },
     {
       "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
       "link": "https://www.qbitai.com/2026/12/517805.html",
@@ -19,17 +9,47 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-17T10:54:26.000Z",
-      "summary": "DeepSeek开源昇腾代码，国产大模型优化国产芯片技术合作进展。",
+      "summary": "DeepSeek开源昇腾推理代码，国产大模型助力优化国产芯片。",
       "summaryZh": ""
     },
     {
-      "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
-      "link": "https://www.ithome.com/1/043/801.htm",
+      "title": "ChatGPT 智能体 Dots 登陆苹果 Apple Watch",
+      "link": "https://www.ithome.com/1/043/973.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-17T23:24:32.000Z",
-      "summary": "谷歌与英伟达、苹果、英特尔合作，提升本地AI模型运行速度1.6倍。",
+      "pubDate": "2026-12-18T04:11:31.000Z",
+      "summary": "OpenAI ChatGPT 智能体 Dots 推出 Apple Watch 应用，支持语音聊天和原生应用集成。",
+      "summaryZh": ""
+    },
+    {
+      "title": "地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场",
+      "link": "https://www.ithome.com/1/043/934.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-18T03:36:27.000Z",
+      "summary": "地平线发布征程7P智驾芯片，2027年推向市场，迈向L4级自动驾驶。",
+      "summaryZh": ""
+    },
+    {
+      "title": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB6VVcxZ0JkQ05hcGU5R2dxRll2eFpXSVN2RlA1WTB3YXo5bFNkQ3ZveE93eEZqWEN0WFhWc2wwb3JVbVM1M3k3Yw?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-17T23:55:00.000Z",
+      "summary": "2028年前将建成系统科学的人形机器人产业标准体系。",
+      "summaryZh": ""
+    },
+    {
+      "title": "大模型公司加速算力革新 全面启动核心计算机系统改造升级",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0Wi1OcWVRTHVseGFESHJlaTgtUlFETGljcjRMMHJLb2t4LVpSUkJ2ZjJpS05WcnJYeWpKbkRvOFFCNXlTNmJPWS1HYkRyTEtJZDk4?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-17T10:31:00.000Z",
+      "summary": "大模型公司启动核心计算机系统改造升级，以提升算力效率。",
       "summaryZh": ""
     },
     {
@@ -39,7 +59,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-17T10:00:11.000Z",
-      "summary": "威云创达推出空间感知智能体，探索物理AI落地新路径。",
+      "summary": "威云创达探索空间智能与算力协同，推动物理AI落地。",
+      "summaryZh": ""
+    },
+    {
+      "title": "钛晨报十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
+      "link": "https://www.tmtpost.com/8245032.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-17T23:20:00.000Z",
+      "summary": "十三部门推动核技术赋能实体经济，马斯克否认SpaceX与博通合作，海南自贸港新增20国免签。",
       "summaryZh": ""
     },
     {
@@ -49,18 +79,139 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-17T06:02:14.000Z",
-      "summary": "国产AI智能体主机灵创Mini Pro发布，售价59999元，本地运行3000亿参数模型。",
+      "summary": "国产AI智能体主机发布，售价59999元，本地运行3000亿参数模型。",
       "summaryZh": ""
     },
     {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch",
+      "title": "[ 从华尔街到陆家嘴 投资秘籍 OpenAI首款消费级AI硬件传闻发酵 巨头抢滩AI入口 消费电子新周期将至？",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wSTlDckU3VlNxTDMzMXpNWmdpNGtLZ0lEazJFck9iYXQyR2Zsd0xPalNPUllxQlNsVHlKNkVGX21kMWFHLTZRTUg0S0VxeWRoTVB6RE5NSnY?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-17T14:44:46.000Z",
+      "summary": "OpenAI首款消费级AI硬件传闻发酵，巨头抢滩AI入口，消费电子新周期将至。",
+      "summaryZh": ""
+    },
+    {
+      "title": "上海：加速推动多模态智能体与AI手机、服务器、消费级机器人、AI眼镜等智能终端深度融合应用",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LWFppN3Vfd2NYWjlmS3lrczlVTGdEcU1ZZXRUXzkzZnBRNjhJc1ZmSklBYUE1RjVtVnlsbGJVYk1rMFRuM1dCQWlCeG5WeWVhOWtr?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-17T06:18:17.000Z",
+      "summary": "上海加速多模态智能体与AI终端深度融合应用，培育新型消费终端产品。",
+      "summaryZh": ""
+    },
+    {
+      "title": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85aGdzcFdxbUFGU2w0N1hGOGpJel9sS0R6WmRSdUZfLUJCanc0bVR5UW1zVktSWkxLNjJteXpWYWlwNnNrUjdHYg?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-17T06:49:53.000Z",
+      "summary": "OpenAI首款AI硬件明年出货量预计达700万台，或成IPO关键卖点。",
+      "summaryZh": ""
+    },
+    {
+      "title": "豆包座舱双擎版实现车端大模型落地：车载AI竞速，多家车企押注AI原生座舱",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tcjhZOWNpOGc5ODhhX0JaTGNzS1JVU01mclZaNWNoTkNtN3owa3BYZW9vTzcyWlRrVkxLODZHYnF4Wm1PQm1RMkNCUGhqbHlXTnhPSmNPSWJnbE1fUldMc3lRN1Bldw?oc=5",
+      "source": "每日经济新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-17T07:44:00.000Z",
+      "summary": "豆包座舱双擎版实现车端大模型落地，多家车企押注AI原生座舱。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI’s $1 trillion IPO hinges on ChatGPT ads that are still evolving",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjlMellMZFVzajY1bmRNWExFaVdYNzU5dFZqRW15MGRqZUxKdlpWTUFLNTBCZUJXTDBmU0dOcU5wdDVIeDBhUExrX3FtZlc3S0F5OTFCRUJnbm9BdHp0ZjhaTnFrMlUtLUlJM0pIV3JwckJwbW1aSmJScy16cHNWUXlPaWFubGtJanNFZUU2MTlTcDRLN1B2QzNYX0tmTzYtRXc?oc=5",
+      "source": "eMarketer",
       "lang": "en",
       "category": "ai",
-      "pubDate": "2026-12-17T18:00:08.000Z",
-      "summary": "Claude语音助手新增任务触发和邮件撰写功能。",
+      "pubDate": "2026-12-17T21:07:19.000Z",
+      "summary": "OpenAI计划中的1000亿美元IPO取决于仍在发展的ChatGPT广告。",
+      "summaryZh": "",
+      "titleZh": "OpenAI 的 1 万亿美元 IPO 取决于仍在不断发展的 ChatGPT 广告"
+    },
+    {
+      "title": "上街扫地的机器人，来了个大玩家！",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLSEJaYVNXX3VWbmVraGpGZTA2dDBpYVJRUXEwdms1TTBXUjhJMkwwREZzMjBObktUbHB3cGphZ05Eal9HWkJnNg?oc=5",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-17T09:38:37.000Z",
+      "summary": "福龙马与华为云联合推出新一代智能环卫机器人SD22，面向城市环卫场景。",
       "summaryZh": ""
+    },
+    {
+      "title": "摩根士丹利：AI融资热潮2027年或见顶",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGNmRzQzJxc2s3V3pHNFhDRXJXMG9nbW1iNE84YXZaQUhaQW9DQVU4R1N6X0wtYVZXeGQ0bkZHWi1jMFZYU3R1RTdhUVk1R1RDSF9WWHlzYkxjLWM?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-17T07:41:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "机器人关节无刷电机驱动方案：连续运行温升高怎么办？其利天下解析",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMOHNZQVBlX21iTmhLZU11amlsWHNmY19FZWZUc1h4cUFIc0lRRU5MMjJnb3NZcVNoMTBrdGExVHdwN1RNRDlKVGFyNzJ0M1h2SHNKQW5KQQ?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-17T05:53:40.000Z",
+      "summary": "机器人关节无刷电机驱动方案探讨温升问题及解决方案。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Locus Robotics Raises $40M as Warehouse Logistics is Primed for Growth",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUkVKNFg5X3R3VUFqVlNVRkFKa3UyZHFEZ0Y1TmJoUkZyWjU2eWhqOG16MUpaaWFVc1J6QUFHTWR6T1U5cGZCZTVpenJCTFRsR2Q5SVhteDJMRU94UWJyOUVaNEg0MU42ZkZxWDk4ZWlhLVhPSUhZcFd1cEFkcFpicXZsV3NWdXMwRzJDcEpvcDdfRUFTcnZFUTk3VGlBNXU2c1Vj?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-17T08:39:45.000Z",
+      "summary": "",
+      "titleZh": "Locus Robotics 融资 4000 万美元，仓储物流业已做好增长准备"
+    },
+    {
+      "title": "VIDEO: inVia Robotics – From Warehouse Simulation to Optimization",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdXBxbUZ3TW1SQjJvWVdrOVl3ZzNSbTI2cXRnUmNKd1BjQ2Jxbm9lYkRwRWg3MS1laGdDUVZOeS1PWTg4SE56bVBZNE1HOTNHMEdnZXJ3LUJFekF5cWVpandhOTZlQlVTWFc1VzhsZUNCM2pGM0ZuaUV0dnV1Mi00Q1lFSGhDYnZZaEl2TlRFemtlZlR3cnNGS3Fn?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-17T15:31:52.000Z",
+      "summary": "",
+      "titleZh": "视频：inVia Robotics – 从仓库模拟到优化"
+    },
+    {
+      "title": "科创长三角 | 对话大咖机器人CTO徐文强：机器人如何从卖硬件走向卖服务？",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tZ2lPVjNFLXQ4RlRxWW96SnUwRTE1ZUFxTC1NMTJ6UEtFRXpNclJJWFY1VGNrWWY1cXZ0bXY0S1VHX3c0WDVpbGxLZEFub0hvWFR5ejNqNFdvMXhOYzRWcXJn?oc=5",
+      "source": "中国经营网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-18T01:14:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Pneura develops soft robotic arm for automatic home EV charging",
+      "link": "https://roboticsandautomationnews.com/2026/12/17/pneura-develops-soft-robotic-arm-for-automatic-home-ev-charging/108888/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-17T22:37:51.000Z",
+      "summary": "Pneura研发可自动连接和断开充电插头的软体机器人手臂，用于家用电动汽车充电。",
+      "summaryZh": "",
+      "titleZh": "Pneura 开发用于自动家用电动汽车充电的软机械臂"
+    },
+    {
+      "title": "Hear That? A Q&A On Acoustic Simulation, Robotics And Voice AI",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR25vdWQ1eHYyYXdXbUhWT3NhdEU0RTc0NEdNWXpmWktILUlwOEJEemJfMEk5Rk1pNVRKUWUxamxIdG9TczdFZ3BmZUJxUjUzSmJLdW1UaHZIak5sTVBWSHVRb1huWTFYM2VnY0VsUXJKbURsSUR4LVM5QjgtcEV3eEtYZHIyY0d2WkRBZjAzVlN1X3RtTnRIR1EwSXVISzFrbS03NFlqU2U2MUE?oc=5",
+      "source": "Automation World",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-18T01:30:15.000Z",
+      "summary": "工业机器人通过声学模拟和语音AI获得听觉能力，提升工作效率。",
+      "summaryZh": "",
+      "titleZh": "听到了吗？关于声学模拟、机器人和语音人工智能的问答"
     }
   ]
 }
