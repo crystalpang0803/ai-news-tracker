@@ -1,7 +1,17 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T21:10:24.301Z",
+  "generatedAt": "2026-12-19T22:31:27.326Z",
   "items": [
+    {
+      "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
+      "link": "https://www.ithome.com/1/044/589.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-19T11:01:00.000Z",
+      "summary": "OpenAI GPT-6.3 Astra 在 Vending-Bench 3 测试中估值远超 Claude Fable 5.2，领跑榜单。",
+      "summaryZh": ""
+    },
     {
       "title": "人形机器人跑一场马拉松，能改进技术上千项",
       "link": "https://www.tmtpost.com/8246636.html",
@@ -13,23 +23,13 @@
       "summaryZh": ""
     },
     {
-      "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
-      "link": "https://www.ithome.com/1/044/595.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-19T12:04:19.000Z",
-      "summary": "北京人形发布天轶3.0机器人，平均无故障工作时间超千小时。",
-      "summaryZh": ""
-    },
-    {
       "title": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3.1 Pro",
       "link": "https://zhidx.com/p/622039.html",
       "source": "智东西",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-19T01:20:51.000Z",
-      "summary": "Meta发布新模型Muse Glimmer 1.5，单显卡可运行，编程能力超越Kimi K3.1 Pro。",
+      "summary": "Meta开源新模型Muse Glimmer 1.5，单张显卡可运行，编程能力超越Kimi K3.1 Pro。",
       "summaryZh": ""
     },
     {
@@ -40,16 +40,6 @@
       "category": "ai",
       "pubDate": "2026-12-19T09:20:11.000Z",
       "summary": "具身智能领域面临大模型冲击，专用大脑地位受威胁。",
-      "summaryZh": ""
-    },
-    {
-      "title": "谷歌发布新模型Gemini Helium，主打高性能和低成本",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xT21qdUQwX1lzNlljR2xwSGhzdWdydklEbWxRYm5jdnZaQ2lacVA4VkxVQlFBWkZaUjNRa1VYVVRnM1d0NzhXNUJaTVlDVGYtN3I4?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-19T00:05:29.000Z",
-      "summary": "谷歌发布新模型Gemini Helium，性能提升40%，成本降低17%。",
       "summaryZh": ""
     },
     {
@@ -72,42 +62,13 @@
       "summary": ""
     },
     {
-      "title": "泳池机器人赛道升温：中国生产厂家如何用\"水下技术\"切走全球蛋糕",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fMGNPNXBmSklTNExXNk5PNWM1SkdiNnBXZnIyYTlBbGZvQnhCMFlMZHNvYk14ZEt6NG1RWHJMbF82SE0xWTRVa1Vkbks0Zw?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-19T01:41:49.000Z",
-      "summary": ""
-    },
-    {
-      "title": "直川ZCT-IOTM无线倾角传感器落地派能科技锂电池仓库",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sd0RmM3BHMmJSWE1jR0JTa25Ra08tN1Jqc2R3bE4tT29aNkNfWU9fWFlGNXNXX2JhRVdEdUlTTWtXaV9wcWg3a1hnU2VHc3NNcUFad0t3NA?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-19T03:24:50.000Z",
-      "summary": "直川无线倾角传感器应用于派能科技锂电池仓库。",
-      "summaryZh": ""
-    },
-    {
-      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "link": "https://www.qbitai.com/2026/12/518009.html",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-19T15:56:44.000Z",
-      "summary": "GPT-6.3 Astra通过汽车异响录音识别故障，可辅助汽修诊断。",
-      "summaryZh": ""
-    },
-    {
       "title": "通用大模型会通吃具身智能吗？国家队说没那么焦虑",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DX1duLXg2aldZSS1zYkRRY2lPSWl5ZDExQXN2elFnNzlCaEIyMjhJeGFCOW5SQ0lkWEFYcjlubFJXbXliZzdnNQ?oc=5",
       "source": "智东西",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-19T09:30:08.000Z",
-      "summary": "国家队认为通用大模型并非能完全取代具身智能。",
+      "summary": "国家队认为通用大模型并非能完全覆盖具身智能领域。",
       "summaryZh": ""
     },
     {
@@ -117,8 +78,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-19T12:56:55.000Z",
-      "summary": "中国外交部表示将全力支持世界人工智能合作组织发展。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "王毅出席世界人工智能合作组织理事会全体会议",
@@ -131,13 +91,13 @@
       "summaryZh": ""
     },
     {
-      "title": "浙江省人工智能学院发布前线部署工程师三级人才能力标准",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2TTFVRlhNY1o5cm1FVEFtd2dSdU1VajhhOW8xTDRHbUp5eElRVnRBT2huaGhpa2t6SWg2dEE0U3AzQjhoMXhOalFZU3dGV0ZDb2U3ZV93?oc=5",
-      "source": "腾讯新闻",
+      "title": "王毅：促进人工智能技术和服务的可及性",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82ZFpObjJvTVdhYlk0c3U0VktfZVFHdE9xM3JIN3JDOFVEMmxYdFJXZmJkTVctV3ROaTdFekozV21aNUIwNTdGS2t5NEljVDFrbmY0?oc=5",
+      "source": "第一财经",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-19T11:34:27.000Z",
-      "summary": "浙江省人工智能学院发布前线部署工程师三级人才能力标准，推动AI应用落地。",
+      "pubDate": "2026-12-19T11:07:04.000Z",
+      "summary": "王毅强调促进人工智能技术和服务的可及性，助力成员国追赶智能浪潮。",
       "summaryZh": ""
     },
     {
@@ -161,16 +121,6 @@
       "summaryZh": ""
     },
     {
-      "title": "广西部署“人工智能+交通运输”重点任务 推进面向东盟合作",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaZHUzdEZzeFRtSVdmUVROOXNTOEdHYUpCb3V5RHhBUWQ3NzNVa2FFS3JxNDVTTGwzb0RDSm05U0ZHR0c5eFllbmY2NHgxT0RlNjg0MGRpazB2bEJRWFlZYzJKNy1wcndJVlNaV01GTFRQUQ?oc=5",
-      "source": "中国新闻网",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-19T09:33:54.000Z",
-      "summary": "广西部署“人工智能+交通运输”重点任务，推进与东盟合作。",
-      "summaryZh": ""
-    },
-    {
       "title": "两部门联手布局交通高质量数据集 推动AI场景规模化落地",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJX2I3NkZ3WEZHOGRldURQNTJxLTB2OER4Ti1EUXc5NG5zb3ZNVVlBVDc0OTdmYnBEUkphbW1uRS1MSmt0aFFHTzBvUEliSTc4TUZ4VzB4ak9GbjNMYTdTczVR?oc=5",
       "source": "中国经营网",
@@ -180,43 +130,33 @@
       "summary": ""
     },
     {
-      "title": "全新 ET5T 亮相蔚来 NIO Day 2026：升格中大型旅行轿车，采用 900V 架构、三激光雷达智驾",
-      "link": "https://www.ithome.com/1/044/598.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-19T12:34:47.000Z",
-      "summary": "蔚来ET5T亮相NIO Day 2026，升级为中大型旅行轿车，搭载900V架构和三激光雷达智驾。",
-      "summaryZh": ""
-    },
-    {
-      "title": "国产大模型训练加速向国产算力迁移，芯片供给与软件适配仍待突破",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wYWFjYjB4cFYxSk5LY0hnT2UxdWUzcHI4OFVuNjR2WjVHWUJleTRRUkx0dWVZZ1RfSGlPUWIwbm9QUlhmMS1XR1JWM3pZbmMtdXJ4ag?oc=5",
+      "title": "国产大模型告别蒸馏套利：数据接口收紧后转向数据、RL与算力硬竞争",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sVTZ0bnRWM1VDZ0VBME5xUmVjRmoxaTg3bjhzd3JTV1V0ZjZ0QVF4UXdJdWFVeUVNb2tCbHFEVkdkNU5oOUhpLTRDQWV1bnc3X2h3Vg?oc=5",
       "source": "虎嗅",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-19T05:49:04.000Z",
+      "pubDate": "2026-12-19T12:47:44.000Z",
       "summary": ""
     },
     {
-      "title": "九部门印发指南 人形机器人产业有了“标准路线图”",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UbkljN1lpcDB6ZXJDWE04SmREckJTM1pybFFaN2ZudGdQMWZaRF9hcmNXdkg2ckIwZlVUQWxBQmlxWG5ZODcyM1VEeHJHOUFmaVZxcEFvVzBYX2dldzFTYWY0dGwtc3VpR00tZlNsb0w3OW01Ukp1WA?oc=5",
-      "source": "央视网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-19T07:38:43.000Z",
-      "summary": "九部门发布人形机器人产业标准路线图指南。",
-      "summaryZh": ""
+      "title": "ChatGPT’s voice mode can now respond to live video.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanpLTXd3T2ljdnlrTXFleWwyT291ODJ3V2UwVnBDMlo1U1hGLW82eFV0STU3b1FKcHZaRmlSajR6N2hUbzhXNGd4WjRzdHJMa1V3Qi1LYWRBMG9jcDdhX3NwRmQweVpLLVlVZ0Y5bllGWl9SRDNmMXpaTFJ4dlZzVXdkYnROWjhydDBKQ1RMN3JTcWw5Z2o2SHlqRWFjbEI5TTkzVmREazV0dzNPbWc?oc=5",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-19T00:43:00.000Z",
+      "summary": "ChatGPT语音模式新增实时视频回应功能。",
+      "summaryZh": "",
+      "titleZh": "ChatGPT 的语音模式现在可以响应实时视频。"
     },
     {
-      "title": "六大板块覆盖从底层技术到场景应用全链条 人形机器人标准护航产业进化",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fdG5meE1mb0lZaEtBTkVxT245RFFsSXBadEFFTDRELU53OE9WT21TaG9wOGViZHdvclZHY3lvSW5KZ3Q1VjliMkF0b1kwUFpfWEx5UnVsQ3NEM3dSUVoxU1NIUk9IZVVjYVo5MDRkSQ?oc=5",
-      "source": "中国经济网",
+      "title": "智谱将2026年研发费用增速指引上调至100%-150%，继续加码大模型研发",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kMkE3TzhfTWJzanRLbUpvTVdCekMtNWh1aGJHQUlfRXdVSjhoa2YtcWNWUkZVbUxidjUtQ2N3NzN4VGtNQ2RUT1ZnLTVPckhTMm1XSg?oc=5",
+      "source": "虎嗅",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-19T01:54:00.000Z",
-      "summary": "《国家人形机器人产业标准体系建设指南》发布，旨在推动产业标准化和规模化发展。",
-      "summaryZh": ""
+      "category": "ai",
+      "pubDate": "2026-12-19T06:19:31.000Z",
+      "summary": ""
     },
     {
       "title": "Why North American robotics deployments stall between pilot and scale",
@@ -229,44 +169,37 @@
       "titleZh": "为什么北美机器人部署在试点和规模之间停滞不前"
     },
     {
-      "title": "老君山上架“小君陪爬”，国内文旅业加速自建AI员工",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjRTcm8tb19peWJGWnlqTlB4MnFqelFTXzRNNi1yd0RQMUdEU0VKQVNNRElYTzFPQzU4WkZKNTJkcXRuX0JIcTBhdUU4RjJXdk81SnkwT3dqSjhrcEZuY3VYUXBVWmZPZk5aUlFQaXh2ZDRSR0RtZVRwRGRBT2ROSzR1ZTlxYmNoMFFwYw?oc=5",
-      "source": "21财经",
-      "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-19T10:45:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "芜湖出台政策，支持机器人产业发展！",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Wak9fTUM0RWhlVC1mSEtlUEJTZXoyNU9rSVFxWFVKTUR5d09iaGtrSlg3bXk4MFFwR0FNRTFFbWdfY2tUMnIwdGYxbHZzYWp4SjdscEUyM0tyZWkwWUhXbVVPVDg?oc=5",
-      "source": "新京报",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-19T11:36:23.000Z",
-      "summary": "芜湖发布政策，支持机器人产业技术创新和产业链发展。",
-      "summaryZh": ""
-    },
-    {
-      "title": "OMRON LD250 Autonomous Mobile Robot",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UbFF6Zi1iZVVDbGlieGNXRHVaWGZRX1E3YVl3X2xpOWNmNmE4OVR0Q1hJR3dncGhlQlp1ekEtLWF2SHJWZG9rRTlOQlJ1d0ZhNUprc2syOVhBUFlOZ1RWZmNSQjFNcF9TWF8xUmMyeU9NS1F1Umc?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-19T15:12:58.000Z",
-      "summary": "",
-      "titleZh": "欧姆龙 LD250 自主移动机器人"
-    },
-    {
-      "title": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027",
-      "link": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/",
+      "title": "BCMPA identifies onshoring, automation and resilience as manufacturing priorities for 2027",
+      "link": "https://roboticsandautomationnews.com/2026/12/19/bcmpa-identifies-onshoring-automation-and-resilience-as-manufacturing-priorities-for-2027/109041/",
       "source": "Robotics & Automation News",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-19T18:52:00.000Z",
-      "summary": "Bessemer Venture Partners预测2027年物理AI和机器人三大趋势。",
+      "pubDate": "2026-12-19T21:03:05.000Z",
+      "summary": "BCMPA将本土化、自动化和韧性列为2027年制造业重点。",
       "summaryZh": "",
-      "titleZh": "Bessemer Venture Partners 确定了 2027 年三个物理人工智能和机器人趋势"
+      "titleZh": "BCMPA 将外包、自动化和弹性确定为 2027 年制造业的优先事项"
+    },
+    {
+      "title": "Coolshop to introduce pallet automation system with Geekplus and STL",
+      "link": "https://roboticsandautomationnews.com/2026/12/19/coolshop-to-introduce-pallet-automation-system-with-geekplus-and-stl/109018/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-19T17:36:29.000Z",
+      "summary": "Coolshop将引入Geekplus和STL开发的自动化托盘系统，实现高密度存储与订单拣选结合。",
+      "summaryZh": "",
+      "titleZh": "Coolshop 推出采用 Geekplus 和 STL 的托盘自动化系统"
+    },
+    {
+      "title": "Amazon Taps Zipline to Scale Drone Deliveries in 2027",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNm5jUzR5WmFWdFZxTzdMLVVSdGxkVm1wZjhqRklOdm5PMkhrNFBHZUVpcl82TU0yR3R0aVhFR0NGcXMtdjJmUXk2TjQ3dUhzWGFVazdHU1pIZ1poVzlGb053SzBINlBXWHRwczJSVHZNQlpNS1BwR3FHcllLRXcwRnVXek9NdE5yLU1NUS1NelFjQ0x5RmlaMktlREI?oc=5",
+      "source": "PYMNTS",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-19T01:17:16.000Z",
+      "summary": "亚马逊与Zipline合作，计划2027年扩大无人机配送服务。",
+      "summaryZh": "",
+      "titleZh": "亚马逊利用 Zipline 扩大 2027 年无人机交付规模"
     }
   ]
 }
