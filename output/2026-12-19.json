@@ -1,53 +1,25 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T05:20:41.989Z",
+  "generatedAt": "2026-12-19T09:37:16.269Z",
   "items": [
     {
-      "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
-      "link": "https://www.ithome.com/1/044/407.htm",
-      "source": "IT之家",
+      "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+      "link": "https://www.tmtpost.com/8246158.html",
+      "source": "钛媒体",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-19T03:16:05.000Z",
-      "summary": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，布局自动驾驶网约车市场。",
+      "category": "ai",
+      "pubDate": "2026-12-19T03:18:48.000Z",
+      "summary": "豆包座舱助手双擎版首搭AIVA ME7，实现端云双引擎协同，推动AI汽车具身智能落地。",
       "summaryZh": ""
     },
     {
-      "title": "文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场",
-      "link": "https://www.ithome.com/1/044/397.htm",
+      "title": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
+      "link": "https://www.ithome.com/1/044/525.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-19T02:22:27.000Z",
-      "summary": "文远知行量产右舵版Robotaxi，首批车辆将出口新加坡及中国香港。",
-      "summaryZh": ""
-    },
-    {
-      "title": "TCL：已上线超1万个AI Agent，2026年Token消耗量超过14万亿",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NLW9BOXJFejhLYTZHcVJ3a1diVUoxS3hhSzRsV3dkMTZXVWJ3dzJmRDNVQ2N5VEJzMi10Yk1rU3dhaGxEVWlEZ1MycmZzRHQycTFIdk5oRFVFYmpEdHc?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-18T10:07:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85d0kxMF9IcHplNGlEVVAzQ2NlZU9xZ241MVJNZlpmRDlFaXNfdWhSc1FpQl9SaG40NDNxOWJhT3Q4MHdKTFNWV1BQOG1Od05uRUppOS0yYWE?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-19T02:57:07.000Z",
-      "summary": ""
-    },
-    {
-      "title": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3.1 Pro",
-      "link": "https://zhidx.com/p/622039.html",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-19T01:20:51.000Z",
-      "summary": "Meta发布新模型Muse Glimmer 1.5，300亿参数，单显卡可运行，智能体编程胜过Kimi K3.1 Pro。",
+      "pubDate": "2026-12-19T08:23:02.000Z",
+      "summary": "众擎量产版人形机器人T800完成全球首例三周空翻。",
       "summaryZh": ""
     },
     {
@@ -62,6 +34,45 @@
       "titleZh": "OpenAI 向 ChatGPT 添加实时视频聊天"
     },
     {
+      "title": "机器人数据的下一道关：标准与流动",
+      "link": "https://www.tmtpost.com/8238446.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-19T01:20:00.000Z",
+      "summary": "机器人数据标准与流动成为行业挑战。",
+      "summaryZh": ""
+    },
+    {
+      "title": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
+      "link": "https://www.ithome.com/1/044/529.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-19T08:40:13.000Z",
+      "summary": "高通完成收购aiMotive，扩充Snapdragon Ride技术组合。",
+      "summaryZh": ""
+    },
+    {
+      "title": "人形机器人产业标准体系建设指南发布！2028年，至少制定100项关键标准",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ST0Q3S3Fwem5HYzZtdjVYYWNQV3FkZG0xd0pOaWZja2tsbHdKY05hUzdxeTJGUlZaVFlqcDh4VVV3Z0VBUktqdw?oc=5",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-18T10:06:11.000Z",
+      "summary": "2028年将制定至少100项人形机器人产业关键标准。",
+      "summaryZh": ""
+    },
+    {
+      "title": "特别呈现养老是人形机器人最大市场？",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81bVpPNUdPSDBsTzRudTNxa1I1RWZOdzVWYVVMaFo1dzNORUFXWU9uM08xcEVXMlR6YnZsemhwdUJJNlkzQ19pM0xFd0Y1QmZLY216dUFuVHlGNGVneDJJ?oc=5",
+      "source": "财新网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-19T08:00:00.000Z",
+      "summary": ""
+    },
+    {
       "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JZ2pJd0FiN1pKcmdUUjZnUDQ0SjdxeG9ORXUxNGRDX0lUWVEzSWE0ZC1qRUlVOEJFS1lmeElsZ2tXR2ZiZVZZYXVTS3l3X0NtaXdKRA?oc=5",
       "source": "量子位",
@@ -72,33 +83,61 @@
       "summaryZh": ""
     },
     {
-      "title": "AIVA ME7座舱完成首秀，豆包大模型首次实现车端侧部署",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOczlLSUdKMjE1ellkWDJLeGVYbUE3Vmw5Qi1vVk03dEVTUFExOFRNRVdPNTFrNkl6U2NDd3Vaa2RNUlliV051YnRiSGNibVJVS05sME56dFlqQmNnMUFzOVZ6ZHhsRjA4MV9ybkR2Qk5FOHJWV3hKeG9iWUdicEphV0dsZFhab3BQZzZtMQ?oc=5",
-      "source": "21财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-18T09:31:00.000Z",
-      "summary": "AIVA ME7座舱首秀，豆包大模型实现车端侧部署。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Anthropic探讨未来是否应赋予AI聊天机器人“人类”权利",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oZEJFVEdERmFKVklvbllXLVpvWGxfUS1qaGloMnFTaXFmRkhrQ3pOdWxPOEdqZHQtb3NDc09SektremxVWkhicjQ3bmwwNGpFVWRkcDhRTVg?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-18T07:59:04.000Z",
-      "summary": "Anthropic探讨AI聊天机器人是否应享有“人类”权利。",
-      "summaryZh": ""
-    },
-    {
-      "title": "国产芯片、大模型密集“上新”，国产化替代背景下芯片ETF哪个好？芯片ETF景顺(159560)标的指数聚焦芯片产业链，近3天获得连续资金净流入",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03WlFTYTNLZThCcE9QN1dHUzYyREJyNFh0ejdJZVZ2bGJXeXp6YmgwYjcyVE16NTJGaGVZUl9CU2J0eENVSWpSN3RTdWRXVHpYVWZQSzlPUTk?oc=5",
+      "title": "谷歌正式推出Gemini Helium",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwT2NTcnpiSmFfUk1PN3FNQThsUTVYbmdSWXhPRjYzaHJfOWtkWWFDUmVNZ3NkZG9EVFFxX3B3bWwxSUhCWnZyeVIzVnBtbTlzbUVGbGlEOWk?oc=5",
       "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-18T07:44:04.000Z",
-      "summary": "芯片ETF景顺(159560)聚焦芯片产业链，近3天连续资金净流入。",
+      "pubDate": "2026-12-18T23:21:32.000Z",
+      "summary": "谷歌推出端到端代码处理工具Gemini Helium。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Robinhood pushes agentic AI trading with new connections for Muse, Grok, and ChatGPT.",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcVE1RGpJdmp1VXNwMGFIbWE3VS1QWWJFOEZDQk9TVldaQmozQk1GZEc4dFRPMDFPT0I1NnVWWWRlaFhtQzFaejBZRlJhQm53Zm05ckRSbGFIbVFUejR3T0NDM1dYQklEUWt1ZE1SRFJraU9aN1g0MmVsQlNQQThrcmp2SlN2Rld4dk9DUG1tWm51aE5SLTZ2Mk5hSFhpQ0FSZF9rc3J3dHFHN2FpZHE1cFZWQ2QwMUNaTk5KS1gwRUo3QV9Vbi1zTnA3SHg5Ylk0SEFKX19PVk9nMXlDaEpnNkVn?oc=5",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-18T19:27:58.000Z",
+      "summary": "Robinhood推出Muse、Grok和ChatGPT的代理AI交易功能。",
+      "summaryZh": "",
+      "titleZh": "Robinhood 通过 Muse、Grok 和 ChatGPT 的新连接推动代理人工智能交易。"
+    },
+    {
+      "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al翻出几十年的旧账，接下来18个月会很难熬",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBydWRpNldyWmdRaXM5R0h0ZklfVzhoQ2o2SkZmWjdKeUtIWTBZb0JXd3VCUVY5X0JhR2w4bVhqQmJLQ0Q4Vm5ZTFUtUGZWUQ?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-18T17:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "OpenAI研究警告：AI Agent深度参与科研决策，人类监督与理解能力面临挑战",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRV1B5VW5lTWJxX05OajY1WkZhckZPc2kxXzgwaVJmcmNtWVpkSkd4b1R6azJWNnRnaU9aR1VQMzR3ZXRRM0NvdklXSzVHc1V3QkNQRw?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-19T07:06:41.000Z",
+      "summary": ""
+    },
+    {
+      "title": "OpenAI发布实时电脑智能体Skydive：速度达人类48倍，但最快模式成本每小时1200美元",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fc2dUcmx0dlNUeUZlQVJ4UmJzN3B6SnBIQzlZd2V1b1Bia3VQZ3VpM0RkYzBKV01kMTdSeDlvcnItZHpuMk1ZSTRyNzdRMUNiSHA4ZQ?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-19T05:00:29.000Z",
+      "summary": ""
+    },
+    {
+      "title": "世界人工智能合作组织进入实体化运行新阶段",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45NWdVc1RXYW1uQkxqVFA1cEk3dkltU0M4LUlEZGV5RjNVcVgtU1BqQVZXMVpncWFYbXFWUUpxWUQ2a3g3bDRpTG1xTGdUcDZBSE9GbmhodEc?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-19T09:15:58.000Z",
+      "summary": "世界人工智能合作组织进入实体化运行新阶段。",
       "summaryZh": ""
     },
     {
@@ -108,17 +147,17 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-18T10:07:16.000Z",
-      "summary": "2030年工业AI市场份额预计超3000亿，应用仍面临多难点。",
+      "summary": "2030年工业AI市场份额预计超3000亿，应用仍面临多难题。",
       "summaryZh": ""
     },
     {
-      "title": "德科立：拟发行可转债募资不超12亿元 用于AI算力及数据中心光连接高端产品项目",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83SXFsTk9UUHBvOHpuVTdFeHlxVU1NMzBXN3J6cDFRZGMxWnNtMHctUi1aX0k3dkFjTy1YOVhuaDJPTlRsY3pvR2ZtYUN1RHI4ZTR6Zg?oc=5",
-      "source": "第一财经",
+      "title": "AI能听懂宠物说话了？深兰科技落地跨物种智能体：从“情绪翻译”到产业落地，数据与标准仍是两道门槛",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tQ181VE9GZUlLTzc5WndXQkMzcDd6czZwUTl4N0JQT2xYUmZvV01fOFJ3emRVaFg3dGNycFNoVUJ0b1VkUmRfMGlBT3RhWmE1dnRtb2hQa3FFMjNiT2JkcEJURFh5Zw?oc=5",
+      "source": "每日经济新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-18T11:22:00.000Z",
-      "summary": "德科立计划发行可转债募资12亿元，用于AI算力与数据中心光连接高端产品项目。",
+      "pubDate": "2026-12-18T14:49:00.000Z",
+      "summary": "深兰科技推出跨物种AI平台，实现宠物情绪翻译，但数据与标准统一仍面临挑战。",
       "summaryZh": ""
     },
     {
@@ -128,67 +167,38 @@
       "lang": "en",
       "category": "ai",
       "pubDate": "2026-12-18T23:04:08.000Z",
-      "summary": "ChatGPT的Skydive语音控制现已支持Windows系统。",
+      "summary": "ChatGPT的Skydive语音控制现已登陆Windows系统。",
       "summaryZh": "",
       "titleZh": "ChatGPT 的 Skydive 语音控制现已登陆 Windows"
     },
     {
-      "title": "数字经济算力中心、词元工厂先后落地！北京打造新型智算应用集群",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDSVFQenVMNW45ay0zWVdKNUdCLVdCMFczM29POHZicVZsOHhhX3VVUVcwZF9KYWtWMjNaNldmRzB4NHhlWDlzNlRRaFhmUzZSOGQyQnB4eF9xcFZCYmJOVEdhVVZ1aVBFZU81cFZ3c2pJeVFkRms2ZnVCcGw5dDQ?oc=5",
-      "source": "央视网",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-18T13:14:18.000Z",
-      "summary": "北京数字经济算力中心、词元工厂投用，打造新型智算应用集群。",
-      "summaryZh": ""
-    },
-    {
-      "title": "宇泛智能广目安澜大模型完成备案，加速物理 AI 战略落地",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02T2VSYXRoaFd5NkxsbkZtSEZxQWg1UWZBWk43b0JHcnQxSnU0ZWpHV3ZoVWF1STRfdjJONE9LN0ZOT2dtMTVhU3ZUOEUzamRmOXRsT2VR?oc=5",
-      "source": "腾讯新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-18T06:13:18.000Z",
-      "summary": "宇泛智能“广目安澜”大模型完成备案，推动物理AI战略落地。",
-      "summaryZh": ""
-    },
-    {
-      "title": "为电力AI落地打造“赛马场”——“国家人工智能应用中试基地观察”系列报道之三",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16NHBYNVZHWE5TQ0hXb3pnWElVVzRVX3pMYWt3REdDWnVpMjdNa2kyX1ZySHBvU1ZQZHBDVHh5OWQ3aHlqMVdUOGxhMmppblVscVM5UmhyeEs1Z0l0MEJ6ZkU5QnRUclh0WTFid0JtSzk?oc=5",
-      "source": "科技日报",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-18T09:57:16.000Z",
-      "summary": "电力AI中试基地搭建桥梁，推动科研成果与实际应用对接。",
-      "summaryZh": ""
-    },
-    {
-      "title": "九部门发布人形机器人产业标准体系建设指南",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53ZndBYTJRZXJvSGRrQ09FUnQ5d0Z6djRHS2JURVFMekUxb0p1bnhfUW00cDB5NmpmTGh6T0N6UmkzT2lGaHB6c2FvVWg1VDJDc1diM28xRkUzSzRaZzR1U3BmNFBmX2VqOGFaV1pMbDFMZU9SWGJGNU5aaFdBQQ?oc=5",
-      "source": "新华网科技",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-18T08:34:50.000Z",
-      "summary": "九部门发布人形机器人产业标准体系建设指南，旨在推动产业高质量发展。",
-      "summaryZh": ""
-    },
-    {
-      "title": "灵颜科技杨孔华：情感交互是仿生机器人商业化路径之一",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xcEI4UFo0MzNJWlNQSWhjY1BWczh1dUFWeTN0WWxNamV4V1Q3ZElEOXFYMm1zWkdfcnFhZUZVSXhfVmpSSDVXT3V2ZktwR2ltMTZNYllPX2RUUWZnYVBaQ2d3?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-18T07:31:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "当所有人都在做 AI 助手，他做了一只会飞的宠物",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KVml1OHctSWE1WHhUM2k5ek9wUE95MnZkMG9lMGJkRHplWjlCWk5URWRpRDhuQUhyc0J3aThYemplLUxfTU5FSkFvZU0?oc=5",
-      "source": "极客公园",
+      "title": "让数据“活”起来，AI规模化落地呼唤设施底座",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oVUF0NlRuOHB2R3c1S0ltdTRNdFlwVkZvM0NVd0trblFrNWwtNkF4empteWZ4ZmEyN3lWTW5HWC1YamZ3d0tVa2M4VTdjOTFGS0l5b0YwQUhFYVJvUjd2ckVSbHVfb2NY?oc=5",
+      "source": "中国新闻网",
       "lang": "zh",
       "category": "application",
-      "pubDate": "2026-12-18T06:35:39.000Z",
-      "summary": "Ulupia创始人张宇诺研发了一款名为Orbi的飞行宠物机器人，其设计理念强调陪伴而非智能功能。",
+      "pubDate": "2026-12-18T12:18:28.000Z",
+      "summary": "AI规模化落地需数据基础设施升级。",
+      "summaryZh": ""
+    },
+    {
+      "title": "智元联合创始人熊彦当选开放原子人形机器人开源社区工委会主席",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RUEk4OE1nRzdvRUZwdUJvNXltbmdQTDMwOEJKNUttUFBRQS1RZUFtenlGb2g0X3lwUWdCMjZPc081ZTQtODh1bGliTElvWThfemNxY3FzU19kNnFZdml4N2Q4MUdTUVNfbWFjT2dqZ3Bnb0I4RVREOQ?oc=5",
+      "source": "央视网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-19T08:14:00.000Z",
+      "summary": "熊彦当选开放原子人形机器人开源社区工委会主席。",
+      "summaryZh": ""
+    },
+    {
+      "title": "从“能演”走向“能干”，九部门为人形机器人“立标”",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkV3ZlSXF5cDh4SFhoYWF5ZFdBTU4zV3ZwWWd6ODR5bTZSSzZ5NlNhOWtkaEl5WUYxTmtIQ21pRnB5XzdVa0ZreW93S2JGTFV3eEttRThxMGE5VjZMNWRrTA?oc=5",
+      "source": "光明网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-18T13:20:21.000Z",
+      "summary": "九部门发布《国家人形机器人产业标准体系建设指南》，推动产业规范化发展。",
       "summaryZh": ""
     },
     {
@@ -201,26 +211,6 @@
       "summary": "欧洲将于2027年开始使用模仿海豚交流的无人机群巡逻海底电缆，同时监视潜艇和海军水雷。",
       "summaryZh": "",
       "titleZh": "无人机群像海豚一样说话，在狩猎潜艇时隐藏军事通讯"
-    },
-    {
-      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-      "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-18T20:44:04.000Z",
-      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant…",
-      "titleZh": "波士顿动力公司的目标是在 Atlas 试点之后将速度提高 2 倍"
-    },
-    {
-      "title": "How lubrication-free motion plastics can benefit warehousing robotics",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYy00UlBDSDFWZGlFVzZ0TFJkM05JaldvbkIySHJLT1cyellDN3piM1F2VkFYdW9WYlhJaGlhTXhoclpRSlhIdkdDNEZuS3BMVzhvOXNJVGNOMlV6M1hfS0RhY09zZGtYRF9jQVV1WWt4VlNPOW1HSTVZaTJtM29ldGlBVUpycERMTUlWTkhyZ2kwLVMyNlRMSGY4LXhVdw?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-18T08:47:59.000Z",
-      "summary": "",
-      "titleZh": "免润滑运动塑料如何使仓储机器人受益"
     }
   ]
 }
