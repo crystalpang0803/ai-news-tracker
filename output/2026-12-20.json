@@ -1,17 +1,7 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T19:46:16.271Z",
+  "generatedAt": "2026-12-19T21:10:24.301Z",
   "items": [
-    {
-      "title": "OpenAI升级语音模型 ChatGPT向真人交流体验再进一步",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92Vjk2cnN1LW05ci0xUFo1Vno3T1hLV3dGVEd0MElRVC1yRjJsMlo1dmlMcWMwX0N4Qjl2NHZVVl9ZOTE4V3V4aw?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-18T20:23:32.000Z",
-      "summary": "OpenAI发布GPT-Live-1.2语音模型，ChatGPT视频交互体验升级。",
-      "summaryZh": ""
-    },
     {
       "title": "人形机器人跑一场马拉松，能改进技术上千项",
       "link": "https://www.tmtpost.com/8246636.html",
@@ -19,7 +9,17 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-19T07:55:38.000Z",
-      "summary": "人形机器人通过马拉松赛事改进技术上千项。",
+      "summary": "人形机器人通过马拉松赛事改进技术上千项，提升工厂应用可靠性。",
+      "summaryZh": ""
+    },
+    {
+      "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+      "link": "https://www.ithome.com/1/044/595.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-19T12:04:19.000Z",
+      "summary": "北京人形发布天轶3.0机器人，平均无故障工作时间超千小时。",
       "summaryZh": ""
     },
     {
@@ -29,17 +29,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-19T01:20:51.000Z",
-      "summary": "Meta发布300亿参数多模态模型Muse Glimmer 1.5，单显卡可运行，编程能力超越Kimi K3.1 Pro。",
-      "summaryZh": ""
-    },
-    {
-      "title": "TCL：三年AI应用创造综合效益超25亿元，已上线超1万个AI Agent",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PUUxUVDZtMDRVQV90SS1BUlZVS29vZmd2US1hMnp5VjB4TTJlbFoxYnFma2hDSk8yS1pLLU53TU5kQlZCaFRJa0V3LXNZZU0xdDZTVjRqTGk?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-19T08:59:51.000Z",
-      "summary": "TCL三年AI应用效益超25亿，上线超1万个AI Agent。",
+      "summary": "Meta发布新模型Muse Glimmer 1.5，单显卡可运行，编程能力超越Kimi K3.1 Pro。",
       "summaryZh": ""
     },
     {
@@ -49,7 +39,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-19T09:20:11.000Z",
-      "summary": "具身智能领域面临通用大模型的挑战，专用模型地位受威胁。",
+      "summary": "具身智能领域面临大模型冲击，专用大脑地位受威胁。",
       "summaryZh": ""
     },
     {
@@ -59,7 +49,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-19T00:05:29.000Z",
-      "summary": "谷歌发布新模型Gemini Helium，主打高性能和低成本，效率提升40%以上。",
+      "summary": "谷歌发布新模型Gemini Helium，性能提升40%，成本降低17%。",
       "summaryZh": ""
     },
     {
@@ -73,14 +63,13 @@
       "summaryZh": ""
     },
     {
-      "title": "语音AI迈向全双工时代！OpenAI推出GPT-Live-1.2，支持实时视频对话",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwR2thUW1BV2VvSG43YzhNX2t2ZjZtWl8zVHBvX1U4bUJ4dVBnNmFrUkhvM25ua2lfd040S0RoamlhMWRnV3hNWXlWNkkwVHlVZzJmbUl3?oc=5",
-      "source": "腾讯新闻",
+      "title": "机器人动起来的那部分成本，落在模拟芯片上",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QTU14SktlSEU1UVRzVGl0MllmM1NBVHJzOTBVU0paU1lsZ0RMd1RxWFcxWFVVR0dpeDk3em9pOUY3SHkxM1pKYWFlZHdsRERK?oc=5",
+      "source": "36氪",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-18T20:21:16.000Z",
-      "summary": "OpenAI推出GPT-Live-1.2，实现语音AI全双工视频对话功能。",
-      "summaryZh": ""
+      "category": "robotics",
+      "pubDate": "2026-12-19T06:03:31.000Z",
+      "summary": ""
     },
     {
       "title": "泳池机器人赛道升温：中国生产厂家如何用\"水下技术\"切走全球蛋糕",
@@ -108,7 +97,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-19T15:56:44.000Z",
-      "summary": "GPT-6.3 Astra通过分析汽车异响成功诊断故障。",
+      "summary": "GPT-6.3 Astra通过汽车异响录音识别故障，可辅助汽修诊断。",
       "summaryZh": ""
     },
     {
@@ -118,7 +107,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-19T09:30:08.000Z",
-      "summary": "国家队认为通用大模型并非能完全覆盖具身智能领域。",
+      "summary": "国家队认为通用大模型并非能完全取代具身智能。",
       "summaryZh": ""
     },
     {
@@ -132,13 +121,23 @@
       "summaryZh": ""
     },
     {
-      "title": "谷歌发布Gemini Helium：主打速度与效率的新一代AI大模型",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iQm5wclNFUFFJcEN6eFVPSWpyUlpqVFV2cEt3cmpXcWNLWEk0SGwtc2JNcGFwS0N4TTF2OFlCV0dWTW9NVHJPYVBOclR3Y2hmTEFRSndn?oc=5",
+      "title": "王毅出席世界人工智能合作组织理事会全体会议",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nMFdsTXZWbGNRZHZ4UkhHbklOMlBTcXdaS012YTcyU2pSRXMyak5xS3hycnZzeDZhVXdwekREczQ5bDh1MHQzdjVyWXREYlNZOTM4N3VXblo?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-19T11:12:27.000Z",
+      "summary": "王毅出席世界人工智能合作组织理事会全体会议并致辞。",
+      "summaryZh": ""
+    },
+    {
+      "title": "浙江省人工智能学院发布前线部署工程师三级人才能力标准",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2TTFVRlhNY1o5cm1FVEFtd2dSdU1VajhhOW8xTDRHbUp5eElRVnRBT2huaGhpa2t6SWg2dEE0U3AzQjhoMXhOalFZU3dGV0ZDb2U3ZV93?oc=5",
       "source": "腾讯新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-19T03:26:27.000Z",
-      "summary": "谷歌发布新一代AI大模型Gemini Helium，主打速度与效率，性能提升显著。",
+      "pubDate": "2026-12-19T11:34:27.000Z",
+      "summary": "浙江省人工智能学院发布前线部署工程师三级人才能力标准，推动AI应用落地。",
       "summaryZh": ""
     },
     {
@@ -158,7 +157,17 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-19T16:11:33.000Z",
-      "summary": "延边首个AI文旅短剧《老里克秘境之约》本月上线，预计吸引5000观众。",
+      "summary": "延边首个AI文旅短剧《老里克秘境之约》本月上线，预计吸引5000名游客。",
+      "summaryZh": ""
+    },
+    {
+      "title": "广西部署“人工智能+交通运输”重点任务 推进面向东盟合作",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaZHUzdEZzeFRtSVdmUVROOXNTOEdHYUpCb3V5RHhBUWQ3NzNVa2FFS3JxNDVTTGwzb0RDSm05U0ZHR0c5eFllbmY2NHgxT0RlNjg0MGRpazB2bEJRWFlZYzJKNy1wcndJVlNaV01GTFRQUQ?oc=5",
+      "source": "中国新闻网",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-19T09:33:54.000Z",
+      "summary": "广西部署“人工智能+交通运输”重点任务，推进与东盟合作。",
       "summaryZh": ""
     },
     {
@@ -181,14 +190,33 @@
       "summaryZh": ""
     },
     {
-      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-      "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-      "source": "The Robot Report",
-      "lang": "en",
+      "title": "国产大模型训练加速向国产算力迁移，芯片供给与软件适配仍待突破",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wYWFjYjB4cFYxSk5LY0hnT2UxdWUzcHI4OFVuNjR2WjVHWUJleTRRUkx0dWVZZ1RfSGlPUWIwbm9QUlhmMS1XR1JWM3pZbmMtdXJ4ag?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-19T05:49:04.000Z",
+      "summary": ""
+    },
+    {
+      "title": "九部门印发指南 人形机器人产业有了“标准路线图”",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UbkljN1lpcDB6ZXJDWE04SmREckJTM1pybFFaN2ZudGdQMWZaRF9hcmNXdkg2ckIwZlVUQWxBQmlxWG5ZODcyM1VEeHJHOUFmaVZxcEFvVzBYX2dldzFTYWY0dGwtc3VpR00tZlNsb0w3OW01Ukp1WA?oc=5",
+      "source": "央视网",
+      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-18T20:44:04.000Z",
-      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant…",
-      "titleZh": "波士顿动力公司的目标是在 Atlas 试点之后将速度提高 2 倍"
+      "pubDate": "2026-12-19T07:38:43.000Z",
+      "summary": "九部门发布人形机器人产业标准路线图指南。",
+      "summaryZh": ""
+    },
+    {
+      "title": "六大板块覆盖从底层技术到场景应用全链条 人形机器人标准护航产业进化",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fdG5meE1mb0lZaEtBTkVxT245RFFsSXBadEFFTDRELU53OE9WT21TaG9wOGViZHdvclZHY3lvSW5KZ3Q1VjliMkF0b1kwUFpfWEx5UnVsQ3NEM3dSUVoxU1NIUk9IZVVjYVo5MDRkSQ?oc=5",
+      "source": "中国经济网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-19T01:54:00.000Z",
+      "summary": "《国家人形机器人产业标准体系建设指南》发布，旨在推动产业标准化和规模化发展。",
+      "summaryZh": ""
     },
     {
       "title": "Why North American robotics deployments stall between pilot and scale",
@@ -207,28 +235,7 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-19T10:45:00.000Z",
-      "summary": "老君山景区引入AI员工提供导游、服务和经营管理。",
-      "summaryZh": ""
-    },
-    {
-      "title": "A股缩量震荡 机器人产业链全线活跃",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBobkJFUkQtN3ZhcmxDZ1ZUVjB3SFpSYUhWTTFvNG5qS28zUy03UkhHbkdYQkxnVUNrMndHWU5RV3hCcmZvZDZvM2tjSmM0dmFV?oc=5",
-      "source": "凤凰财经",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-18T23:55:15.000Z",
-      "summary": "机器人产业链全线活跃，相关板块指数创新高。",
-      "summaryZh": ""
-    },
-    {
-      "title": "5000名青少年参赛 世界机器人大赛重庆选拔赛开赛",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IbHpJcHY0WmtkVnZtN1U1Q2Vlai1hZ05YSEpPYVRqMlQ4SXJhMnVwaWlKWEQxSVZHNkFkVmhON0toWTUzUE5oSXIwaThkelZtdmNnWUNEQk9HRmZrMTZJOTUxdExHWWFf?oc=5",
-      "source": "央广网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-19T13:58:41.000Z",
-      "summary": "5000名青少年参加重庆世界机器人大赛选拔赛。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "芜湖出台政策，支持机器人产业发展！",
@@ -237,8 +244,29 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-19T11:36:23.000Z",
-      "summary": "芜湖发布智能机器人产业扶持政策，推动产业升级。",
+      "summary": "芜湖发布政策，支持机器人产业技术创新和产业链发展。",
       "summaryZh": ""
+    },
+    {
+      "title": "OMRON LD250 Autonomous Mobile Robot",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UbFF6Zi1iZVVDbGlieGNXRHVaWGZRX1E3YVl3X2xpOWNmNmE4OVR0Q1hJR3dncGhlQlp1ekEtLWF2SHJWZG9rRTlOQlJ1d0ZhNUprc2syOVhBUFlOZ1RWZmNSQjFNcF9TWF8xUmMyeU9NS1F1Umc?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-19T15:12:58.000Z",
+      "summary": "",
+      "titleZh": "欧姆龙 LD250 自主移动机器人"
+    },
+    {
+      "title": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027",
+      "link": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-19T18:52:00.000Z",
+      "summary": "Bessemer Venture Partners预测2027年物理AI和机器人三大趋势。",
+      "summaryZh": "",
+      "titleZh": "Bessemer Venture Partners 确定了 2027 年三个物理人工智能和机器人趋势"
     }
   ]
 }
