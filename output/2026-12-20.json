@@ -1,7 +1,17 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T23:56:05.233Z",
+  "generatedAt": "2026-12-20T01:27:33.680Z",
   "items": [
+    {
+      "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
+      "link": "https://www.ithome.com/1/044/645.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-19T23:28:25.000Z",
+      "summary": "Anthropic限制Claude协助研究AI大模型训练，旨在防止友商开发安全措施不足的竞品。",
+      "summaryZh": ""
+    },
     {
       "title": "人形机器人跑一场马拉松，能改进技术上千项",
       "link": "https://www.tmtpost.com/8246636.html",
@@ -13,23 +23,13 @@
       "summaryZh": ""
     },
     {
-      "title": "30B！Meta开源新模型：一张显卡就能跑，智能体编程打赢Kimi K3.1 Pro",
-      "link": "https://zhidx.com/p/622039.html",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-19T01:20:51.000Z",
-      "summary": "Meta开源新模型Muse Glimmer 1.5，单显卡可运行，性能超越Kimi K3.1 Pro。",
-      "summaryZh": ""
-    },
-    {
       "title": "TCL：三年AI应用创造综合效益超25亿元，已上线超1万个AI Agent",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PUUxUVDZtMDRVQV90SS1BUlZVS29vZmd2US1hMnp5VjB4TTJlbFoxYnFma2hDSk8yS1pLLU53TU5kQlZCaFRJa0V3LXNZZU0xdDZTVjRqTGk?oc=5",
       "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-19T08:59:51.000Z",
-      "summary": "TCL三年AI应用效益超25亿，上线超1万个AI Agent。",
+      "summary": "TCL三年AI应用创造超25亿元效益，上线超1万个AI Agent。",
       "summaryZh": ""
     },
     {
@@ -50,16 +50,6 @@
       "category": "ai",
       "pubDate": "2026-12-19T09:20:11.000Z",
       "summary": "具身智能领域面临大模型冲击，专用大脑地位受威胁。",
-      "summaryZh": ""
-    },
-    {
-      "title": "谷歌发布新模型Gemini Helium，主打高性能和低成本",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xT21qdUQwX1lzNlljR2xwSGhzdWdydklEbWxRYm5jdnZaQ2lacVA4VkxVQlFBWkZaUjNRa1VYVVRnM1d0NzhXNUJaTVlDVGYtN3I4?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-19T00:05:29.000Z",
-      "summary": "谷歌发布新模型Gemini Helium，主打高性能和低成本。",
       "summaryZh": ""
     },
     {
@@ -91,13 +81,23 @@
       "summary": ""
     },
     {
+      "title": "具身智能迈入生态共建阶段 市场目光转向落地价值",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ia3J3ZUEzbThSdG43OXNBQjZGTXJ4b2lSSEdSWnFpdzZyX1dfZWtwSFZfY04yVnVpV284dzlOSEU3VFNJcTlXcHFmQXpvOGNNUjY5SVFsR0RDTlBWUzJvZGJUS0l5NnlWdkxFM1NTMA?oc=5",
+      "source": "央广网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-19T13:50:04.000Z",
+      "summary": "具身智能生态共建阶段开启，市场聚焦落地价值。",
+      "summaryZh": ""
+    },
+    {
       "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
       "link": "https://www.qbitai.com/2026/12/518009.html",
       "source": "量子位",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-19T15:56:44.000Z",
-      "summary": "GPT-6.3 Astra通过听声识别汽车故障，准确率达83%。",
+      "summary": "GPT-6.3 Astra通过汽车异响录音识别故障，展示AI在汽修领域的应用潜力。",
       "summaryZh": ""
     },
     {
@@ -107,7 +107,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-19T09:30:08.000Z",
-      "summary": "国家队认为通用大模型并非能完全取代具身智能。",
+      "summary": "国家队认为通用大模型全面通吃具身智能尚早，机器人企业仍需自研模型。",
       "summaryZh": ""
     },
     {
@@ -131,6 +131,25 @@
       "summaryZh": ""
     },
     {
+      "title": "粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB2a0tucmV2cldnLXlQb3FOakd6UFVOM0VpOHdOWkloWHFtZXo0OVU1UmJtcW5kR29kTnIyamVMWGp2M1VFWHRUMw?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-19T08:38:00.000Z",
+      "summary": "AI算力基础设施景气度预计至少还有十年。",
+      "summaryZh": ""
+    },
+    {
+      "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tU2lobWVzRGVXZHpSNDlHbE95akF6cldpOGtXUDE2VWdWV1RUY1JQTGY1TUZVdTRVWVpsckV6UW9lSk1iV2dIZWY3R3hDeGkybVdhNW9uMWVvVi1keGc?oc=5",
+      "source": "同花顺财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-19T23:36:24.000Z",
+      "summary": "美国在线券商罗宾汉（Robinhood）近日宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。"
+    },
+    {
       "title": "延边首个AI文旅短剧《老里克秘境之约》本月上线",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wOFFxMkowYzB6Zi1uMlFNemZBX1B5RDZwX3VCdDZlMHJpT1MtWXAxZzRxSW1HV3pzRnR4OHVqOFdLdW5PZHR1a242QkV0d2VvNC1DaXl4TWw0WkloRmNrTlZkSmxaLWZk?oc=5",
       "source": "央广网",
@@ -138,16 +157,6 @@
       "category": "application",
       "pubDate": "2026-12-19T16:11:33.000Z",
       "summary": "延边首个AI文旅短剧《老里克秘境之约》本月上线，预计吸引5000名游客。",
-      "summaryZh": ""
-    },
-    {
-      "title": "广西部署“人工智能+交通运输”重点任务 推进面向东盟合作",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaZHUzdEZzeFRtSVdmUVROOXNTOEdHYUpCb3V5RHhBUWQ3NzNVa2FFS3JxNDVTTGwzb0RDSm05U0ZHR0c5eFllbmY2NHgxT0RlNjg0MGRpazB2bEJRWFlZYzJKNy1wcndJVlNaV01GTFRQUQ?oc=5",
-      "source": "中国新闻网",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-19T09:33:54.000Z",
-      "summary": "广西部署“人工智能+交通运输”重点任务，推进与东盟合作。",
       "summaryZh": ""
     },
     {
@@ -160,42 +169,14 @@
       "summary": ""
     },
     {
-      "title": "全新 ET5T 亮相蔚来 NIO Day 2026：升格中大型旅行轿车，采用 900V 架构、三激光雷达智驾",
-      "link": "https://www.ithome.com/1/044/598.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-19T12:34:47.000Z",
-      "summary": "蔚来ET5T亮相NIO Day 2026，升级为中大型旅行轿车，搭载900V架构和三激光雷达智驾系统。",
-      "summaryZh": ""
-    },
-    {
       "title": "六大板块覆盖从底层技术到场景应用全链条 人形机器人标准护航产业进化",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fdG5meE1mb0lZaEtBTkVxT245RFFsSXBadEFFTDRELU53OE9WT21TaG9wOGViZHdvclZHY3lvSW5KZ3Q1VjliMkF0b1kwUFpfWEx5UnVsQ3NEM3dSUVoxU1NIUk9IZVVjYVo5MDRkSQ?oc=5",
       "source": "中国经济网",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-19T01:54:00.000Z",
-      "summary": "《国家人形机器人产业标准体系建设指南》发布，旨在推动产业标准化和高质量发展。",
+      "summary": "《国家人形机器人产业标准体系建设指南》发布，涵盖六大板块，推动产业标准化发展。",
       "summaryZh": ""
-    },
-    {
-      "title": "国产大模型训练加速向国产算力迁移，芯片供给与软件适配仍待突破",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wYWFjYjB4cFYxSk5LY0hnT2UxdWUzcHI4OFVuNjR2WjVHWUJleTRRUkx0dWVZZ1RfSGlPUWIwbm9QUlhmMS1XR1JWM3pZbmMtdXJ4ag?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-19T05:49:04.000Z",
-      "summary": ""
-    },
-    {
-      "title": "国产大模型告别蒸馏套利：数据接口收紧后转向数据、RL与算力硬竞争",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sVTZ0bnRWM1VDZ0VBME5xUmVjRmoxaTg3bjhzd3JTV1V0ZjZ0QVF4UXdJdWFVeUVNb2tCbHFEVkdkNU5oOUhpLTRDQWV1bnc3X2h3Vg?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-19T12:47:44.000Z",
-      "summary": ""
     },
     {
       "title": "Why North American robotics deployments stall between pilot and scale",
@@ -208,14 +189,24 @@
       "titleZh": "为什么北美机器人部署在试点和规模之间停滞不前"
     },
     {
-      "title": "Locus Robotics",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUnp1U1pmYnpnakl6QXpjeUVXb2R2X1BmUXlya0s2MUhiTHlnVlRKVkY2M0JMSGlWMEZtS0NXc1BXWkxkWHhQUGwwR0dBdHFFR3pCai1fbzNqQQ?oc=5",
+      "title": "Vecna Robotics Unveils New Website",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DdVQtV2VDMFlsdnRYdHV4TzF4bldwa0NodzgydUQ2aFg0WXNqTEpBeEk5emQwQ2Y3WGZ2RnR6WmdYNEU0V3pCVnhuZFp3d2ZVZjNsckxqLURfVHI0WG9xQ2NHZFlzT3MzOVliMm1ucGtqdDNB?oc=5",
       "source": "The Robot Report",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-19T00:52:12.000Z",
+      "pubDate": "2026-12-19T15:12:35.000Z",
       "summary": "",
-      "titleZh": "轨迹机器人公司"
+      "titleZh": "Vecna Robotics 推出新网站"
+    },
+    {
+      "title": "多只AI硬件龙头，被机构盯上！机器人概念火了",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmdJUHYzbmlBbFdyMThjWGo4Qnd5UFBqTG9XR1hTekFsQUVuc1VUU1lhN2E5WjlpbmdrUi1CWDd3b1pZUzdLTG5KV2VmaHZJTEVlWmRyUkVRTjViRmtDMzlVR2U0MDUyUjFtaTZNSjRTbkY2TEdBUDVjMDl6U3d5TU43OGxPU1Y5TTk1dU9n?oc=5",
+      "source": "新浪财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-19T23:48:00.000Z",
+      "summary": "AI硬件龙头受机构关注，机器人概念股调研活跃。",
+      "summaryZh": ""
     },
     {
       "title": "老君山上架“小君陪爬”，国内文旅业加速自建AI员工",
@@ -224,7 +215,7 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-19T10:45:00.000Z",
-      "summary": "老君山景区引入AI员工，提供个性化旅游服务和景区管理支持。",
+      "summary": "老君山景区引入AI员工，提供个性化旅游服务，推动文旅业智能化发展。",
       "summaryZh": ""
     },
     {
@@ -234,17 +225,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-19T12:02:08.000Z",
-      "summary": ""
-    },
-    {
-      "title": "5000名青少年参赛 世界机器人大赛重庆选拔赛开赛",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IbHpJcHY0WmtkVnZtN1U1Q2Vlai1hZ05YSEpPYVRqMlQ4SXJhMnVwaWlKWEQxSVZHNkFkVmhON0toWTUzUE5oSXIwaThkelZtdmNnWUNEQk9HRmZrMTZJOTUxdExHWWFf?oc=5",
-      "source": "央广网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-19T13:58:41.000Z",
-      "summary": "5000名青少年参与重庆世界机器人大赛选拔赛。",
-      "summaryZh": ""
+      "summary": "Robinhood 正在允许客户将其账户连接到 OpenAI、xAI 和 Meta 的聊天机器人，用于研究投资并执行交易。"
     },
     {
       "title": "芜湖出台政策，支持机器人产业发展！",
@@ -257,15 +238,15 @@
       "summaryZh": ""
     },
     {
-      "title": "Tasq CEO identifies five trends in robot training and physical AI for 2027",
-      "link": "https://roboticsandautomationnews.com/2026/12/19/tasq-ceo-identifies-five-trends-in-robot-training-and-physical-ai-for-2027/109072/",
+      "title": "GXO installs 38 Locus Robotics robots to support Reebok’s European operations",
+      "link": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/",
       "source": "Robotics & Automation News",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-19T22:52:31.000Z",
-      "summary": "Tasq CEO预测2027年机器人训练与物理AI五大趋势。",
+      "pubDate": "2026-12-19T23:26:13.000Z",
+      "summary": "GXO在荷兰Roermond物流中心为Reebok欧洲运营安装38台Locus Robotics机器人。",
       "summaryZh": "",
-      "titleZh": "Tasq 首席执行官确定 2027 年机器人训练和物理人工智能的五个趋势"
+      "titleZh": "GXO 安装 38 台 Locus Robotics 机器人以支持 Reebok 的欧洲业务"
     }
   ]
 }
