@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-20T21:28:40.074Z",
+  "generatedAt": "2026-12-20T22:48:57.755Z",
   "items": [
     {
       "title": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
@@ -40,16 +40,6 @@
       "category": "robotics",
       "pubDate": "2026-12-20T03:15:00.000Z",
       "summary": "中外专家探讨具身智能落地关键问题，聚焦2027年实现应用目标。",
-      "summaryZh": ""
-    },
-    {
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "link": "https://www.qbitai.com/2026/12/518024.html",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-20T12:47:42.000Z",
-      "summary": "OpenAI早期捕手预测2027年AI将迎来10倍加速。",
       "summaryZh": ""
     },
     {
@@ -109,7 +99,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-20T10:56:00.000Z",
-      "summary": "世界人工智能合作组织正式运行，中方发布六项务实举措。",
+      "summary": "世界人工智能合作组织正式运行，中国发布六项务实举措。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Anthropic限制Claude参与大模型预训练研究，HuggingFaceCEO批“非常糟糕”",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aQUwzc0R4M0lmQUo1Y1dMaE83UGFEcUNJUzBFQloyaW85S1RhdnZ2WWVfWmYzY0VKSnJLTTBQRnA3UjJZUGM1MnlYYWVBZ2lfaTFBeFFWSGU?oc=5",
+      "source": "经济观察网",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-20T00:54:00.000Z",
+      "summary": "Anthropic限制Claude参与大模型预训练研究，HuggingFace CEO批评此举“非常糟糕”。",
       "summaryZh": ""
     },
     {
@@ -141,32 +141,13 @@
       "summary": ""
     },
     {
-      "title": "破解马赛克、听声辨密码：GPT-6.3 Astra 的“赛博读心术”怎么回事？",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xSG04a2tVQldQRldvMHlFX2NtZnFRQjRTSkwzdzdiVnUwVnlHMUJBSXBydGYxUUZGOFQxbUFFMXlPdXpaTW5kMkQ2bjY2bWc5?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-20T05:02:52.000Z",
-      "summary": ""
-    },
-    {
-      "title": "[中华考工记第二季]人类与机器人的乒乓较量 谁能更胜一筹？",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12WFhBMmVObFc1Ukl6OFBCLXYtUmowV2ZHYU1VWlBDUFRCVUFGa2VpVUotWEh1dEZnTkpJOHZpcFFBemJTSldNVHN0UlJOLVZhREVJVmVrWUtQSGQwZmhCa2NHbi10TWplODhOeTZiTTN4d3lRcUE?oc=5",
-      "source": "央视网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-20T13:18:00.000Z",
-      "summary": "《中华考工记第二季》展示人类与机器人乒乓球对决。",
-      "summaryZh": ""
-    },
-    {
       "title": "北京人形发布“共生计划” 将5年30亿元扶持具身智能生态",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1udnFxOUxHakFFZ2pabDlLcjk1by1pSHpNZ2l3eG1HTHdyQlJHVUpuLU84ZHFXRFJFMk1hOWFKV0U2Y0hFQXFubjlnZTUyd2h2bm1ZVlh3b2EtU1RGeGtEX29heUYxRkRoQ25vc0IydlI?oc=5",
       "source": "科技日报",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-20T13:31:22.000Z",
-      "summary": "北京人形发布“共生计划”，五年投入30亿扶持具身智能生态。",
+      "summary": "北京人形发布“共生计划”，5年投入30亿元扶持具身智能生态。",
       "summaryZh": ""
     },
     {
@@ -208,6 +189,17 @@
       "pubDate": "2026-12-20T18:20:37.000Z",
       "summary": "",
       "titleZh": "也门胡塞武装用无人机袭击沙特天然气公司"
+    },
+    {
+      "title": "Nexxis raises A$10.5 million to expand industrial inspection robotics business",
+      "link": "https://roboticsandautomationnews.com/2026/12/20/nexxis-raises-a10-5-million-to-expand-industrial-inspection-robotics-business/109171/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-20T20:50:19.000Z",
+      "summary": "Nexxis获1050万澳元投资，扩大工业检测机器人业务。",
+      "summaryZh": "",
+      "titleZh": "Nexxis 融资 1050 万澳元扩大工业检测机器人业务"
     }
   ]
 }
