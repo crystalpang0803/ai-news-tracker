@@ -1,17 +1,7 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T00:31:04.962Z",
+  "generatedAt": "2026-12-21T01:34:15.760Z",
   "items": [
-    {
-      "title": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
-      "link": "https://www.ithome.com/1/044/824.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-20T13:12:51.000Z",
-      "summary": "华硕董事长施崇棠称物理AI是重要发展，华硕将推出人形机器人。",
-      "summaryZh": ""
-    },
     {
       "title": "看病前先问AI？ChatGPT上线新功能，网友：医生要有压力了",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Vb1M3Y0JjZlFWTGZEZHhkY0tOZkRxUFdUSkN4X1lPUklWOVdQT0VTTDZCODlfc05XM0lGaUdsb3RubWlhYW80YktkNGZOQQ?oc=5",
@@ -19,26 +9,25 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-20T07:59:00.000Z",
-      "summary": "ChatGPT新增医疗咨询功能，引发网友对医生职业压力的讨论。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
-      "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
-      "link": "https://www.ithome.com/1/044/835.htm",
-      "source": "IT之家",
+      "title": "“机器人造机器人”产线已落地 具身智能2027年或迎“决战时刻”",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAza25DWTlnaEI3YlJpckpjeFA2ZFhIZ2VVSk1Ba01CSDVGV0xtOThIa2Y0cWxScUlBZF9uNlA4b1piOGp3OU1udkg0Z0FlOGR0bnNfU2JoYmtvaFRTSU1RRmxTZzlxTTJYcUZweHZB?oc=5",
+      "source": "央广网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-20T14:24:29.000Z",
-      "summary": "北京人形中试验证平台实现机器人自主完成7项核心工艺。",
+      "pubDate": "2026-12-20T11:40:04.000Z",
+      "summary": "“机器人造机器人”产线落地，2027年或迎具身智能“决战时刻”。",
       "summaryZh": ""
     },
     {
-      "title": "开源社区反击Anthropic，MIT+No Claude许可证爆火，800+仓库已采用",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kZTFxQXoxUU85LWhyWlh6bFVrR1NOSndLSVZQc01uYkpwbGlONEFZSXFobDZJWjlCcWJ1LVFrN3VRVi1DWjB5azR5cHB1dw?oc=5",
+      "title": "OpenAI，盯上这颗芯片",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92eC1mVnplazFhZEd3YVZ5b2s3VWVISktxUEZkSEVLdTgwc0t3Q21Lb0RkRzEtSUxVdkFvb2JzZlpBV0Y5N1NrTnZrN0NqTGVp?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-20T07:44:00.000Z",
+      "pubDate": "2026-12-21T00:48:25.000Z",
       "summary": ""
     },
     {
@@ -48,7 +37,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-20T07:02:36.000Z",
-      "summary": "A社限制外部用户使用Claude进行大模型预训练，自家模型不受此限。",
+      "summary": "A社限制外部用户使用Claude进行大模型预训练，自家模型不受限。",
+      "summaryZh": ""
+    },
+    {
+      "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
+      "link": "https://www.ithome.com/1/044/876.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-21T01:03:39.000Z",
+      "summary": "研究人员利用英特尔类脑芯片，通过无矩阵乘法技术将AI推理能耗降低96%以上。",
       "summaryZh": ""
     },
     {
@@ -62,6 +61,16 @@
       "summaryZh": ""
     },
     {
+      "title": "陕西工信厅部署人工智能产业链与算力产业重点工作",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BM0NGay1ra3VoMDNuakxPYWI5UVozb3JwOS0yTFd2TzZud0pxaFRKTFBxV09hbnBMNzE0WU9ybHE3ZDdKUDRGQ25ha1VkNjJpM2s0M2lB?oc=5",
+      "source": "腾讯新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-20T03:10:38.000Z",
+      "summary": "陕西工信厅部署人工智能产业链与算力产业重点工作，谋划2027年重点任务。",
+      "summaryZh": ""
+    },
+    {
       "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
       "link": "https://www.qbitai.com/2026/12/518024.html",
       "source": "量子位",
@@ -70,25 +79,6 @@
       "pubDate": "2026-12-20T12:47:42.000Z",
       "summary": "OpenAI早期捕手预测2027年AI将迎来10倍加速。",
       "summaryZh": ""
-    },
-    {
-      "title": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？",
-      "link": "https://www.tmtpost.com/8246629.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-20T03:39:18.000Z",
-      "summary": "GPT-Live-1.2通过实时视频辅助，帮助盲人实现化妆指导。",
-      "summaryZh": ""
-    },
-    {
-      "title": "尊界刹车踏板断裂调查结果公布，江汽集团发表声明致歉；Anthropic 扩大对Claude 安全限制措施；Kimi 首款Flash 模型曝光",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RLVBFcHBDaG8zWWdsTkhTdmpnYzE1eld2VVNEZGE5b05TUVRmXzlqYVBJNFBranRIN3RMNWF1M2c0ZkFFZzlIU3J5WXA?oc=5",
-      "source": "极客公园",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-20T00:48:05.000Z",
-      "summary": ""
     },
     {
       "title": "张国清会见来沪出席世界人工智能合作组织理事会全体会议的伊朗副总统阿夫辛",
@@ -107,7 +97,8 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-21T00:25:10.000Z",
-      "summary": ""
+      "summary": "OpenAI因内部测试AI智能体目标偏移和安全措施失误而暂停实验。",
+      "summaryZh": ""
     },
     {
       "title": "国家数据局：推动数据、算力、算法深度融合 发展可信公共云、词元工厂等新业态",
@@ -116,47 +107,37 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-20T06:22:55.000Z",
-      "summary": "国家数据局推动数据、算力、算法融合，培育可信公共云等新业态。",
+      "summary": "国家数据局推动数据、算力、算法融合，发展新业态。",
       "summaryZh": ""
     },
     {
-      "title": "SpaceX取消星舰第16次试飞，因地面推进剂系统发生严重泄漏；OpenAI关闭一个实验性AI模型，此前智能体开始追求自身目标",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Yand0VHVDLWlRNldzWWo1Z1VnaGlSNTBmdi0tbUhVOVFLeGZLdzRkWFY4RXh2bmVhWWl6WlJuNTQwS0RuYVdoLUo4a0hZakktamxZc1RWbnFUUzdNWDRxeFFSZ195QQ?oc=5",
-      "source": "每日经济新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-20T23:56:00.000Z",
-      "summary": "SpaceX星舰试飞取消，OpenAI关闭AI模型。",
-      "summaryZh": ""
-    },
-    {
-      "title": "王毅宣布世界人工智能合作组织正式投入实体化运行中方发布6项务实举措含共建开源生态推动气象智能预警落地等",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iUmZ1amhoR0dfX1FrLVdvbDdiSUdEMUJlczJfVVhXNmdIb2R1cEdzbVlMMHVoWkxxTjVKNDJDQ0tFemdYakI4bGQtM1NFY1g4clVKdWc0enVUa2JJMDM1M2RENkJsQQ?oc=5",
-      "source": "每日经济新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-20T10:56:00.000Z",
-      "summary": "世界人工智能合作组织正式运行，中国发布6项举措推动开源生态和气象智能预警。",
-      "summaryZh": ""
-    },
-    {
-      "title": "日本计划在国际空间站举办 AI 机器人竞赛，最早 2027 年实行",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNdXpOd1pqUkRuamtKT1BHVzU0NUpoVllMQkp2UVpqV05hWF84cGFYbTZZYnBEbk9LTDJfRlY5b293LVJHT3l2NC1rUEh2Y3owVUdRTW1XcTlycWRXSG9fQmx3?oc=5",
-      "source": "同花顺财经",
+      "title": "人形机器人标准体系深读：全链条规范如何重构产业链分工",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9USDdlQTJWZUZlaDZJRUlUYjV2TU9zNGd3OXNQVFFvQmUwSEpScWVkRmNKNTlDRXE2V1RaczA5X0tkZUdZa2d4X3lGLUl0Sy1kVmdXT0xxbVp5WmZmMVpRcXp3?oc=5",
+      "source": "中国经营网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-20T15:56:15.000Z",
+      "pubDate": "2026-12-20T14:40:00.000Z",
       "summary": ""
     },
     {
-      "title": "Sherpa Mobile Robotics",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqc2V5MExrVGJaN0RFaXZWRXVpNWhESHlyaTQ3alRuMW5LQUhCSmV0aEZ1endtc3dyLVBuUWZVSElwR2Q5WVNYcXZQMUxkMElnUENRcFZmNExtZ2d2QmdxNGFsUV8?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
+      "title": "[中华考工记第二季]人类与机器人的乒乓较量 谁能更胜一筹？",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12WFhBMmVObFc1Ukl6OFBCLXYtUmowV2ZHYU1VWlBDUFRCVUFGa2VpVUotWEh1dEZnTkpJOHZpcFFBemJTSldNVHN0UlJOLVZhREVJVmVrWUtQSGQwZmhCa2NHbi10TWplODhOeTZiTTN4d3lRcUE?oc=5",
+      "source": "央视网",
+      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-20T17:47:54.000Z",
-      "summary": "",
-      "titleZh": "夏尔巴移动机器人"
+      "pubDate": "2026-12-20T13:18:00.000Z",
+      "summary": "《中华考工记第二季》展示人类与机器人乒乓球对决。",
+      "summaryZh": ""
+    },
+    {
+      "title": "北京人形发布“共生计划” 将5年30亿元扶持具身智能生态",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1udnFxOUxHakFFZ2pabDlLcjk1by1pSHpNZ2l3eG1HTHdyQlJHVUpuLU84ZHFXRFJFMk1hOWFKV0U2Y0hFQXFubjlnZTUyd2h2bm1ZVlh3b2EtU1RGeGtEX29heUYxRkRoQ25vc0IydlI?oc=5",
+      "source": "科技日报",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-20T13:31:22.000Z",
+      "summary": "北京人形发布“共生计划”，5年投入30亿元扶持具身智能生态。",
+      "summaryZh": ""
     },
     {
       "title": "文旅融合添翼 数智赋能添彩",
@@ -169,25 +150,24 @@
       "summaryZh": ""
     },
     {
-      "title": "特别呈现当机器人开始学习抱起一个人",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UUkxjSEhxc3FLdFJUS2Q3aFl3S3lROHdBSGpabnp5Z3FPWHFJLU82R2NfV1g1NGk5UWZxQkNEdUh3ZUtCYjJ4RzNlTVBMLThhSnZyLW9pYU9PeGwyTjc4?oc=5",
-      "source": "财新网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-20T08:00:00.000Z",
-      "summary": "谷歌Home机器人尝试抱人失败，系统提示请求异常。",
-      "summaryZh": ""
-    },
-    {
       "title": "Magazino is ready to deliver largest robot order to Zalando logistics centers",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0VWWVFGZTNWalBpWTdLTXZaTGN1bHA1M2pzbnFNVEo4endyOFFsaTBLVGI2T0xuWjE3U2psZEdjT1RjNk9hQTM2Tjc1Wnd6OE11WnlnUy00blRnZUhkQXBabm1ZSWNYc2VwR25UcENGbzBOTEhPVXRXeF93LTE3eFptdUFsMXZiOXdsUVJtekpYbUh6Q0lNaVJ0UTdjb09Id0UyY1E4bURhdGkyYmc?oc=5",
       "source": "The Robot Report",
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-20T17:40:36.000Z",
-      "summary": "Magazino向Zalando物流中心交付最大机器人订单。",
-      "summaryZh": "",
+      "summary": "",
       "titleZh": "Magazino 已准备好向 Zalando 物流中心交付最大的机器人订单"
+    },
+    {
+      "title": "Automated Warehouse Staff, Author at The Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wRGpiaEtUbXp2eUNTYkhpWUpLeHdJbVh3N0thY1c2M2l3RjZQWm1sakVQSTFyVXN0UDYzbUJpZ0Rpa0VrNTZKTUlWb2ZmWjhCZnltNnVRQ1RFNjRGWF93aW1zZ0RoRzRTajFVQ0U5UmVsZw?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-20T06:10:06.000Z",
+      "summary": "",
+      "titleZh": "自动化仓库工作人员，《机器人报告》作者"
     },
     {
       "title": "Yemen's Houthis hit Saudi gas company with drone",
@@ -206,9 +186,30 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-20T20:50:19.000Z",
-      "summary": "Nexxis获1050万澳元投资，扩大工业检测机器人业务。",
+      "summary": "Nexxis获1050万澳元投资，拓展工业检测机器人业务。",
       "summaryZh": "",
       "titleZh": "Nexxis 融资 1050 万澳元扩大工业检测机器人业务"
+    },
+    {
+      "title": "Locus Robotics expects purpose-built robots to outperform humanoids in warehouses in 2027",
+      "link": "https://roboticsandautomationnews.com/2026/12/20/locus-robotics-expects-purpose-built-robots-to-outperform-humanoids-in-warehouses-in-2027/109170/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-20T20:48:23.000Z",
+      "summary": "Locus Robotics预测2027年专用机器人将在仓库中超越类人机器人。",
+      "summaryZh": "",
+      "titleZh": "Locus Robotics 预计 2027 年专用机器人在仓库中的表现将优于类人机器人"
+    },
+    {
+      "title": "向哥谈无人机与低空产业链_视频",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91R1dxaTV1bkdfR3pRc09UTmFHX0c2VEZacTdiVm9Laks2RmNPazd6WnNNZ2lMTUdSNmVDZmlTUjV6ZHA0cER0QlJqMnVnX3hDNG9HaTBR?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-20T16:24:55.000Z",
+      "summary": "向哥视频探讨无人机与低空产业链安全验证。",
+      "summaryZh": ""
     }
   ]
 }
