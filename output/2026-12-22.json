@@ -1,56 +1,7 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T03:31:40.855Z",
+  "generatedAt": "2026-12-22T06:47:58.332Z",
   "items": [
-    {
-      "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
-      "link": "https://www.ithome.com/1/045/470.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T01:39:34.000Z",
-      "summary": "OpenAI GPT-Ada新模型优化旧显卡，助Kimi节省7200万美元。",
-      "summaryZh": ""
-    },
-    {
-      "title": "凌晨，Claude新模型发布，锤爆GPT-6.3 Astra",
-      "link": "https://zhidx.com/p/622526.html",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T01:45:37.000Z",
-      "summary": "Anthropic发布Claude新模型，性能超越GPT-6.3 Astra。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
-      "link": "https://www.qbitai.com/2026/12/518477.html",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T00:34:48.000Z",
-      "summary": "Claude 5.6两款模型发布，编程能力超越GPT-6.3 Astra，重夺基模王座。",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uMjc3X1BJUDFJR2IwOTRVY3hBbEpmcFlRZFF2bTJwUkFvbVQtdWwtMkdCUG9PbnRDNS1sQmRxVlNGUjZ3WWd1VUdtRTk2VFhtR1FVdg?oc=5",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-21T04:16:35.000Z",
-      "summary": ""
-    },
-    {
-      "title": "刚发完GPT-Ada，OpenAI又掏出最强“白帽黑客”！",
-      "link": "https://zhidx.com/p/622529.html",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T03:10:40.000Z",
-      "summary": "OpenAI发布GPT-Ada后，再推网络安全模型GPT-6.2 Cyber，在漏洞挖掘和修复方面表现卓越。",
-      "summaryZh": ""
-    },
     {
       "title": "兰剑智能：拟发行不超6亿元可转债 用于智能物流机器人系统生产基地等项目",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hSmZkWlJtMV94aDBBNWxERzZBZUVNZ3JfYVN5d1QyTnd6SGVOcmMzbVlZaVZSem5La1MwRkh5N1BRVnFHQXpEcjlxd3lxcXRxeG1F?oc=5",
@@ -58,7 +9,17 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-21T11:07:04.000Z",
-      "summary": "兰剑智能计划发行不超6亿元可转债，用于智能物流机器人系统生产基地等项目。",
+      "summary": "兰剑智能拟发行不超6亿元可转债，用于智能物流机器人系统生产基地等项目。",
+      "summaryZh": ""
+    },
+    {
+      "title": "智维AI携维保大模型切入车险行业AI智能体转型场景 寻求融资赋能产业升级",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14WlVpZ3oxYzhyQUlDdzExTzBRUmxuMzlLQ3RrY1ZSRHF6VnJNLWVQdGZUbVo1YnhVdmZGOUlKZEIzRU1DWV9GZkpLSndvWVp1OVg4?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-21T10:43:00.000Z",
+      "summary": "智维AI推RepAI-Agent大模型，融资拓展新能源汽车维保产业链。",
       "summaryZh": ""
     },
     {
@@ -68,17 +29,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-22T01:31:20.000Z",
-      "summary": "GPT-Ada智能体两天内完成37万行代码和64位核心演示。",
-      "summaryZh": ""
-    },
-    {
-      "title": "低价大模型，正在吃掉批量任务市场",
-      "link": "https://www.tmtpost.com/8247605.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-21T10:27:11.000Z",
-      "summary": "低价大模型在批量任务市场占据优势。",
+      "summary": "GPT-Ada智能体两天内完成37万行代码及64位核心处理器演示。",
       "summaryZh": ""
     },
     {
@@ -88,7 +39,8 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-22T02:39:00.000Z",
-      "summary": ""
+      "summary": "垂直大模型助力AI与产业融合，AI人工智能ETF平安受市场关注。",
+      "summaryZh": ""
     },
     {
       "title": "DeepSeek将在网页和App端推出付费功能，AI人工智能ETF平安(512930)一键布局AI产业链",
@@ -101,44 +53,63 @@
       "summaryZh": ""
     },
     {
-      "title": "国投智能：公司相关AI技术已在保安机器人等对应场景落地应用",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLbmNMVm1zekRBUW9DT2FuMTNJY295eDhZeUx5c0ZCcllXVldFdlYtUVc5R0VpMU5rZDFNaXpTazZpd0JMOU41TGFhQ0hhV0k4akpxeDVWOHM1ejdFcE16Rg?oc=5",
-      "source": "东方财富网",
+      "title": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xN2l2dVdPTEhzT29lUlplN0FMVmV1RXRuX0lUWUZOUVQwdXczd0o2blpfMGFaX0ZBcFJsd3V4QlZMa0dCeWFrRFpkZGVBNGMwc0JVazNHallBazFWdlE?oc=5",
+      "source": "36氪",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-21T05:08:21.000Z",
-      "summary": "国投智能AI技术在保安机器人等场景应用落地。",
-      "summaryZh": ""
-    },
-    {
-      "title": "机器人动起来的那部分成本，落在模拟芯片上",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ckR5cVNTMXowY1RLRnByOTlWd0xQUi1VXzQ2UVZZTHdCeEdZMkNCU1E5U1NiVFNpWmpQaV8zNVlFRzNPTlVENnM1WWsybVhzOGgtdmRwYw?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-21T09:14:32.000Z",
+      "pubDate": "2026-12-21T14:04:30.000Z",
       "summary": ""
     },
     {
-      "title": "涉华芯片法案送抵白宫，前沿AI加速赋能机器人",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FaWxoTTBVNzktTHAxWG81QTFIN1BlYkJmZmxTUlVOVlBWRW90ZjA5bE9mdWpLcjRZcGVNejVYcXRjRlFfUlNMT3kzQVNsd2lDekZhQmRMWjMybWd6SktHR193?oc=5",
-      "source": "同花顺财经",
+      "title": "人形机器人晶振怎么选？从主控板到运动控制的选型方案",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PeWx6UGZwRkItX3JpTHNUT215RV9zRmkyUjBpaV8wTDNtVm90U1ZvYlhUeVdmdVM0RE03amZpNFZVdnE5R1NuQ2JXbEQ2Mm50QTlvOWNTaw?oc=5",
+      "source": "与非网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-22T02:23:42.000Z",
-      "summary": "涉华芯片法案送白宫，AI赋能机器人技术进步。",
+      "pubDate": "2026-12-22T02:14:16.000Z",
+      "summary": "人形机器人晶振选型需考虑主控板与运动控制方案。",
       "summaryZh": ""
     },
     {
-      "title": "Boston Dynamics’ ‘robot dog’ Spot learns to walk on two legs for the holidays.",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjA2M0c3cTFoZVktQzJnazczWVBJbzh2MTBrMkg1N0pHeS1lNmZGejlPaEp2T1JIcEJuZzFxUWNidjV4RkxXbWFReEpCR3FmM1ZvTy1LNW8zOHU4VE5uY09sYkFMNUtUeE5hQ3ZGNTZaaFFFTWF4anVLRGdnMEN5TUlWbzFvUlVOb3l3ZGN2WnAtaG1Pcnc?oc=5",
-      "source": "The Verge",
-      "lang": "en",
+      "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
+      "link": "https://www.qbitai.com/2026/12/518687.html",
+      "source": "量子位",
+      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-21T16:59:02.000Z",
-      "summary": "Boston Dynamics的机器人Spot学会两足行走，为假日表演。",
-      "summaryZh": "",
-      "titleZh": "波士顿动力公司的“机器狗”Spot 在假期里学会了两条腿走路。"
+      "pubDate": "2026-12-22T03:25:17.000Z",
+      "summary": "具身智能市场收入远低于预期，商业化进程面临挑战。",
+      "summaryZh": ""
+    },
+    {
+      "title": "智慧养老产品如何更好用",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYdXJ3dnlidTU5dHNIRVJ3d0JxN2Fjb2RadXoxT2RuOVhBbTg0SzNuZk1mU2kyV0FVSU1RdGY0bURRYlg1dl9PTmFaSmZ3eFFEVlFHVWE1ZVVveUJHVHJ2amZSdGdkLUY5NHZNUHdtRWM?oc=5",
+      "source": "科技日报",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-21T07:13:45.000Z",
+      "summary": "智慧养老产品丰富多样，但部分产品实用性不足，需优化设计以适应实际需求。",
+      "summaryZh": ""
+    },
+    {
+      "title": "大疆之外，高秉强、李泽湘 10 年前投的这家相机公司，押注了影像机器人的另一种可能",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBva3l5MEtSZXhJcFVBZkF0cVplMmlrRDB2dTAyRjRwTmZHWjYwY3JfU3BhMDBaejJXRV9adVZtQXpZTzFfOEZ0UWV5ZWg?oc=5",
+      "source": "极客公园",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-21T13:51:04.000Z",
+      "summary": "寻影公司十年专注影像自动化，研发AI自导演相机，拓展影像制作领域。",
+      "summaryZh": ""
+    },
+    {
+      "title": "机构称2027年物理AI与AI周期共振，机器人ETF富国（159272）标的指数早盘涨超2%",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15enk5TFBYN3hkX3pDWFk4UndvUzZXZzRNWFV2UW1haUZWTHNqR2hJbXc5Q01zeHJlNTgtV0dNVERuSWc0RHNQX1ZURzFzSjJ3UVFtMFZ1QXpJRXljTDEtMGtQRTNHdw?oc=5",
+      "source": "每日经济新闻",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-22T02:21:00.000Z",
+      "summary": "机器人ETF富国（159272）标的指数涨超2%，机构预测2027年物理AI与AI周期共振。",
+      "summaryZh": ""
     },
     {
       "title": "The 2026 robotics year in review",
@@ -151,36 +122,54 @@
       "titleZh": "2026年机器人年回顾"
     },
     {
-      "title": "Locus Robotics",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUnp1U1pmYnpnakl6QXpjeUVXb2R2X1BmUXlya0s2MUhiTHlnVlRKVkY2M0JMSGlWMEZtS0NXc1BXWkxkWHhQUGwwR0dBdHFFR3pCai1fbzNqQQ?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
+      "title": "魔法原子机器人年内两度换帅；全球首个物理AI实体数据商店在北京亦庄启用",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEdGdJbTJ0eWJNZVpJdkx5cGdVQnRfQmhDbm1LNmppX3RSQTIwNVEtR2xocDRpbFRTcWhaR05xb3hlWDhBZ1hhLTJrQm1FTklGYlo5TjZFTzFyWmN3N1ZDWnFNMA?oc=5",
+      "source": "东方财富网",
+      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-21T08:00:15.000Z",
-      "summary": "",
-      "titleZh": "轨迹机器人公司"
+      "pubDate": "2026-12-21T23:06:11.000Z",
+      "summary": "魔法原子机器人年内两度换帅，北京亦庄启用全球首个物理AI实体数据商店。",
+      "summaryZh": ""
     },
     {
-      "title": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform",
-      "link": "https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/",
-      "source": "Robotics & Automation News",
-      "lang": "en",
+      "title": "机器人动起来的那部分成本，落在模拟芯片上",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ckR5cVNTMXowY1RLRnByOTlWd0xQUi1VXzQ2UVZZTHdCeEdZMkNCU1E5U1NiVFNpWmpQaV8zNVlFRzNPTlVENnM1WWsybVhzOGgtdmRwYw?oc=5",
+      "source": "与非网",
+      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-21T23:36:06.000Z",
-      "summary": "Xsens与Nvidia合作，将动作捕捉技术集成至人形机器人训练平台。",
-      "summaryZh": "",
-      "titleZh": "Xsens 将动作捕捉技术与 Nvidia 的人形机器人训练平台集成"
+      "pubDate": "2026-12-21T09:14:32.000Z",
+      "summary": "机器人模拟芯片成本构成其动起来的一部分。",
+      "summaryZh": ""
     },
     {
-      "title": "Atlas Robotics to showcase autonomous pallet jack at CES 2027",
-      "link": "https://roboticsandautomationnews.com/2026/12/21/atlas-robotics-to-showcase-autonomous-pallet-jack-at-ces-2027/109239/",
-      "source": "Robotics & Automation News",
-      "lang": "en",
+      "title": "涉华芯片法案送抵白宫，前沿AI加速赋能机器人",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FaWxoTTBVNzktTHAxWG81QTFIN1BlYkJmZmxTUlVOVlBWRW90ZjA5bE9mdWpLcjRZcGVNejVYcXRjRlFfUlNMT3kzQVNsd2lDekZhQmRMWjMybWd6SktHR193?oc=5",
+      "source": "同花顺财经",
+      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-21T23:05:22.000Z",
-      "summary": "Atlas Robotics将在CES 2027展示AI操控的自动托盘搬运车LeVO。",
-      "summaryZh": "",
-      "titleZh": "Atlas Robotics 将在 CES 2027 上展示自动托盘搬运车"
+      "pubDate": "2026-12-22T02:23:42.000Z",
+      "summary": "涉华芯片法案送白宫，AI赋能机器人技术进步。",
+      "summaryZh": ""
+    },
+    {
+      "title": "欧普康视等新设医疗科技公司，含AI及机器人业务",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNcURxdmIxOGVnQjdBSE9kaC1JTUNPYWI2WVlrWDFUWlNYdFZkMnBRcWlSc0FORHg1b0l1TU9CWTFsS2QzcDh2TEZoakpuSm0y?oc=5",
+      "source": "凤凰财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-22T03:58:25.000Z",
+      "summary": "欧普康视等共同投资成立医疗科技公司，涉AI及机器人业务。",
+      "summaryZh": ""
+    },
+    {
+      "title": "福龙马成立新能源科技公司，含AI及机器人业务",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mQ01nYzRZelFLaXBkdXJBZGhFbElOaHVhbkRxXzE0VlFPWUZpOUh0OGcyLU1LcFhCT184N0ZqM0pCeU41Q1FjTDdhdkpFV2VD?oc=5",
+      "source": "凤凰财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-22T01:02:56.000Z",
+      "summary": "福龙马成立新能源科技公司，涉AI及机器人业务。",
+      "summaryZh": ""
     }
   ]
 }
