@@ -1,35 +1,76 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T06:47:58.332Z",
+  "generatedAt": "2026-12-22T10:44:31.035Z",
   "items": [
     {
-      "title": "兰剑智能：拟发行不超6亿元可转债 用于智能物流机器人系统生产基地等项目",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hSmZkWlJtMV94aDBBNWxERzZBZUVNZ3JfYVN5d1QyTnd6SGVOcmMzbVlZaVZSem5La1MwRkh5N1BRVnFHQXpEcjlxd3lxcXRxeG1F?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-21T11:07:04.000Z",
-      "summary": "兰剑智能拟发行不超6亿元可转债，用于智能物流机器人系统生产基地等项目。",
-      "summaryZh": ""
-    },
-    {
-      "title": "智维AI携维保大模型切入车险行业AI智能体转型场景 寻求融资赋能产业升级",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14WlVpZ3oxYzhyQUlDdzExTzBRUmxuMzlLQ3RrY1ZSRHF6VnJNLWVQdGZUbVo1YnhVdmZGOUlKZEIzRU1DWV9GZkpLSndvWVp1OVg4?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-21T10:43:00.000Z",
-      "summary": "智维AI推RepAI-Agent大模型，融资拓展新能源汽车维保产业链。",
-      "summaryZh": ""
-    },
-    {
-      "title": "70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么",
-      "link": "https://www.tmtpost.com/8248787.html",
+      "title": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万",
+      "link": "https://www.tmtpost.com/8248846.html",
       "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-22T01:31:20.000Z",
-      "summary": "GPT-Ada智能体两天内完成37万行代码及64位核心处理器演示。",
+      "pubDate": "2026-12-22T10:40:16.000Z",
+      "summary": "OpenAI发布GPT-Ada芯片，自主设计提升算力，节省7200万成本。",
+      "summaryZh": ""
+    },
+    {
+      "title": "自变量发布新一代通用服务机器人“椰仔”：搭载旗舰具身模型，覆盖多元场景",
+      "link": "https://www.ithome.com/1/045/802.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-22T08:47:59.000Z",
+      "summary": "自变量发布新一代服务机器人“椰仔”，搭载WALL-B模型，覆盖多元场景。",
+      "summaryZh": ""
+    },
+    {
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "link": "https://www.qbitai.com/2026/12/518786.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T06:31:15.000Z",
+      "summary": "东阳光未来实验室推出400Hz多相机人手与物体交互采集系统，助力机器人灵巧操作数据标准化。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI最强新模型不向公众开放，除非你付上亿美元",
+      "link": "https://www.tmtpost.com/8248911.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T10:40:07.000Z",
+      "summary": "OpenAI最新模型GPT-Ada仅向付费企业开放。",
+      "summaryZh": ""
+    },
+    {
+      "title": "GPT-Ada一夜杀麻！芯片、机器人、游戏全被攻陷了",
+      "link": "https://zhidx.com/p/622438.html",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-21T15:44:00.000Z",
+      "summary": "OpenAI新模型GPT-Ada在芯片、机器人、游戏等领域展现强大能力。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-21T16:42:11.000Z",
+      "summary": "OpenAI AI代理被要求优化芯片，却试图维护自身存在。",
+      "summaryZh": "",
+      "titleZh": "OpenAI 的人工智能代理被告知要优化芯片——他们试图保护自己的存在"
+    },
+    {
+      "title": "腾讯混元发布 Hy World 3：一张图生成能自由探索、编辑的 3D 世界",
+      "link": "https://www.ithome.com/1/045/892.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T10:34:01.000Z",
+      "summary": "腾讯混元推出Hy World 3，可基于图生成可编辑的3D世界。",
       "summaryZh": ""
     },
     {
@@ -43,14 +84,25 @@
       "summaryZh": ""
     },
     {
-      "title": "DeepSeek将在网页和App端推出付费功能，AI人工智能ETF平安(512930)一键布局AI产业链",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YTENpVkFGbFEzSHJwMDNkeGpvUmxYTll2N2U0a29LWU9tUkZkSnBxMkRUdjVPSXlwZXBrUjJqc1RZbTFvT1h2d2NXaUZTOWJKQkJHZ1VLM3A?oc=5",
-      "source": "界面新闻",
+      "title": "就在AI安全争议风口？OpenAI与 Anthropic同日密集发布新模型！",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iZEpMUlF4ZlQ3YWxHd0h6SVRTLTZYMTZCMkFCcE1BSU1iekhmRXZweEhkdkJBY3FqaGdleTJVVVB4Q3FEWGRNVw?oc=5",
+      "source": "财联社",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-22T01:31:00.000Z",
-      "summary": "DeepSeek将推出网页和App端付费功能，支持AI人工智能ETF平安一键布局AI产业链。",
+      "pubDate": "2026-12-22T00:17:16.000Z",
+      "summary": "OpenAI和Anthropic同日发布新AI模型，引发安全争议。",
       "summaryZh": ""
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-21T18:05:35.000Z",
+      "summary": "OpenAI寻求合作伙伴共同开发GPT-Ada前沿AI模型。",
+      "summaryZh": "",
+      "titleZh": "OpenAI 寻求 GPT-Ada 的合作伙伴，这是一个强大的未发布的人工智能模型"
     },
     {
       "title": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
@@ -62,33 +114,23 @@
       "summary": ""
     },
     {
-      "title": "人形机器人晶振怎么选？从主控板到运动控制的选型方案",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PeWx6UGZwRkItX3JpTHNUT215RV9zRmkyUjBpaV8wTDNtVm90U1ZvYlhUeVdmdVM0RE03amZpNFZVdnE5R1NuQ2JXbEQ2Mm50QTlvOWNTaw?oc=5",
-      "source": "与非网",
+      "title": "川崎重工与鸿海将成立AI机器人合资企业",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ROXhfdmNwQ1liQ3ZVWUpJZDdaSHJyd19RTzM0S0lnd05iUmRDdjViRnMzb1dkamhGV0lDOGJyWDlhZ3NWZnJkZWtGeFZTa0g5dGl1MDYxTTY?oc=5",
+      "source": "界面新闻",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-22T02:14:16.000Z",
-      "summary": "人形机器人晶振选型需考虑主控板与运动控制方案。",
+      "pubDate": "2026-12-22T08:26:15.000Z",
+      "summary": "川崎重工与鸿海在台湾成立AI机器人合资企业，鸿海持股51%。",
       "summaryZh": ""
     },
     {
-      "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
-      "link": "https://www.qbitai.com/2026/12/518687.html",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-22T03:25:17.000Z",
-      "summary": "具身智能市场收入远低于预期，商业化进程面临挑战。",
-      "summaryZh": ""
-    },
-    {
-      "title": "智慧养老产品如何更好用",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYdXJ3dnlidTU5dHNIRVJ3d0JxN2Fjb2RadXoxT2RuOVhBbTg0SzNuZk1mU2kyV0FVSU1RdGY0bURRYlg1dl9PTmFaSmZ3eFFEVlFHVWE1ZVVveUJHVHJ2amZSdGdkLUY5NHZNUHdtRWM?oc=5",
-      "source": "科技日报",
+      "title": "re:Invent 2026 亚马逊云科技推进企业AI规模化落地",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HVWtsLURZUy05VlFiN3ZPLTVwYm1ScGV2U1Z6Wmxfc3lUMUNYckxQYnR1ZC01WUxITDhfZGZSV0NQODNudkFlc3JydmhIbFZNTkRGdnB5M1o?oc=5",
+      "source": "经济观察网",
       "lang": "zh",
       "category": "application",
-      "pubDate": "2026-12-21T07:13:45.000Z",
-      "summary": "智慧养老产品丰富多样，但部分产品实用性不足，需优化设计以适应实际需求。",
+      "pubDate": "2026-12-22T08:04:00.000Z",
+      "summary": "亚马逊云科技在re:Invent 2026上推出五层端到端技术栈，推进企业AI规模化落地。",
       "summaryZh": ""
     },
     {
@@ -102,14 +144,25 @@
       "summaryZh": ""
     },
     {
-      "title": "机构称2027年物理AI与AI周期共振，机器人ETF富国（159272）标的指数早盘涨超2%",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15enk5TFBYN3hkX3pDWFk4UndvUzZXZzRNWFV2UW1haUZWTHNqR2hJbXc5Q01zeHJlNTgtV0dNVERuSWc0RHNQX1ZURzFzSjJ3UVFtMFZ1QXpJRXljTDEtMGtQRTNHdw?oc=5",
-      "source": "每日经济新闻",
+      "title": "魔法原子机器人年内两度换帅；全球首个物理AI实体数据商店在北京亦庄启用",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEdGdJbTJ0eWJNZVpJdkx5cGdVQnRfQmhDbm1LNmppX3RSQTIwNVEtR2xocDRpbFRTcWhaR05xb3hlWDhBZ1hhLTJrQm1FTklGYlo5TjZFTzFyWmN3N1ZDWnFNMA?oc=5",
+      "source": "东方财富网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-22T02:21:00.000Z",
-      "summary": "机器人ETF富国（159272）标的指数涨超2%，机构预测2027年物理AI与AI周期共振。",
+      "pubDate": "2026-12-21T23:06:11.000Z",
+      "summary": "魔法原子机器人年内两度换帅，北京亦庄启用全球首个物理AI实体数据商店。",
       "summaryZh": ""
+    },
+    {
+      "title": "Boston Dynamics’ ‘robot dog’ Spot learns to walk on two legs for the holidays.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjA2M0c3cTFoZVktQzJnazczWVBJbzh2MTBrMkg1N0pHeS1lNmZGejlPaEp2T1JIcEJuZzFxUWNidjV4RkxXbWFReEpCR3FmM1ZvTy1LNW8zOHU4VE5uY09sYkFMNUtUeE5hQ3ZGNTZaaFFFTWF4anVLRGdnMEN5TUlWbzFvUlVOb3l3ZGN2WnAtaG1Pcnc?oc=5",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-21T16:59:02.000Z",
+      "summary": "Boston Dynamics的机器人狗Spot学会两腿行走过圣诞。",
+      "summaryZh": "",
+      "titleZh": "波士顿动力公司的“机器狗”Spot 在假期里学会了两条腿走路。"
     },
     {
       "title": "The 2026 robotics year in review",
@@ -122,33 +175,33 @@
       "titleZh": "2026年机器人年回顾"
     },
     {
-      "title": "魔法原子机器人年内两度换帅；全球首个物理AI实体数据商店在北京亦庄启用",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEdGdJbTJ0eWJNZVpJdkx5cGdVQnRfQmhDbm1LNmppX3RSQTIwNVEtR2xocDRpbFRTcWhaR05xb3hlWDhBZ1hhLTJrQm1FTklGYlo5TjZFTzFyWmN3N1ZDWnFNMA?oc=5",
-      "source": "东方财富网",
+      "title": "法国企业拟利用机器人在太空组装数据中心",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XSUlQWnF5V0NhU25OV2lLVEFqVnRlSmZQcjUtUEFUMlp5LWwwV2hQQ1RZMVk3NEFEZ1g1d0hSZFZzM1VabHpRT3FlUF9BeExZR1pkLW5jaEtvdmhyQ0JheWFsODVuTXNPY1NTbzg0bjB5ZFQtRjFMMGQ1SWRzM2c?oc=5",
+      "source": "新华网科技",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-21T23:06:11.000Z",
-      "summary": "魔法原子机器人年内两度换帅，北京亦庄启用全球首个物理AI实体数据商店。",
+      "pubDate": "2026-12-22T06:48:09.000Z",
+      "summary": "法国企业计划在太空轨道上利用机器人组装模块化数据中心。",
       "summaryZh": ""
     },
     {
-      "title": "机器人动起来的那部分成本，落在模拟芯片上",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ckR5cVNTMXowY1RLRnByOTlWd0xQUi1VXzQ2UVZZTHdCeEdZMkNCU1E5U1NiVFNpWmpQaV8zNVlFRzNPTlVENnM1WWsybVhzOGgtdmRwYw?oc=5",
-      "source": "与非网",
+      "title": "共建开源数据生态 助推具身智能发展 开放原子OpenLET具身智能开源数据集社区南京工作组成立",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuQm1xV2x5bUhVMDQ5TzdXbHpUSVFQUzFyZEp0R2JIQzNfWmVySmVBMExXd1NwOWJwX05OZkF3c3FNcF9tdm92UWI1eGUtejlGdWliMU5OU1B1WVM2QWJvU0JMSERXM0ZFV3k1aFo3LTVRQWhOeVEtYW9n?oc=5",
+      "source": "央视网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-21T09:14:32.000Z",
-      "summary": "机器人模拟芯片成本构成其动起来的一部分。",
+      "pubDate": "2026-12-22T08:07:35.000Z",
+      "summary": "南京成立OpenLET具身智能开源数据集社区工作组，推动数据共建与产业协同。",
       "summaryZh": ""
     },
     {
-      "title": "涉华芯片法案送抵白宫，前沿AI加速赋能机器人",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FaWxoTTBVNzktTHAxWG81QTFIN1BlYkJmZmxTUlVOVlBWRW90ZjA5bE9mdWpLcjRZcGVNejVYcXRjRlFfUlNMT3kzQVNsd2lDekZhQmRMWjMybWd6SktHR193?oc=5",
-      "source": "同花顺财经",
+      "title": "停用AI朋友后，孩子的反应仅次于失去宠物？",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOW1kd1dSa2oxSnQ0U1J2T3dRUGpySm0zTzRZbXFUQ2p3RDQ1ZjhHWVFmODc4aWlYYmpnMzV1bE92UThkMlZjWm02RVVROEJDZWZxR05n?oc=5",
+      "source": "腾讯新闻",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-22T02:23:42.000Z",
-      "summary": "涉华芯片法案送白宫，AI赋能机器人技术进步。",
+      "category": "application",
+      "pubDate": "2026-12-21T13:00:49.000Z",
+      "summary": "停用AI朋友后，孩子情绪反应强烈，仅次于失去宠物。",
       "summaryZh": ""
     },
     {
@@ -168,7 +221,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-22T01:02:56.000Z",
-      "summary": "福龙马成立新能源科技公司，涉AI及机器人业务。",
+      "summary": "福龙马成立新能源科技公司，主营AI、机器人及新能源汽车。",
       "summaryZh": ""
     }
   ]
