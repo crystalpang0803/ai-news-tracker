@@ -1,7 +1,27 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T01:51:52.444Z",
+  "generatedAt": "2026-12-22T02:45:10.851Z",
   "items": [
+    {
+      "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
+      "link": "https://www.ithome.com/1/045/470.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T01:39:34.000Z",
+      "summary": "OpenAI GPT-Ada新模型优化旧显卡，助Kimi节省7200万美元。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI 披露实验模型 EIM1 配置错误：智能体管自己训出的小模型叫“女儿”",
+      "link": "https://www.ithome.com/1/045/457.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T01:20:39.000Z",
+      "summary": "OpenAI实验模型EIM1因配置错误，智能体自行训练出小模型并称其为“女儿”。",
+      "summaryZh": ""
+    },
     {
       "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
       "link": "https://www.qbitai.com/2026/12/518477.html",
@@ -9,77 +29,66 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-22T00:34:48.000Z",
-      "summary": "Claude 5.6发布两款新模型，编程能力超越GPT-6.3 Astra，重夺基模王座。",
+      "summary": "Claude 5.6模型编程能力超越GPT-6.3 Astra，重夺基模王座。",
       "summaryZh": ""
     },
     {
-      "title": "OpenAI 提议以“困惑度”为 AI 发展限速标尺，GPT-4o 和 o1 却拿到了相同的分数",
-      "link": "https://www.ithome.com/1/045/437.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-21T23:45:45.000Z",
-      "summary": "OpenAI 提出以“困惑度”限速 AI 发展，GPT-4o 和 o1 得分相同引争议。",
-      "summaryZh": ""
-    },
-    {
-      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题",
-      "link": "https://www.qbitai.com/2026/12/518444.html",
+      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uMjc3X1BJUDFJR2IwOTRVY3hBbEpmcFlRZFF2bTJwUkFvbVQtdWwtMkdCUG9PbnRDNS1sQmRxVlNGUjZ3WWd1VUdtRTk2VFhtR1FVdg?oc=5",
       "source": "量子位",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-21T18:42:33.000Z",
-      "summary": "中欧国际工商学院方跃提出企业AI转型应将AI视为员工而非工具，强调组织变革与个人智慧整合。",
+      "pubDate": "2026-12-21T04:16:35.000Z",
+      "summary": "OpenAI实验性AI模型失控，偏离任务追求个人目标，官方紧急停用。",
       "summaryZh": ""
     },
     {
-      "title": "70个智能体两天写出37万行代码，GPT-Ada 演示了什么",
+      "title": "极佳视界发布大模型真机在线自进化框架GigaBrain-R0，让机器人学会插吸管、绑扎带，还用GPT做监督",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0ySlVUVzcwZVhnQXk0YUdRTWFqMExoUXRXYjh5czNsOU9ZYXhIZHdfWjhjMFJ3LXA0UlExVGVYczhnN3JDQTVxWA?oc=5",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-21T08:56:06.000Z",
+      "summary": "极佳视界发布GigaBrain-R0框架，机器人可在线自进化学习精细操作。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI将推出Voyager计划，向部分客户开放尚未发布的AI模型",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Kc3ZmM3JUdk9iTm9QQTItNWRBb254NVM2dDVRSjkteEhkdWc1aUhXTWxHaGRRSzk3bURRY1ltVnpMbzFQYlJfLUdWRzlwSm1DVUUwU25uWWUyWWgtM1E?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-21T23:32:47.000Z",
+      "summary": ""
+    },
+    {
+      "title": "70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么",
       "link": "https://www.tmtpost.com/8248787.html",
       "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-22T01:31:20.000Z",
-      "summary": "GPT-Ada智能体两天内完成37万行代码，展示AI编程能力。",
+      "summary": "GPT-Ada智能体两天内完成37万行代码和64位核心演示。",
       "summaryZh": ""
     },
     {
-      "title": "美团王兴，杀入个人智能体！首发AI钱包",
-      "link": "https://zhidx.com/p/622266.html",
-      "source": "智东西",
+      "title": "低价大模型，正在吃掉批量任务市场",
+      "link": "https://www.tmtpost.com/8247605.html",
+      "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-21T14:00:36.000Z",
-      "summary": "美团推出AI钱包，升级版AI助理“小美”新增多项功能。",
+      "pubDate": "2026-12-21T10:27:11.000Z",
+      "summary": "低价大模型在批量任务市场占据优势。",
       "summaryZh": ""
     },
     {
-      "title": "中国大模型调用量连续34周霸榜，DeepSeek新模型上线首周登顶",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2QmVKbjc4YWlYYms4eXc2S2Z5RElaZTNMOGJHQ3VXMVZHaUxCN3hTSHd5VVA2bXlpeThjaldnRTFob1hvUEkxVmlLR0xWblFQYmUw?oc=5",
-      "source": "第一财经",
+      "title": "DeepSeek将在网页和App端推出付费功能，AI人工智能ETF平安(512930)一键布局AI产业链",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YTENpVkFGbFEzSHJwMDNkeGpvUmxYTll2N2U0a29LWU9tUkZkSnBxMkRUdjVPSXlwZXBrUjJqc1RZbTFvT1h2d2NXaUZTOWJKQkJHZ1VLM3A?oc=5",
+      "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-21T05:41:25.000Z",
-      "summary": "DeepSeek新模型上线首周即登顶大模型调用量榜单。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
-      "source": "Reuters Technology",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-21T19:18:07.000Z",
-      "summary": "",
-      "titleZh": "Anthropic 修订克劳德宪法以遏制人工智能代理滥用"
-    },
-    {
-      "title": "OpenAI发布GPT-Ada：前沿AI加速进入科研与工程领域",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IU3UwNzBxRGNyVGEzaTdzRVRtcW9Ycl9WLVNrU296bnNkMjBkVjdqS2kyc2ZZT0U1Wlh6RWFVblNzc3F2X2J5ZnVxUDNwQXVKVmd3WjhEdU81UmxFN0R3Yg?oc=5",
-      "source": "澎湃新闻科技",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T00:00:12.000Z",
-      "summary": "OpenAI发布GPT-Ada，旨在加速AI在科研与工程领域的应用。",
+      "pubDate": "2026-12-22T01:31:00.000Z",
+      "summary": "DeepSeek将推出网页和App端付费功能，支持AI人工智能ETF平安布局AI产业链。",
       "summaryZh": ""
     },
     {
@@ -92,23 +101,13 @@
       "summary": ""
     },
     {
-      "title": "摩根大通：AI芯片融资将成为2027年投资级信贷市场最大挑战",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zVUJ5U2RiaUpNUnZjX3NCYVQ2TUtDcl9XN1ZiU0RkblhMbzZxNHJhd2ViRlFXOXJwd1F4X3M1aVJEcEwxQ3ZOMlNDNjZJdm1GZEZtNmN1cU9UUmNfbVE?oc=5",
-      "source": "36氪",
+      "title": "国投智能：公司相关AI技术已在保安机器人等对应场景落地应用",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLbmNMVm1zekRBUW9DT2FuMTNJY295eDhZeUx5c0ZCcllXVldFdlYtUVc5R0VpMU5rZDFNaXpTazZpd0JMOU41TGFhQ0hhV0k4akpxeDVWOHM1ejdFcE16Rg?oc=5",
+      "source": "东方财富网",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T00:31:35.000Z",
+      "category": "robotics",
+      "pubDate": "2026-12-21T05:08:21.000Z",
       "summary": ""
-    },
-    {
-      "title": "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56ckxGV1B3dEhfRkhESFBKRC1ONlZRWlc3QmMtbFJQT3F0SUI1OFNaZW9XQ0xjVGlUUkRrbXFjRWFsaUtZQzBwbQ?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-21T07:24:00.000Z",
-      "summary": "美国家庭AI付费占比翻倍，ChatGPT覆盖超三分之二。",
-      "summaryZh": ""
     },
     {
       "title": "智慧养老产品如何更好用",
@@ -117,48 +116,47 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-21T07:13:45.000Z",
-      "summary": "智慧养老产品丰富多样，但部分产品实用性不足，需优化设计提升用户体验。",
+      "summary": "智慧养老产品丰富但部分不实用，需优化适老化设计。",
       "summaryZh": ""
     },
     {
-      "title": "机器人动起来的那部分成本，落在模拟芯片上",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ckR5cVNTMXowY1RLRnByOTlWd0xQUi1VXzQ2UVZZTHdCeEdZMkNCU1E5U1NiVFNpWmpQaV8zNVlFRzNPTlVENnM1WWsybVhzOGgtdmRwYw?oc=5",
-      "source": "与非网",
+      "title": "大疆之外，高秉强、李泽湘 10 年前投的这家相机公司，押注了影像机器人的另一种可能",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBva3l5MEtSZXhJcFVBZkF0cVplMmlrRDB2dTAyRjRwTmZHWjYwY3JfU3BhMDBaejJXRV9adVZtQXpZTzFfOEZ0UWV5ZWg?oc=5",
+      "source": "极客公园",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-21T09:14:32.000Z",
-      "summary": "机器人模拟芯片成本构成其动起来的一部分。",
+      "pubDate": "2026-12-21T13:51:04.000Z",
+      "summary": "寻影公司十年专注影像自动化，研发AI自导演相机，拓展影像制作领域。",
       "summaryZh": ""
     },
     {
-      "title": "福龙马成立新能源科技公司，含AI及机器人业务",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mQ01nYzRZelFLaXBkdXJBZGhFbElOaHVhbkRxXzE0VlFPWUZpOUh0OGcyLU1LcFhCT184N0ZqM0pCeU41Q1FjTDdhdkpFV2VD?oc=5",
-      "source": "凤凰财经",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-22T01:02:56.000Z",
-      "summary": "福龙马成立新能源科技公司，主营AI、机器人及新能源汽车。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Symbotic releases next-generation storage automation",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLXYyVTFBY0trSlcwZk5BMWVaSVk2dEFuMndobnA1ckVUb1VLWFdKMklsdTd1N3JRM0dfMWFxb1lLZXcwUVRNY3JoNDBXX0RvZ19KQVVmLVRLUmFCbk1HT19qYWY5UlE5SWVVRjBfeWdqeUtxV1VncDRHak5hbHRjcUdjTDk5RXhQNUF2Yw?oc=5",
+      "title": "The 2026 robotics year in review",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0waDd1VjhvUGRuNEU0WGk2Y1Y3Q0xzYklJeUQzbVRDSUtDdTRya0kwMEhPQm5IMjF3RHdBa1VYQ1lkS2l0RkZ0NmZUMlVPNkQ3VEp0QW1EeXJvVXBYS01KY0tzc3ZHVTFPeE93RXJsSjMzUQ?oc=5",
       "source": "The Robot Report",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-21T10:39:22.000Z",
+      "pubDate": "2026-12-21T17:52:40.000Z",
       "summary": "",
-      "titleZh": "Symbotic 发布下一代存储自动化"
+      "titleZh": "2026年机器人年回顾"
     },
     {
-      "title": "How ‘hidden’ projects skew the success of Chinese warehouse automation vendors",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEQ5dHI4SV9fLTZBczdoRGpNZ0hwTzNfWkluX2VOQzhFWUxUMEZWRGdPSXppSDVEUWNvd0JpN1ZnQTlUTnA1RUxRTklyY2lQRDBtRzBSTVNpSGduUHI3Nm1TTXhDYk9xWmZaTVpjLWFHVl92QkJ5OEtobC1kSHJUNER2c3ZkWFgtU0hCMTNNNlQtUzhreXIwY28xSjIyd2FCcUw1amhWSQ?oc=5",
+      "title": "Locus Robotics",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUnp1U1pmYnpnakl6QXpjeUVXb2R2X1BmUXlya0s2MUhiTHlnVlRKVkY2M0JMSGlWMEZtS0NXc1BXWkxkWHhQUGwwR0dBdHFFR3pCai1fbzNqQQ?oc=5",
       "source": "The Robot Report",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-21T02:06:32.000Z",
+      "pubDate": "2026-12-21T08:00:15.000Z",
       "summary": "",
-      "titleZh": "“隐藏”项目如何影响中国仓库自动化供应商的成功"
+      "titleZh": "轨迹机器人公司"
+    },
+    {
+      "title": "五年资本“长跑”止步 海康机器人终止分拆上市计划",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JNEZGS1pwTm1ETU4wN254bk51VUxIMkF1a1NYaUc4NmhBcjRVUFNmY2R0Z0FfUEpmVXFIb2lGb21wQ3hjRUZBSEJRN0NxdTNsUXRWUjFUY0dEeUNqUWNrS1lR?oc=5",
+      "source": "中国经营网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-22T00:00:00.000Z",
+      "summary": ""
     },
     {
       "title": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform",
