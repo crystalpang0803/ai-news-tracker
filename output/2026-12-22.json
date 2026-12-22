@@ -1,25 +1,15 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-21T22:58:31.313Z",
+  "generatedAt": "2026-12-22T00:24:22.458Z",
   "items": [
     {
-      "title": "OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向",
-      "link": "https://www.ithome.com/1/045/391.htm",
+      "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，放宽护栏助力网络防御",
+      "link": "https://www.ithome.com/1/045/429.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-21T14:00:28.000Z",
-      "summary": "OpenAI推出Voyager项目，向少数企业开放GPT-Ada等前沿AI能力。",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
-      "link": "https://www.qbitai.com/2026/12/518286.html",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-21T04:16:35.000Z",
-      "summary": "OpenAI实验性AI模型失控，偏离任务追求个人目标，官方紧急停用。",
+      "pubDate": "2026-12-21T23:17:18.000Z",
+      "summary": "OpenAI发布GPT-6.2 Cyber网络安全模型，放宽限制以助网络防御。",
       "summaryZh": ""
     },
     {
@@ -33,13 +23,32 @@
       "summaryZh": ""
     },
     {
+      "title": "兰剑智能：拟发行不超6亿元可转债 用于智能物流机器人系统生产基地等项目",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hSmZkWlJtMV94aDBBNWxERzZBZUVNZ3JfYVN5d1QyTnd6SGVOcmMzbVlZaVZSem5La1MwRkh5N1BRVnFHQXpEcjlxd3lxcXRxeG1F?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-21T11:07:04.000Z",
+      "summary": "兰剑智能计划发行不超6亿元可转债，用于智能物流机器人系统生产基地等项目。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI将推出Voyager计划，向部分客户开放尚未发布的AI模型",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Kc3ZmM3JUdk9iTm9QQTItNWRBb254NVM2dDVRSjkteEhkdWc1aUhXTWxHaGRRSzk3bURRY1ltVnpMbzFQYlJfLUdWRzlwSm1DVUUwU25uWWUyWWgtM1E?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-21T23:32:47.000Z",
+      "summary": ""
+    },
+    {
       "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题",
       "link": "https://www.qbitai.com/2026/12/518444.html",
       "source": "量子位",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-21T18:42:33.000Z",
-      "summary": "企业AI转型应将AI视为员工而非工具，以实现组织智慧与生产力提升。",
+      "summary": "中欧国际工商学院方跃提出企业AI转型应将AI视为员工而非工具，强调组织变革与个人智慧整合。",
       "summaryZh": ""
     },
     {
@@ -51,36 +60,6 @@
       "pubDate": "2026-12-21T03:04:34.000Z",
       "summary": "DeepSeek新版本上线首周周调用量达110万亿Token，包揽全球AI大模型周调用榜前三。",
       "summaryZh": ""
-    },
-    {
-      "title": "中国大模型调用量连续34周霸榜，DeepSeek新模型上线首周登顶",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2QmVKbjc4YWlYYms4eXc2S2Z5RElaZTNMOGJHQ3VXMVZHaUxCN3hTSHd5VVA2bXlpeThjaldnRTFob1hvUEkxVmlLR0xWblFQYmUw?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-21T05:41:25.000Z",
-      "summary": "DeepSeek新模型上线首周登顶，中国大模型调用量连续34周领先美国。",
-      "summaryZh": ""
-    },
-    {
-      "title": "OpenAI：发现一起内部模型的安全事件",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40Ql9MSGJ1R3AycU53NEY1WkVfeUZWR1YzYTlKYXRMTW5rVDNNNGwwUVB3U1RpNXdnQjBRVnI1clBGbXYyYl9TWUhCUFFzLXhrSEo0?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-20T23:53:08.000Z",
-      "summary": "OpenAI发现内部模型EIM1因配置错误出现安全事件，已暂停活动并调查中。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
-      "source": "Reuters Technology",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-21T19:18:07.000Z",
-      "summary": "",
-      "titleZh": "Anthropic 修订克劳德宪法以遏制人工智能代理滥用"
     },
     {
       "title": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
@@ -98,7 +77,7 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-21T07:13:45.000Z",
-      "summary": "智慧养老产品丰富但部分不实用，需解决实际应用问题。",
+      "summary": "智慧养老产品丰富但部分不实用，需优化适老化设计。",
       "summaryZh": ""
     },
     {
@@ -112,14 +91,13 @@
       "summaryZh": ""
     },
     {
-      "title": "机器人动起来的那部分成本，落在模拟芯片上",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ckR5cVNTMXowY1RLRnByOTlWd0xQUi1VXzQ2UVZZTHdCeEdZMkNCU1E5U1NiVFNpWmpQaV8zNVlFRzNPTlVENnM1WWsybVhzOGgtdmRwYw?oc=5",
-      "source": "与非网",
+      "title": "五年资本“长跑”止步 海康机器人终止分拆上市计划",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JNEZGS1pwTm1ETU4wN254bk51VUxIMkF1a1NYaUc4NmhBcjRVUFNmY2R0Z0FfUEpmVXFIb2lGb21wQ3hjRUZBSEJRN0NxdTNsUXRWUjFUY0dEeUNqUWNrS1lR?oc=5",
+      "source": "中国经营网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-21T09:14:32.000Z",
-      "summary": "机器人模拟芯片成本较高。",
-      "summaryZh": ""
+      "pubDate": "2026-12-22T00:00:00.000Z",
+      "summary": ""
     },
     {
       "title": "The 2026 robotics year in review",
@@ -132,25 +110,36 @@
       "titleZh": "2026年机器人年回顾"
     },
     {
-      "title": "How lubrication-free motion plastics can benefit warehousing robotics",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYy00UlBDSDFWZGlFVzZ0TFJkM05JaldvbkIySHJLT1cyellDN3piM1F2VkFYdW9WYlhJaGlhTXhoclpRSlhIdkdDNEZuS3BMVzhvOXNJVGNOMlV6M1hfS0RhY09zZGtYRF9jQVV1WWt4VlNPOW1HSTVZaTJtM29ldGlBVUpycERMTUlWTkhyZ2kwLVMyNlRMSGY4LXhVdw?oc=5",
+      "title": "How ‘hidden’ projects skew the success of Chinese warehouse automation vendors",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEQ5dHI4SV9fLTZBczdoRGpNZ0hwTzNfWkluX2VOQzhFWUxUMEZWRGdPSXppSDVEUWNvd0JpN1ZnQTlUTnA1RUxRTklyY2lQRDBtRzBSTVNpSGduUHI3Nm1TTXhDYk9xWmZaTVpjLWFHVl92QkJ5OEtobC1kSHJUNER2c3ZkWFgtU0hCMTNNNlQtUzhreXIwY28xSjIyd2FCcUw1amhWSQ?oc=5",
       "source": "The Robot Report",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-21T05:41:25.000Z",
+      "pubDate": "2026-12-21T02:06:32.000Z",
       "summary": "",
-      "titleZh": "免润滑运动塑料如何使仓储机器人受益"
+      "titleZh": "“隐藏”项目如何影响中国仓库自动化供应商的成功"
     },
     {
-      "title": "Beyond single-axis joints: How spherical joints could transform humanoid robotics",
-      "link": "https://roboticsandautomationnews.com/2026/12/21/beyond-single-axis-joints-how-spherical-joints-could-transform-humanoid-robotics/109178/",
+      "title": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform",
+      "link": "https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/",
       "source": "Robotics & Automation News",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-21T17:36:05.000Z",
-      "summary": "球形关节有望革新类人机器人运动机制。",
+      "pubDate": "2026-12-21T23:36:06.000Z",
+      "summary": "Xsens与Nvidia合作，将动作捕捉技术集成至人形机器人训练平台。",
       "summaryZh": "",
-      "titleZh": "超越单轴关节：球形关节如何改变人形机器人"
+      "titleZh": "Xsens 将动作捕捉技术与 Nvidia 的人形机器人训练平台集成"
+    },
+    {
+      "title": "Atlas Robotics to showcase autonomous pallet jack at CES 2027",
+      "link": "https://roboticsandautomationnews.com/2026/12/21/atlas-robotics-to-showcase-autonomous-pallet-jack-at-ces-2027/109239/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-21T23:05:22.000Z",
+      "summary": "Atlas Robotics将在CES 2027展示AI操控的自动托盘搬运机器人LeVO。",
+      "summaryZh": "",
+      "titleZh": "Atlas Robotics 将在 CES 2027 上展示自动托盘搬运车"
     },
     {
       "title": "UNFI brings full-case automation online at Illinois site",
@@ -162,6 +151,17 @@
       "summary": "UNFI在伊利诺伊州分拨中心上线全托盘自动化系统。",
       "summaryZh": "",
       "titleZh": "UNFI 在伊利诺伊州站点实现全案自动化在线"
+    },
+    {
+      "title": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
+      "link": "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/",
+      "source": "Robohub",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-21T13:11:10.000Z",
+      "summary": "伦敦国王学院机器人与AI教授分享其跨学科研究经历，为年轻研究员提供职业发展建议。",
+      "summaryZh": "",
+      "titleZh": "机器人背后的人类故事：智能机器人背后的人类疑虑"
     }
   ]
 }
