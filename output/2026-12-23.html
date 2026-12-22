@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI & 机器人日报 · 2026-12-23</title>
+<style>
+  :root{color-scheme:light;--ink:#14171c;--muted:#6b7280;--line:#e7e9ec;--bg:#f2f3f5;--card:#ffffff;--accent:#e5484d;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  .topbar{background:#111418;color:#fff;border-bottom:3px solid var(--accent);}
+  .topbar-inner{max-width:1120px;margin:0 auto;padding:0.95rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  .brand{font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:0.5rem;}
+  .brand .dot{color:var(--accent);}
+  .masthead-meta{font-size:0.8rem;color:#a9afb8;font-variant-numeric:tabular-nums;}
+  .nav{max-width:1120px;margin:0 auto;padding:0.6rem 1.5rem;display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;font-size:0.82rem;}
+  .nav a,.nav input{background:#fff;border:1px solid var(--line);border-radius:8px;padding:0.35rem 0.85rem;color:#374151;font-weight:600;transition:all .15s;}
+  .nav a:hover{border-color:var(--accent);color:var(--accent);}
+  .nav .spacer{flex:1;}
+  .wrap{max-width:1120px;margin:0 auto;padding:1.4rem 1.5rem 3rem;}
+
+  .hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.7rem 1.9rem;box-shadow:0 1px 2px rgba(16,24,40,.05);}
+  .hero .kicker{display:inline-flex;align-items:center;gap:.4rem;font-size:0.72rem;font-weight:800;letter-spacing:.08em;color:#fff;background:var(--accent);padding:0.24rem 0.65rem;border-radius:6px;margin-bottom:0.9rem;}
+  .hero h2{font-size:1.75rem;line-height:1.25;font-weight:800;letter-spacing:-0.015em;}
+  .hero .trans{margin-top:0.5rem;}
+  .hero .head{margin-top:0.95rem;}
+
+  /* Sticky jump-tab bar */
+  .tabs{position:sticky;top:0;z-index:20;display:flex;gap:0.5rem;flex-wrap:wrap;background:var(--bg);padding:0.8rem 0 0.7rem;margin:0.8rem 0 0.2rem;border-bottom:1px solid var(--line);}
+  .tab{background:#fff;border:1px solid var(--line);border-radius:999px;padding:0.5rem 1.05rem;font-family:inherit;font-size:0.94rem;font-weight:700;color:#4b5563;cursor:pointer;display:flex;align-items:center;gap:0.5rem;transition:all .15s;}
+  .tab:hover{border-color:#c7cbd1;color:var(--ink);}
+  .tab .ic{font-size:1rem;}
+  .tab .n{font-size:0.72rem;font-weight:800;opacity:.65;font-variant-numeric:tabular-nums;}
+  .tab.active{color:#fff;border-color:transparent;box-shadow:0 2px 8px rgba(16,24,40,.12);}
+  .tab.active .n{opacity:.95;}
+  .tab[data-cat="ai"].active{background:#2563eb;}
+  .tab[data-cat="robotics"].active{background:#7c3aed;}
+  .tab[data-cat="application"].active{background:#0d9488;}
+
+  /* Stacked sections */
+  .section{scroll-margin-top:72px;margin-top:1.7rem;}
+  .sec-head{display:flex;align-items:center;gap:0.5rem;margin-bottom:0.95rem;font-size:1.18rem;font-weight:800;letter-spacing:-0.01em;}
+  .sec-head .bar{width:4px;height:1.2rem;border-radius:2px;flex:none;}
+  .sec-head .ic{font-size:1.15rem;}
+  .sec-head .n{margin-left:0.15rem;font-size:0.74rem;font-weight:800;color:var(--muted);background:#eceef1;border-radius:999px;padding:0.08rem 0.55rem;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;}
+
+  .item{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0.95rem 1.1rem;transition:border-color .15s,box-shadow .15s,transform .15s;}
+  .item:hover{border-color:#d3d6db;box-shadow:0 6px 18px rgba(16,24,40,.07);transform:translateY(-1px);}
+  .head{display:flex;align-items:center;gap:0.45rem;font-size:0.74rem;color:var(--muted);margin-bottom:0.5rem;}
+  .head .cdot{width:7px;height:7px;border-radius:50%;flex:none;}
+  .head .src{font-weight:700;color:#4b5563;}
+  .head .sep{color:#cbd0d6;}
+  .head .time{color:#9aa1ab;font-variant-numeric:tabular-nums;}
+  .title{font-size:1.02rem;font-weight:680;line-height:1.42;color:var(--ink);display:block;}
+  .item:hover .title{color:var(--accent);}
+  .trans{display:block;margin-top:0.4rem;font-size:0.85rem;line-height:1.5;color:#8b9199;font-style:italic;}
+  .trans b{font-style:normal;font-weight:700;color:#9aa1ab;background:#f1f2f4;padding:0.02rem 0.4rem;border-radius:4px;margin-right:0.45rem;font-size:0.72rem;letter-spacing:.02em;}
+  .desc{margin-top:0.5rem;font-size:0.85rem;line-height:1.55;color:#565d68;}
+  .hero .desc{font-size:0.98rem;color:#3a4150;margin-top:0.65rem;}
+
+  footer{max-width:1120px;margin:0 auto;padding:1.5rem;text-align:center;color:#9aa1ab;font-size:0.78rem;border-top:1px solid var(--line);}
+  @media(max-width:760px){.grid{grid-template-columns:1fr;}.hero h2{font-size:1.35rem;}.wrap{padding:1rem;}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+  <a href="../index.html" class="brand"><span class="dot">●</span> AI &amp; 机器人日报</a>
+  <span class="masthead-meta">2026-12-23 · 每日精选 22 条</span>
+</div></div>
+<div class="nav">
+  <a href="../index.html">🏠 首页</a>
+  <a href="2026-12-22.html">← 前一天</a>
+  <a href="2026-12-24.html">后一天 →</a>
+  <span class="spacer"></span>
+  <input type="date" value="2026-12-23" onchange="if(this.value)window.location.href=this.value+'.html'">
+</div>
+<div class="wrap">
+  <div class="hero"><span class="kicker">🔥 今日头条</span><h2><a href="https://www.tmtpost.com/8249438.html" target="_blank" rel="noopener">硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？</a></h2><p class="desc">Anthropic发布Claude 5.6双模型，性能提升引发安全限制争议。</p><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">钛媒体</span><span class="sep">·</span><span class="time">2026-12-22</span></div></div>
+  <div class="tabs"><a class="tab active" data-cat="ai" href="#sec-ai"><span class="ic">🖥️</span>AI 人工智能<span class="n">8</span></a><a class="tab" data-cat="robotics" href="#sec-robotics"><span class="ic">🤖</span>机器人<span class="n">12</span></a><a class="tab" data-cat="application" href="#sec-application"><span class="ic">🏪</span>商业应用<span class="n">1</span></a></div>
+  <section class="section" id="sec-ai" data-cat="ai">
+      <div class="sec-head"><span class="bar" style="background:#2563eb"></span><span class="ic">🖥️</span>AI 人工智能<span class="n">8 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jM294ajlUWlczamlGSGhJSGg0a3dfVUNlQ2EwclVxcHk0M0JTVHNST0pERUhYdzhjaHBnRkNyU2drNzVUZFRVWldTeGFadEZoVlVZeHpOcmQtVEE?oc=5" target="_blank" rel="noopener">豆包工作最新接入Kimi K3.2 Flash大模型</a></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">智东西</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://zhidx.com/p/622896.html" target="_blank" rel="noopener">又一国产决策模型开源，游戏对战打赢OpenAI谷歌，支持1000万上下文</a><p class="desc">国产决策模型Reflex 4开源，支持1000万上下文，游戏对战击败OpenAI谷歌。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">智东西</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://zhidx.com/p/622529.html" target="_blank" rel="noopener">刚发完GPT-Ada，OpenAI又掏出最强“白帽黑客”！</a><p class="desc">OpenAI发布GPT-Ada后，再推网络安全模型GPT-6.2 Cyber，在漏洞挖掘和修复方面表现卓越。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">钛媒体</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://www.tmtpost.com/8248849.html" target="_blank" rel="noopener">雷军赶上AI大模型的末班车</a><p class="desc">雷军推动小米大模型MiMo独立融资，寻求500亿元规模。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://www.ithome.com/1/045/990.htm" target="_blank" rel="noopener">AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元</a><p class="desc">AI 订阅高昂成本催生黑市，初创公司损失超4100万美元。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">新浪财经</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://news.google.com/rss/articles/CBMif0FVX3lxTFB4aXNKU1ltVVM3djZkLTJ2dXpXSnFSNHRRa3Baa0Z1OFNJNFFtYjBDcGFUZGE4RS1QcWVTZ0dqRDhNLVVEZlN4anhNRHBfQVpzbTZQbmVJNllZc0lseU5kOEtuTHZtMnhNcUZ0ZGNzWW5mUWlZcVg0TkR6cmFnR2s?oc=5" target="_blank" rel="noopener">TIC2026上的智能体与大模型：TCL的AI如何落地</a><p class="desc">TCL在TIC2026上展示AI在智能制造和智能生活领域的应用案例。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">21财经</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUd4UFdTNWtVZVVfeFpwbjZFTmpvLXpYYzZrYTJETXEtZXROenQwRm5qc1cxbkFFVWstdWFQbVN3MkZ3Y2oyZ1Bna1ZFeGZMUlJYaDRIekY4MEtGdzNrRWdhdkpUd3QxT00yMXE1eVJxNFlFNmlpZi04enVPWEhaSWlpVkNxZng5azEtaA?oc=5" target="_blank" rel="noopener">魔法原子机器人今年两度换帅；谷歌AI安全负责人辞职后预警：AI竞赛恐酿“切尔诺贝利”式灾难；OpenAI高管否认GPT-6.3 Astra降智</a><p class="desc">魔法原子机器人今年两度换帅，谷歌AI安全负责人辞职预警AI竞赛风险，OpenAI高管否认GPT-6.3降智。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GUzJ4S0stVkpFV3I1OGFWMXhFcnoyYUZzTDZ2a0g5S25WVFgxa1c0VHZrMmNOZ01fRjIxLVU4MWhqX3E5MjVIVjRaemQxekZh?oc=5" target="_blank" rel="noopener">昆仑万维音乐大模型 Mureka V9.6再度位列AA榜全球第一</a></div></div>
+    </section><section class="section" id="sec-robotics" data-cat="robotics">
+      <div class="sec-head"><span class="bar" style="background:#7c3aed"></span><span class="ic">🤖</span>机器人<span class="n">12 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">量子位</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://www.qbitai.com/2026/12/518834.html" target="_blank" rel="noopener">模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人</a><p class="desc">自变量机器人基于WALL-B模型设计出三种机器人，实现模型决定硬件的新时代。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">量子位</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://www.qbitai.com/2026/12/518852.html" target="_blank" rel="noopener">厘清智能发布Litchi World，推动机器人训练环境随任务扩展</a><p class="desc">厘清智能发布Litchi World，推动机器人训练环境随任务扩展，实现物理仿真与机制复用。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">与非网</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PUWpwVFZ0Yld3NFRMWGRCX3JyWlRMeWUtNW1aOUdWUzhuVHF2cDJzMTNxQ1dfbUpoVGZCY2NwTFV5WFNtSWxWWUFDM2Y5dkpKSDVTamlkZw?oc=5" target="_blank" rel="noopener">与冠军对垒，英汉思如何卖给中产两万台网球机器人？</a><p class="desc">英汉思计划向中产销售两万台网球机器人。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">腾讯新闻</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pN3VyMXhqUEFiS19mTXRfZ1F2WHcyNDItUmdaT1AzRHVCcllaQ0JaRWNvMXduMVVwZ2RkQTloUTVGLWN3ZHRLajNtTnhUcUJYSC1MSGZB?oc=5" target="_blank" rel="noopener">英国考虑开征AI税，赶在利润从劳动者转向机器人之前</a><p class="desc">英国考虑开征AI税以应对公共财政缺口。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">中国经营网</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JNEZGS1pwTm1ETU4wN254bk51VUxIMkF1a1NYaUc4NmhBcjRVUFNmY2R0Z0FfUEpmVXFIb2lGb21wQ3hjRUZBSEJRN0NxdTNsUXRWUjFUY0dEeUNqUWNrS1lR?oc=5" target="_blank" rel="noopener">五年资本“长跑”止步 海康机器人终止分拆上市计划</a></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">新京报</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvQ0UtbFRLU2lSNTYxYlE3ZmdLeFlxajUtOFNoWk4tN3o2WTlRdkVGWkFqMUMwajNvLXNPYzM1T05nWkxKQy15eDR3WU5Db0w5Z1N4NGl0Nk8yZkRwQmRrbDVRQjk?oc=5" target="_blank" rel="noopener">百台机器人上岗，尚品宅配“超级星球家”探索人机共居新赛道</a><p class="desc">尚品宅配“超级星球家”启用百台机器人，探索人机共居新范式。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">The Robot Report</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://news.google.com/rss/articles/CBMikgFBVV95cUxORkpudTg1ZGc5bzFsZjZPVGhIdEMtMlhwbW5QMllvZ0RQWmJqUzBLdUh3Ti00NUc2QzY1cFBYMXpMQXl5M0k4eFNmOF84SzN6amNrcnU1NGlqakdMUmJmU2hUNDlROXpXSHp5Vi10VXllZjJVZnh2WnQyeWs1WVJCTG5BNk1XTFV3RG9uUFFqVVRyUQ?oc=5" target="_blank" rel="noopener">Skyline Robotics disrupting $40B window cleaning industry</a><span class="trans"><b>中文翻译</b>Skyline Robotics 颠覆价值 40B 美元的窗户清洁行业</span></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">The Robot Report</span><span class="sep">·</span><span class="time">2026-12-23</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNRjNubXl6MW01SWNLQzlJcVpTTWplQ0RpM2ZuZl8tSUF5dXRQbzMzSktHdFpfRHR5TFhPX19BbDB3eFdtQ08wcF9KcWdyLW5YUm0xaTVJcUxCRWp2QnQ5dzM3eUpsMjk2UGIzaWFndGZGTjhVVVNlVkhCNzRnX1NjM2NR?oc=5" target="_blank" rel="noopener">Five Pillars of Successful Robotics Adoption</a><span class="trans"><b>中文翻译</b>成功采用机器人技术的五个支柱</span></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Tech Xplore</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://techxplore.com/news/2026-12-ultrafast-kinodynamic-opportunities-robotics.html" target="_blank" rel="noopener">Research on ultrafast kinodynamic planning offers exciting opportunities for robotics</a><span class="trans"><b>中文翻译</b>超快运动动力学规划研究为机器人技术提供了令人兴奋的机会</span><p class="desc">超快动力学规划研究为机器人领域带来新机遇。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Robotics &amp; Automation News</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/" target="_blank" rel="noopener">Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform</a><span class="trans"><b>中文翻译</b>Xsens 将动作捕捉技术与 Nvidia 的人形机器人训练平台集成</span><p class="desc">Xsens与Nvidia合作，将动作捕捉技术集成至人形机器人训练平台。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Robotics &amp; Automation News</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://roboticsandautomationnews.com/2026/12/21/atlas-robotics-to-showcase-autonomous-pallet-jack-at-ces-2027/109239/" target="_blank" rel="noopener">Atlas Robotics to showcase autonomous pallet jack at CES 2027</a><span class="trans"><b>中文翻译</b>Atlas Robotics 将在 CES 2027 上展示自动托盘搬运车</span><p class="desc">Atlas Robotics将在CES 2027展示AI操控的自主托盘搬运机器人LeVO。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Supply Chain Dive</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/" target="_blank" rel="noopener">DHL Supply Chain ramps up robot use during peak season</a><span class="trans"><b>中文翻译</b>DHL 供应链在旺季增加机器人使用</span><p class="desc">DHL Supply Chain在旺季期间增加机器人使用，以提升效率并减少季节性员工需求。</p></div></div>
+    </section><section class="section" id="sec-application" data-cat="application">
+      <div class="sec-head"><span class="bar" style="background:#0d9488"></span><span class="ic">🏪</span>商业应用<span class="n">1 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#0d9488"></span><span class="src">科技日报</span><span class="sep">·</span><span class="time">2026-12-22</span></div><a class="title" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9rRjhlS3ozWkl5bnFkalNzZ1poMUdPbWEwRmx1ZjFzd05pUDA2NlNnWW5LRm1iSGptOVpHdzlHUWd6SW1NMVZpeDkzNjVnb0lBSzdWSE5ieFVKTExNUGNyR0JrMHdpVU1rM0k5bkhmNzY?oc=5" target="_blank" rel="noopener">AI数字人“上岗”推荐 青海大通“冬沐暖阳·金冬鸣春”冬春文旅启幕</a><p class="desc">青海大通启用AI数字人启幕冬春文旅活动，推动五地资源互补。</p></div></div>
+    </section>
+</div>
+<footer>数据来源：80+ 中英文科技与产业媒体（中文优先）· 自动生成于 2026/12/23 05:24:45（北京时间）</footer>
+<script>
+  (function(){
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+    var map = {}; tabs.forEach(function(t){ map[t.getAttribute('data-cat')] = t; });
+    var secs = Array.prototype.slice.call(document.querySelectorAll('.section'));
+    if(!secs.length || !('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var cat = en.target.getAttribute('data-cat');
+          tabs.forEach(function(x){ x.classList.remove('active'); });
+          if(map[cat]) map[cat].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-72px 0px -55% 0px', threshold: 0 });
+    secs.forEach(function(s){ obs.observe(s); });
+  })();
+</script>
+</body>
+</html>
