@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T23:57:56.281Z",
+  "generatedAt": "2026-12-23T01:29:22.525Z",
   "items": [
     {
       "title": "硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？",
@@ -13,13 +13,23 @@
       "summaryZh": ""
     },
     {
-      "title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
-      "link": "https://www.ithome.com/1/045/995.htm",
-      "source": "IT之家",
+      "title": "机器人“脑力”再加强！OpenAI推出GPT-Ada 多项测试跑赢旗舰模型Astra",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YTklhWDFtemhwUk9IXzFqR2ZpMzJvSEk3bmpYaWlsWk9VNEFZRUJwR0Vyb0FvTWU4Vi1zVW9DXzgyTzBIUXdfLQ?oc=5",
+      "source": "财联社",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-22T15:48:21.000Z",
-      "summary": "无锡首个华为昇腾950DT算力集群上线，支持DeepSeek、Kimi等大模型。",
+      "pubDate": "2026-12-22T02:10:00.000Z",
+      "summary": "OpenAI推出GPT-Ada，在多项测试中跑赢旗舰模型Astra。",
+      "summaryZh": ""
+    },
+    {
+      "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
+      "link": "https://www.ithome.com/1/046/038.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-23T00:49:21.000Z",
+      "summary": "软银与大和房屋测试人形机器人铺设地板，应对日本建筑业用工荒。",
       "summaryZh": ""
     },
     {
@@ -38,17 +48,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-22T11:57:36.000Z",
-      "summary": "国产决策模型Reflex 4开源，支持1000万上下文，游戏对战击败OpenAI谷歌模型。",
-      "summaryZh": ""
-    },
-    {
-      "title": "刚发完GPT-Ada，OpenAI又掏出最强“白帽黑客”！",
-      "link": "https://zhidx.com/p/622529.html",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T03:10:40.000Z",
-      "summary": "OpenAI发布GPT-Ada后，再推网络安全模型GPT-6.2 Cyber，提升漏洞挖掘和修复能力。",
+      "summary": "国产决策模型Reflex 4开源，支持1000万上下文，游戏对战击败OpenAI谷歌。",
       "summaryZh": ""
     },
     {
@@ -58,7 +58,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-22T17:50:44.000Z",
-      "summary": "GPT-Ada冲击VLA路线，大模型统治具身智能面临挑战。",
+      "summary": "GPT-Ada挑战VLA路线，大模型在具身智能领域影响深远。",
       "summaryZh": ""
     },
     {
@@ -78,16 +78,16 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-22T11:40:54.000Z",
-      "summary": "自变量机器人基于WALL-B模型设计出三种机器人，实现模型决定硬件。",
+      "summary": "自变量机器人基于WALL-B模型推出三种机器人，实现模型决定硬件的具身技术。",
       "summaryZh": ""
     },
     {
-      "title": "以色列将斥资8.77亿美元用于获取英伟达人工智能算力",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44cnU0Y1pndUg2WDdCWE1ieXJWTkd6SFNDSXBPSFgxc3djRDR1THhKX3REaURobjJQcTQxRmlHTGZrRnpmUlcydGZxQ0RhUFhhWXNiSlNaZUpXS2FNblpCaw?oc=5",
-      "source": "36氪",
+      "title": "OpenAI发布GPT-6.3 Astra，AI推断遮挡信息并触及密码安全边界",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94MVdaaFJqWUtzLW5scnpRVFlRY2xGcTlUcDVoOU5Hc3ExUGM5QUVDOFBvVjgwUDRoR2ZjejNRVUFfX3NOTkdBNWtjNkxnUG1vMlJQRQ?oc=5",
+      "source": "虎嗅",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-22T23:55:16.000Z",
+      "pubDate": "2026-12-22T11:00:37.000Z",
       "summary": ""
     },
     {
@@ -101,6 +101,16 @@
       "summaryZh": ""
     },
     {
+      "title": "魔法原子机器人今年两度换帅；谷歌AI安全负责人辞职后预警：AI竞赛恐酿“切尔诺贝利”式灾难；OpenAI高管否认GPT-6.3 Astra降智",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUd4UFdTNWtVZVVfeFpwbjZFTmpvLXpYYzZrYTJETXEtZXROenQwRm5qc1cxbkFFVWstdWFQbVN3MkZ3Y2oyZ1Bna1ZFeGZMUlJYaDRIekY4MEtGdzNrRWdhdkpUd3QxT00yMXE1eVJxNFlFNmlpZi04enVPWEhaSWlpVkNxZng5azEtaA?oc=5",
+      "source": "21财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T07:43:00.000Z",
+      "summary": "魔法原子机器人今年两度换帅，谷歌AI安全负责人辞职预警AI竞赛风险，OpenAI高管否认GPT-6.3降智。",
+      "summaryZh": ""
+    },
+    {
       "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
       "link": "https://www.qbitai.com/2026/12/518852.html",
       "source": "量子位",
@@ -108,6 +118,16 @@
       "category": "robotics",
       "pubDate": "2026-12-22T12:54:47.000Z",
       "summary": "厘清智能发布Litchi World，推动机器人训练环境扩展至多任务。",
+      "summaryZh": ""
+    },
+    {
+      "title": "人形机器人晶振怎么选？从主控板到运动控制的选型方案",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PeWx6UGZwRkItX3JpTHNUT215RV9zRmkyUjBpaV8wTDNtVm90U1ZvYlhUeVdmdVM0RE03amZpNFZVdnE5R1NuQ2JXbEQ2Mm50QTlvOWNTaw?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-22T02:14:16.000Z",
+      "summary": "人形机器人晶振选型需考虑主控板与运动控制方案。",
       "summaryZh": ""
     },
     {
@@ -121,6 +141,46 @@
       "summaryZh": ""
     },
     {
+      "title": "VIDEO: WYCA Robotics Security AMR",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xTjB5WVlYdUt5N29xdUcxakJDVGV5OWVlU1Q5bk9YeDlEcnhhdkZLa0QzMmVfemhfZjlnanlzV3R1TjExcG9PcFJ5WVc3OENXajk1cjl6R2ZBV3FCcDM0QlNfZm0zRnM3Q1lxRWJpUFJFdw?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-22T05:02:54.000Z",
+      "summary": "",
+      "titleZh": "视频：WYCA 机器人安全 AMR"
+    },
+    {
+      "title": "问界成为北京首批智能网联汽车保险试点车企：激光雷达、摄像头均在保障范围内",
+      "link": "https://www.ithome.com/1/046/045.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-23T01:14:14.000Z",
+      "summary": "问界成为北京首批智能网联汽车保险试点车企，激光雷达、摄像头等在保障范围内。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Skyline Robotics disrupting $40B window cleaning industry",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORkpudTg1ZGc5bzFsZjZPVGhIdEMtMlhwbW5QMllvZ0RQWmJqUzBLdUh3Ti00NUc2QzY1cFBYMXpMQXl5M0k4eFNmOF84SzN6amNrcnU1NGlqakdMUmJmU2hUNDlROXpXSHp5Vi10VXllZjJVZnh2WnQyeWs1WVJCTG5BNk1XTFV3RG9uUFFqVVRyUQ?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-22T10:35:07.000Z",
+      "summary": "",
+      "titleZh": "Skyline Robotics 颠覆价值 40B 美元的窗户清洁行业"
+    },
+    {
+      "title": "与冠军对垒，英汉思如何卖给中产两万台网球机器人？",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PUWpwVFZ0Yld3NFRMWGRCX3JyWlRMeWUtNW1aOUdWUzhuVHF2cDJzMTNxQ1dfbUpoVGZCY2NwTFV5WFNtSWxWWUFDM2Y5dkpKSDVTamlkZw?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-22T07:25:16.000Z",
+      "summary": "英汉思计划向中产销售两万台网球机器人。",
+      "summaryZh": ""
+    },
+    {
       "title": "英国考虑开征AI税，赶在利润从劳动者转向机器人之前",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pN3VyMXhqUEFiS19mTXRfZ1F2WHcyNDItUmdaT1AzRHVCcllaQ0JaRWNvMXduMVVwZ2RkQTloUTVGLWN3ZHRLajNtTnhUcUJYSC1MSGZB?oc=5",
       "source": "腾讯新闻",
@@ -131,42 +191,14 @@
       "summaryZh": ""
     },
     {
-      "title": "五年资本“长跑”止步 海康机器人终止分拆上市计划",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JNEZGS1pwTm1ETU4wN254bk51VUxIMkF1a1NYaUc4NmhBcjRVUFNmY2R0Z0FfUEpmVXFIb2lGb21wQ3hjRUZBSEJRN0NxdTNsUXRWUjFUY0dEeUNqUWNrS1lR?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-22T00:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Five Pillars of Successful Robotics Adoption",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRjNubXl6MW01SWNLQzlJcVpTTWplQ0RpM2ZuZl8tSUF5dXRQbzMzSktHdFpfRHR5TFhPX19BbDB3eFdtQ08wcF9KcWdyLW5YUm0xaTVJcUxCRWp2QnQ5dzM3eUpsMjk2UGIzaWFndGZGTjhVVVNlVkhCNzRnX1NjM2NR?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-22T18:33:45.000Z",
-      "summary": "",
-      "titleZh": "成功采用机器人技术的五个支柱"
-    },
-    {
       "title": "AI数字人“上岗”推荐 青海大通“冬沐暖阳·金冬鸣春”冬春文旅启幕",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rRjhlS3ozWkl5bnFkalNzZ1poMUdPbWEwRmx1ZjFzd05pUDA2NlNnWW5LRm1iSGptOVpHdzlHUWd6SW1NMVZpeDkzNjVnb0lBSzdWSE5ieFVKTExNUGNyR0JrMHdpVU1rM0k5bkhmNzY?oc=5",
       "source": "科技日报",
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-22T13:39:34.000Z",
-      "summary": "青海大通县启用AI数字人启幕冬春文旅活动，多地将冰雪资源和文化活动串联推广。",
+      "summary": "青海大通启用AI数字人推广冬春文旅活动。",
       "summaryZh": ""
-    },
-    {
-      "title": "易启未来余志勇：机器人商业化不一定要以替代人为目标",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nVFhBMndmbGNRRDJnNUh0d3piVE00OTNzY2VsNHdNa1VqU2JjVmw3TjFwWUpzbzhFcVAzbzNiZXd6WVFjd3ZWNEhSdHdjWlNlb0sxR1Juc3dpUFRuMWdWSVpB?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-22T11:50:00.000Z",
-      "summary": ""
     },
     {
       "title": "百台机器人上岗，尚品宅配“超级星球家”探索人机共居新赛道",
@@ -178,16 +210,6 @@
       "summary": ""
     },
     {
-      "title": "Mobile robot market slows, but growth to continue, says Interact Analysis",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVV9LSmtIQ1lNUjVwZXZhNHZBT21zdkpHVzZZM3pLdWx1eHBwTnZ3RkZfUzBERkhCT0l6UVpZOGFGUXA0U1lacXpuVG5PM0hQQXlCQ2xVM2hBbFJZUjFHSmVjX0dObGZ0TTlTQkxRNXluUXk2X3o2NkF5YkZXcFduOWhWcmdlUVpTTjJhS0drcG93X2pWemo4X20zUU5VczJtREF6Nml3?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-22T08:22:40.000Z",
-      "summary": "",
-      "titleZh": "Interact Analysis 表示，移动机器人市场放缓，但增长仍将持续"
-    },
-    {
       "title": "Research on ultrafast kinodynamic planning offers exciting opportunities for robotics",
       "link": "https://techxplore.com/news/2026-12-ultrafast-kinodynamic-opportunities-robotics.html",
       "source": "Tech Xplore",
@@ -197,17 +219,6 @@
       "summary": "超快动力学规划研究为机器人领域带来新机遇。",
       "summaryZh": "",
       "titleZh": "超快运动动力学规划研究为机器人技术提供了令人兴奋的机会"
-    },
-    {
-      "title": "Why precision timing is becoming increasingly important in humanoid robotics",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNlRRNGVjd21iWHJPREkyUTR4WDR1emZQVUg3WWVRNDlCQlZLbTFtYzZPNUZ4UTJIMy1WNmlkMm1pN01MbWtOM05sckFsTm9GUFZDeExXNzFPLWxRVmg3TUxqSkE3RkU5VWdiN2hNckl6QVJ2X3dmNmpxLVZpRDZhd0dTLXcxMFN1NDRTQUlkcThXdkNlQ3ZlajVBcmJMWEN5TS00Q19TYkRRdWtQdDZENUdnNFM5ZXlhUnlHQklLdGNjSk1SS2xQZDZrMlVQUQ?oc=5",
-      "source": "Robotics & Automation News",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-22T19:17:25.000Z",
-      "summary": "人形机器人领域对精密计时的重要性日益凸显。",
-      "summaryZh": "",
-      "titleZh": "为什么精确计时在人形机器人技术中变得越来越重要"
     }
   ]
 }
