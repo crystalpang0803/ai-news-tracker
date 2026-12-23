@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T01:29:22.525Z",
+  "generatedAt": "2026-12-23T02:57:13.889Z",
   "items": [
     {
       "title": "硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？",
@@ -13,32 +13,22 @@
       "summaryZh": ""
     },
     {
-      "title": "机器人“脑力”再加强！OpenAI推出GPT-Ada 多项测试跑赢旗舰模型Astra",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YTklhWDFtemhwUk9IXzFqR2ZpMzJvSEk3bmpYaWlsWk9VNEFZRUJwR0Vyb0FvTWU4Vi1zVW9DXzgyTzBIUXdfLQ?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T02:10:00.000Z",
-      "summary": "OpenAI推出GPT-Ada，在多项测试中跑赢旗舰模型Astra。",
-      "summaryZh": ""
-    },
-    {
       "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
       "link": "https://www.ithome.com/1/046/038.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-23T00:49:21.000Z",
-      "summary": "软银与大和房屋测试人形机器人铺设地板，应对日本建筑业用工荒。",
+      "summary": "软银与大和房屋测试人形机器人铺设地板，旨在缓解日本建筑业用工荒。",
       "summaryZh": ""
     },
     {
       "title": "大模型“跨界”新药研发，AI制药迈向工程化落地",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IQnpiRmVCdUlXeVFHTDBVQUVRcWlOUWJvOW4yTWZPVnJGUTI1b1puWTY0QWdJcG5zSjhiODROM0dsa3NRV3VQYmZ5dWNVcXhxdmM5c1Y3VlBvYzZoZmc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wQm5zUmZjZUhub3FHcXhDSVA1TElESlh1VjRaQ0lRdGh0U19rNFNKMFd4ak9EM0tfd3FRc2drSlRDeUJyelNsZWNwWjVMVVBqQmZvSXJaMkxEVWM?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-22T23:52:55.000Z",
+      "pubDate": "2026-12-22T07:30:00.000Z",
       "summary": ""
     },
     {
@@ -49,16 +39,6 @@
       "category": "ai",
       "pubDate": "2026-12-22T11:57:36.000Z",
       "summary": "国产决策模型Reflex 4开源，支持1000万上下文，游戏对战击败OpenAI谷歌。",
-      "summaryZh": ""
-    },
-    {
-      "title": "GPT-Ada冲击VLA路线，但大模型“统治”具身智能没那么简单",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIYzFtVmZ2aXdOY0FNSXZZN1lweEpscUJtOHNuRGhfTVlDVTNtNjd2enFsaW80aFdlV0NrMHRvU2JwOERxNThOajR2eUs0Ukl5Z0xr?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T17:50:44.000Z",
-      "summary": "GPT-Ada挑战VLA路线，大模型在具身智能领域影响深远。",
       "summaryZh": ""
     },
     {
@@ -78,7 +58,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-22T11:40:54.000Z",
-      "summary": "自变量机器人基于WALL-B模型推出三种机器人，实现模型决定硬件的具身技术。",
+      "summary": "自变量机器人基于WALL-B模型，推出轻量级服务机器人“椰仔”，实现软硬件协同进化。",
       "summaryZh": ""
     },
     {
@@ -97,7 +77,37 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-22T10:40:19.000Z",
-      "summary": "雷军推动小米大模型MiMo独立融资，寻求500亿元融资规模。",
+      "summary": "雷军推动小米大模型MiMo独立融资，寻求500亿元规模。",
+      "summaryZh": ""
+    },
+    {
+      "title": "佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行",
+      "link": "https://www.ithome.com/1/046/088.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-23T02:42:29.000Z",
+      "summary": "佰维发布首款AI SSD M350A，助力本地运行大型AI模型。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Kimi终于听劝了！新模型价格只剩旗舰零头，速度快得不像Kimi",
+      "link": "https://zhidx.com/p/622852.html",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T09:08:23.000Z",
+      "summary": "Kimi K3.2 Flash模型价格大幅下降，速度提升，性价比提升。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI向合作伙伴开放新模型GPT-Ada",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FYmVBY09LbVFDVkVUWm1CZ3FOek5GUFoyck1CQTByYnJPLVhsTk5jbGlCRGdhMUtYbFZvbThHODFJMTNWV0dRNXNmWTVIc0VUVlEyUk1xVWwtVy1PaTZXX2ttYjBlN2U1V2VKendoZVZBZFppUmswQUNXeXoydw?oc=5",
+      "source": "新华网科技",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T05:27:16.000Z",
+      "summary": "OpenAI推出Voyager计划，向合作伙伴开放新模型GPT-Ada。",
       "summaryZh": ""
     },
     {
@@ -111,26 +121,6 @@
       "summaryZh": ""
     },
     {
-      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-      "link": "https://www.qbitai.com/2026/12/518852.html",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-22T12:54:47.000Z",
-      "summary": "厘清智能发布Litchi World，推动机器人训练环境扩展至多任务。",
-      "summaryZh": ""
-    },
-    {
-      "title": "人形机器人晶振怎么选？从主控板到运动控制的选型方案",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PeWx6UGZwRkItX3JpTHNUT215RV9zRmkyUjBpaV8wTDNtVm90U1ZvYlhUeVdmdVM0RE03amZpNFZVdnE5R1NuQ2JXbEQ2Mm50QTlvOWNTaw?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-22T02:14:16.000Z",
-      "summary": "人形机器人晶振选型需考虑主控板与运动控制方案。",
-      "summaryZh": ""
-    },
-    {
       "title": "物理AI商业落地渐近，豪恩汽电机器人域控完成开发进入整机联测",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5d1dYRWRaQTlOcUdmaXplLTNxaG1EeXo5SzFYYVJlS255aC0zZkFzb0w2ZGw3RWJVMXRHSGRqeHN3N1haY3JVSkRFZGtCaVd1?oc=5",
       "source": "凤凰财经",
@@ -141,23 +131,41 @@
       "summaryZh": ""
     },
     {
+      "title": "券商前瞻2027年AI投资，国产算力产业链受青睐",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JWF9xR1diOXd0YVZ6UWJ6UG1aaUdnOG5IODBNZjh4NUJvaUE1Z01zeFFIbGRRcjBHWExKRE5Od2JZbnBJV2pfRWNfY1g1TW9yV1RaMWM3WFhhN1E?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T07:22:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "link": "https://www.qbitai.com/2026/12/518900.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-23T00:07:51.000Z",
+      "summary": "Claude Code之父Boris Cherny预测软件奇点到来，AI将超越人类编程速度。",
+      "summaryZh": ""
+    },
+    {
       "title": "VIDEO: WYCA Robotics Security AMR",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xTjB5WVlYdUt5N29xdUcxakJDVGV5OWVlU1Q5bk9YeDlEcnhhdkZLa0QzMmVfemhfZjlnanlzV3R1TjExcG9PcFJ5WVc3OENXajk1cjl6R2ZBV3FCcDM0QlNfZm0zRnM3Q1lxRWJpUFJFdw?oc=5",
       "source": "The Robot Report",
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-22T05:02:54.000Z",
-      "summary": "",
-      "titleZh": "视频：WYCA 机器人安全 AMR"
+      "summary": ""
     },
     {
-      "title": "问界成为北京首批智能网联汽车保险试点车企：激光雷达、摄像头均在保障范围内",
-      "link": "https://www.ithome.com/1/046/045.htm",
-      "source": "IT之家",
+      "title": "英国考虑开征AI税，赶在利润从劳动者转向机器人之前",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pN3VyMXhqUEFiS19mTXRfZ1F2WHcyNDItUmdaT1AzRHVCcllaQ0JaRWNvMXduMVVwZ2RkQTloUTVGLWN3ZHRLajNtTnhUcUJYSC1MSGZB?oc=5",
+      "source": "腾讯新闻",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-23T01:14:14.000Z",
-      "summary": "问界成为北京首批智能网联汽车保险试点车企，激光雷达、摄像头等在保障范围内。",
+      "pubDate": "2026-12-22T02:56:50.000Z",
+      "summary": "英国考虑开征AI税以应对利润转向机器人带来的财政缺口。",
       "summaryZh": ""
     },
     {
@@ -167,28 +175,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-22T10:35:07.000Z",
-      "summary": "",
-      "titleZh": "Skyline Robotics 颠覆价值 40B 美元的窗户清洁行业"
-    },
-    {
-      "title": "与冠军对垒，英汉思如何卖给中产两万台网球机器人？",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PUWpwVFZ0Yld3NFRMWGRCX3JyWlRMeWUtNW1aOUdWUzhuVHF2cDJzMTNxQ1dfbUpoVGZCY2NwTFV5WFNtSWxWWUFDM2Y5dkpKSDVTamlkZw?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-22T07:25:16.000Z",
-      "summary": "英汉思计划向中产销售两万台网球机器人。",
-      "summaryZh": ""
-    },
-    {
-      "title": "英国考虑开征AI税，赶在利润从劳动者转向机器人之前",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pN3VyMXhqUEFiS19mTXRfZ1F2WHcyNDItUmdaT1AzRHVCcllaQ0JaRWNvMXduMVVwZ2RkQTloUTVGLWN3ZHRLajNtTnhUcUJYSC1MSGZB?oc=5",
-      "source": "腾讯新闻",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-22T02:56:50.000Z",
-      "summary": "英国考虑开征AI税以应对利润转向机器人问题。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "AI数字人“上岗”推荐 青海大通“冬沐暖阳·金冬鸣春”冬春文旅启幕",
@@ -197,17 +184,8 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-22T13:39:34.000Z",
-      "summary": "青海大通启用AI数字人推广冬春文旅活动。",
+      "summary": "青海大通启用AI数字人启幕冬春文旅活动，推动五地资源互补。",
       "summaryZh": ""
-    },
-    {
-      "title": "百台机器人上岗，尚品宅配“超级星球家”探索人机共居新赛道",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvQ0UtbFRLU2lSNTYxYlE3ZmdLeFlxajUtOFNoWk4tN3o2WTlRdkVGWkFqMUMwajNvLXNPYzM1T05nWkxKQy15eDR3WU5Db0w5Z1N4NGl0Nk8yZkRwQmRrbDVRQjk?oc=5",
-      "source": "新京报",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-22T08:40:00.000Z",
-      "summary": ""
     },
     {
       "title": "Research on ultrafast kinodynamic planning offers exciting opportunities for robotics",
@@ -217,8 +195,27 @@
       "category": "robotics",
       "pubDate": "2026-12-22T12:40:04.000Z",
       "summary": "超快动力学规划研究为机器人领域带来新机遇。",
-      "summaryZh": "",
-      "titleZh": "超快运动动力学规划研究为机器人技术提供了令人兴奋的机会"
+      "summaryZh": ""
+    },
+    {
+      "title": "DHL Supply Chain ramps up robot use during peak season",
+      "link": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-22T14:00:00.000Z",
+      "summary": "DHL Supply Chain在旺季期间增加机器人使用，以提升效率并减少季节性招聘。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Quick Take: Double Those Robotics Timelines",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdHZscFVvb0VFRHNMZXVaVDdOYUJxSl95UWNnQ0t3Szd2V0duQ2xvN0o2QlpqMkk0eEYwT19ObEo4ZldUUnFzTzJSakRJcFItSjZvam9SSU1pNlVjM0xqRDhXOHJhd0d0Uld3NEVzZ2p5aWEtN0t0ZWpvUFRzQ0VWbGk1WDRKTmgt?oc=5",
+      "source": "Automation World",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-22T16:15:55.000Z",
+      "summary": "机器人技术发展周期较长，涉及大量资本投入和数据获取挑战。",
+      "summaryZh": ""
     }
   ]
 }
