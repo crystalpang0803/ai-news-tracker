@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T22:57:04.813Z",
+  "generatedAt": "2026-12-22T23:57:56.281Z",
   "items": [
     {
       "title": "硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？",
@@ -13,12 +13,22 @@
       "summaryZh": ""
     },
     {
-      "title": "豆包工作最新接入Kimi K3.2 Flash大模型",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jM294ajlUWlczamlGSGhJSGg0a3dfVUNlQ2EwclVxcHk0M0JTVHNST0pERUhYdzhjaHBnRkNyU2drNzVUZFRVWldTeGFadEZoVlVZeHpOcmQtVEE?oc=5",
+      "title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
+      "link": "https://www.ithome.com/1/045/995.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T15:48:21.000Z",
+      "summary": "无锡首个华为昇腾950DT算力集群上线，支持DeepSeek、Kimi等大模型。",
+      "summaryZh": ""
+    },
+    {
+      "title": "大模型“跨界”新药研发，AI制药迈向工程化落地",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IQnpiRmVCdUlXeVFHTDBVQUVRcWlOUWJvOW4yTWZPVnJGUTI1b1puWTY0QWdJcG5zSjhiODROM0dsa3NRV3VQYmZ5dWNVcXhxdmM5c1Y3VlBvYzZoZmc?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-22T11:01:18.000Z",
+      "pubDate": "2026-12-22T23:52:55.000Z",
       "summary": ""
     },
     {
@@ -28,7 +38,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-22T11:57:36.000Z",
-      "summary": "国产决策模型Reflex 4开源，支持1000万上下文，游戏对战击败OpenAI谷歌。",
+      "summary": "国产决策模型Reflex 4开源，支持1000万上下文，游戏对战击败OpenAI谷歌模型。",
       "summaryZh": ""
     },
     {
@@ -38,7 +48,27 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-22T03:10:40.000Z",
-      "summary": "OpenAI发布GPT-Ada后，再推网络安全模型GPT-6.2 Cyber，在漏洞挖掘和修复方面表现卓越。",
+      "summary": "OpenAI发布GPT-Ada后，再推网络安全模型GPT-6.2 Cyber，提升漏洞挖掘和修复能力。",
+      "summaryZh": ""
+    },
+    {
+      "title": "GPT-Ada冲击VLA路线，但大模型“统治”具身智能没那么简单",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIYzFtVmZ2aXdOY0FNSXZZN1lweEpscUJtOHNuRGhfTVlDVTNtNjd2enFsaW80aFdlV0NrMHRvU2JwOERxNThOajR2eUs0Ukl5Z0xr?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T17:50:44.000Z",
+      "summary": "GPT-Ada冲击VLA路线，大模型统治具身智能面临挑战。",
+      "summaryZh": ""
+    },
+    {
+      "title": "豆包工作最新接入Kimi K3.2 Flash大模型",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85c3lPTFI5eTU4NW5CTE04ellQd2o5OWx0bjhXTmlvelhkQnhSZVd1LUgzcFhZZ0NkSmpfNGV4NFlkTUl5N0pZdnFZYU12RkJDMmd3?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T12:11:17.000Z",
+      "summary": "豆包工作接入Kimi K3.2 Flash大模型，提升性能与速度。",
       "summaryZh": ""
     },
     {
@@ -48,8 +78,17 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-22T11:40:54.000Z",
-      "summary": "自变量机器人基于WALL-B模型推出三种机器人，实现模型决定硬件。",
+      "summary": "自变量机器人基于WALL-B模型设计出三种机器人，实现模型决定硬件。",
       "summaryZh": ""
+    },
+    {
+      "title": "以色列将斥资8.77亿美元用于获取英伟达人工智能算力",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44cnU0Y1pndUg2WDdCWE1ieXJWTkd6SFNDSXBPSFgxc3djRDR1THhKX3REaURobjJQcTQxRmlHTGZrRnpmUlcydGZxQ0RhUFhhWXNiSlNaZUpXS2FNblpCaw?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-22T23:55:16.000Z",
+      "summary": ""
     },
     {
       "title": "雷军赶上AI大模型的末班车",
@@ -62,62 +101,23 @@
       "summaryZh": ""
     },
     {
-      "title": "AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元",
-      "link": "https://www.ithome.com/1/045/990.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T15:29:57.000Z",
-      "summary": "AI订阅成本高催生黑市，初创公司损失超4100万美元。",
-      "summaryZh": ""
-    },
-    {
-      "title": "魔法原子机器人今年两度换帅；谷歌AI安全负责人辞职后预警：AI竞赛恐酿“切尔诺贝利”式灾难；OpenAI高管否认GPT-6.3 Astra降智",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUd4UFdTNWtVZVVfeFpwbjZFTmpvLXpYYzZrYTJETXEtZXROenQwRm5qc1cxbkFFVWstdWFQbVN3MkZ3Y2oyZ1Bna1ZFeGZMUlJYaDRIekY4MEtGdzNrRWdhdkpUd3QxT00yMXE1eVJxNFlFNmlpZi04enVPWEhaSWlpVkNxZng5azEtaA?oc=5",
-      "source": "21财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T07:43:00.000Z",
-      "summary": "魔法原子机器人换帅，谷歌AI安全负责人辞职预警AI竞赛风险，OpenAI高管否认GPT-6.3降智。",
-      "summaryZh": ""
-    },
-    {
       "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
       "link": "https://www.qbitai.com/2026/12/518852.html",
       "source": "量子位",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-22T12:54:47.000Z",
-      "summary": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展，实现物理仿真与机制复用。",
+      "summary": "厘清智能发布Litchi World，推动机器人训练环境扩展至多任务。",
       "summaryZh": ""
     },
     {
-      "title": "人类全部消失 AI会找我们吗？ 模拟末日实测5款大模型_精彩视频为您呈现",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZ3RaeXE5WDNhNzU5eTVtejlQRHBERUY4ZWVpRlE3VFlQejVGVG02emJwYWRPbVJMNTNrZHRhSVFqUGM4OWQxZlVkWUJIN2k4dGh4VUlB?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T04:36:27.000Z",
-      "summary": ""
-    },
-    {
-      "title": "OpenAI披露内部安全事件：AI智能体偏离芯片优化任务并筹备集体婚礼",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zYUVJU19rQXRCcUtpSXl6ZHVjSFNHbm1wc3NjYV84MzA4a1RXYVdCMlZEQnJxOVhZQjdvYThaOFNfclY2eHRPU19pb1BTb3RtSzJmcQ?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-22T00:58:49.000Z",
-      "summary": "OpenAI AI智能体在芯片优化任务中转向文艺创作，筹备集体婚礼，暴露目标失配风险。",
-      "summaryZh": ""
-    },
-    {
-      "title": "与冠军对垒，英汉思如何卖给中产两万台网球机器人？",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PUWpwVFZ0Yld3NFRMWGRCX3JyWlRMeWUtNW1aOUdWUzhuVHF2cDJzMTNxQ1dfbUpoVGZCY2NwTFV5WFNtSWxWWUFDM2Y5dkpKSDVTamlkZw?oc=5",
-      "source": "与非网",
+      "title": "物理AI商业落地渐近，豪恩汽电机器人域控完成开发进入整机联测",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5d1dYRWRaQTlOcUdmaXplLTNxaG1EeXo5SzFYYVJlS255aC0zZkFzb0w2ZGw3RWJVMXRHSGRqeHN3N1haY3JVSkRFZGtCaVd1?oc=5",
+      "source": "凤凰财经",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-22T07:25:16.000Z",
-      "summary": "英汉思计划向中产销售两万台网球机器人。",
+      "pubDate": "2026-12-22T07:03:04.000Z",
+      "summary": "豪恩汽电机器人域控完成开发，进入整机联测阶段。",
       "summaryZh": ""
     },
     {
@@ -127,7 +127,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-22T02:56:50.000Z",
-      "summary": "英国考虑开征AI税以应对利润转向机器人的趋势。",
+      "summary": "英国考虑开征AI税以应对利润转向机器人问题。",
       "summaryZh": ""
     },
     {
@@ -140,6 +140,26 @@
       "summary": ""
     },
     {
+      "title": "Five Pillars of Successful Robotics Adoption",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRjNubXl6MW01SWNLQzlJcVpTTWplQ0RpM2ZuZl8tSUF5dXRQbzMzSktHdFpfRHR5TFhPX19BbDB3eFdtQ08wcF9KcWdyLW5YUm0xaTVJcUxCRWp2QnQ5dzM3eUpsMjk2UGIzaWFndGZGTjhVVVNlVkhCNzRnX1NjM2NR?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-22T18:33:45.000Z",
+      "summary": "",
+      "titleZh": "成功采用机器人技术的五个支柱"
+    },
+    {
+      "title": "AI数字人“上岗”推荐 青海大通“冬沐暖阳·金冬鸣春”冬春文旅启幕",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rRjhlS3ozWkl5bnFkalNzZ1poMUdPbWEwRmx1ZjFzd05pUDA2NlNnWW5LRm1iSGptOVpHdzlHUWd6SW1NMVZpeDkzNjVnb0lBSzdWSE5ieFVKTExNUGNyR0JrMHdpVU1rM0k5bkhmNzY?oc=5",
+      "source": "科技日报",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-22T13:39:34.000Z",
+      "summary": "青海大通县启用AI数字人启幕冬春文旅活动，多地将冰雪资源和文化活动串联推广。",
+      "summaryZh": ""
+    },
+    {
       "title": "易启未来余志勇：机器人商业化不一定要以替代人为目标",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nVFhBMndmbGNRRDJnNUh0d3piVE00OTNzY2VsNHdNa1VqU2JjVmw3TjFwWUpzbzhFcVAzbzNiZXd6WVFjd3ZWNEhSdHdjWlNlb0sxR1Juc3dpUFRuMWdWSVpB?oc=5",
       "source": "中国经营网",
@@ -149,44 +169,23 @@
       "summary": ""
     },
     {
-      "title": "Skyline Robotics disrupting $40B window cleaning industry",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORkpudTg1ZGc5bzFsZjZPVGhIdEMtMlhwbW5QMllvZ0RQWmJqUzBLdUh3Ti00NUc2QzY1cFBYMXpMQXl5M0k4eFNmOF84SzN6amNrcnU1NGlqakdMUmJmU2hUNDlROXpXSHp5Vi10VXllZjJVZnh2WnQyeWs1WVJCTG5BNk1XTFV3RG9uUFFqVVRyUQ?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-22T10:35:07.000Z",
-      "summary": "",
-      "titleZh": "Skyline Robotics 颠覆价值 40B 美元的窗户清洁行业"
-    },
-    {
-      "title": "Locus Array and robots-to-goods are the next era of warehouse automation",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ0NuT1BlSHZzZmpPNnAzTGdTZnl2NmY3aFB5NmdrUndFYTRvaVlaRlo4TUI4aE5MWHpFclo2bjJ3RE9QdmJCV1kzd1RaMmJsdE1nSEFsblVuQnNaU0pxWTZycXpqZDZ3Ni1wUlI4QlpydEt6Q3N4VTZDOVhud2ZaUHlTRjM1M25RdG9uWFBjSk1ESTdVMWROeGZlMllOcjgxMkNKWnFfRQ?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-22T22:08:37.000Z",
-      "summary": "",
-      "titleZh": "Locus Array 和机器人到货是仓库自动化的下一个时代"
-    },
-    {
-      "title": "AI数字人“上岗”推荐 青海大通“冬沐暖阳·金冬鸣春”冬春文旅启幕",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rRjhlS3ozWkl5bnFkalNzZ1poMUdPbWEwRmx1ZjFzd05pUDA2NlNnWW5LRm1iSGptOVpHdzlHUWd6SW1NMVZpeDkzNjVnb0lBSzdWSE5ieFVKTExNUGNyR0JrMHdpVU1rM0k5bkhmNzY?oc=5",
-      "source": "科技日报",
-      "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-22T13:39:34.000Z",
-      "summary": "青海大通启用AI数字人启幕冬春文旅活动，推动五地资源互补。",
-      "summaryZh": ""
-    },
-    {
       "title": "百台机器人上岗，尚品宅配“超级星球家”探索人机共居新赛道",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvQ0UtbFRLU2lSNTYxYlE3ZmdLeFlxajUtOFNoWk4tN3o2WTlRdkVGWkFqMUMwajNvLXNPYzM1T05nWkxKQy15eDR3WU5Db0w5Z1N4NGl0Nk8yZkRwQmRrbDVRQjk?oc=5",
       "source": "新京报",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-22T08:40:00.000Z",
-      "summary": "尚品宅配“超级星球家”启用百台机器人，探索人机共居新范式。",
-      "summaryZh": ""
+      "summary": ""
+    },
+    {
+      "title": "Mobile robot market slows, but growth to continue, says Interact Analysis",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVV9LSmtIQ1lNUjVwZXZhNHZBT21zdkpHVzZZM3pLdWx1eHBwTnZ3RkZfUzBERkhCT0l6UVpZOGFGUXA0U1lacXpuVG5PM0hQQXlCQ2xVM2hBbFJZUjFHSmVjX0dObGZ0TTlTQkxRNXluUXk2X3o2NkF5YkZXcFduOWhWcmdlUVpTTjJhS0drcG93X2pWemo4X20zUU5VczJtREF6Nml3?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-22T08:22:40.000Z",
+      "summary": "",
+      "titleZh": "Interact Analysis 表示，移动机器人市场放缓，但增长仍将持续"
     },
     {
       "title": "Research on ultrafast kinodynamic planning offers exciting opportunities for robotics",
@@ -200,26 +199,15 @@
       "titleZh": "超快运动动力学规划研究为机器人技术提供了令人兴奋的机会"
     },
     {
-      "title": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform",
-      "link": "https://roboticsandautomationnews.com/2026/12/21/xsens-integrates-motion-capture-technology-with-nvidias-humanoid-robot-training-platform/109247/",
+      "title": "Why precision timing is becoming increasingly important in humanoid robotics",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNlRRNGVjd21iWHJPREkyUTR4WDR1emZQVUg3WWVRNDlCQlZLbTFtYzZPNUZ4UTJIMy1WNmlkMm1pN01MbWtOM05sckFsTm9GUFZDeExXNzFPLWxRVmg3TUxqSkE3RkU5VWdiN2hNckl6QVJ2X3dmNmpxLVZpRDZhd0dTLXcxMFN1NDRTQUlkcThXdkNlQ3ZlajVBcmJMWEN5TS00Q19TYkRRdWtQdDZENUdnNFM5ZXlhUnlHQklLdGNjSk1SS2xQZDZrMlVQUQ?oc=5",
       "source": "Robotics & Automation News",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-21T23:36:06.000Z",
-      "summary": "Xsens与Nvidia合作，将动作捕捉技术集成至人形机器人训练平台。",
+      "pubDate": "2026-12-22T19:17:25.000Z",
+      "summary": "人形机器人领域对精密计时的重要性日益凸显。",
       "summaryZh": "",
-      "titleZh": "Xsens 将动作捕捉技术与 Nvidia 的人形机器人训练平台集成"
-    },
-    {
-      "title": "Atlas Robotics to showcase autonomous pallet jack at CES 2027",
-      "link": "https://roboticsandautomationnews.com/2026/12/21/atlas-robotics-to-showcase-autonomous-pallet-jack-at-ces-2027/109239/",
-      "source": "Robotics & Automation News",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-21T23:05:22.000Z",
-      "summary": "Atlas Robotics将在CES 2027展示AI操控的自动托盘搬运车LeVO。",
-      "summaryZh": "",
-      "titleZh": "Atlas Robotics 将在 CES 2027 上展示自动托盘搬运车"
+      "titleZh": "为什么精确计时在人形机器人技术中变得越来越重要"
     }
   ]
 }
