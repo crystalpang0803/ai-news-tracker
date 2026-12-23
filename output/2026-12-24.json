@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-23T22:49:51.913Z",
+  "generatedAt": "2026-12-23T23:51:25.526Z",
   "items": [
     {
       "title": "OpenAI 推出Voyager 计划，GPT-Ada正改变具身智能的竞争规则",
@@ -9,18 +9,27 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-23T08:46:07.000Z",
-      "summary": "OpenAI推出Voyager计划，GPT-Ada模型在具身智能领域展现新竞争策略。",
+      "summary": "OpenAI推出Voyager计划，GPT-Ada模型革新具身智能竞争格局。",
+      "summaryZh": ""
+    },
+    {
+      "title": "明年算力账单至少 900 亿美元，消息称 OpenAI 或被迫加快上市步伐",
+      "link": "https://www.ithome.com/1/046/613.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-23T23:02:36.000Z",
+      "summary": "OpenAI 面临巨额算力账单，可能加快上市步伐以缓解财务压力。",
       "summaryZh": ""
     },
     {
       "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-      "link": "https://www.qbitai.com/2026/12/519073.html",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tTXBkSDE3R3A1NFI3UjMtUk9yUnU0WTU5ZnQwd3cta2wzZFp3c1NqVjBGa2RlSGFrVUZjTTBQSXA5V01qaktRR1d3THVBdUFmZzh3MA?oc=5",
       "source": "量子位",
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-23T14:10:35.000Z",
-      "summary": "百度百舸打造基础设施，加速物理AI具身模型发展。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
@@ -52,23 +61,14 @@
       "summaryZh": ""
     },
     {
-      "title": "机器人换了“小脑”也能用旧数据，源策未来发布控制器求逆框架ConVerse",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IYlk1QzYwaGtwUy14dDVtTTJncnFTUTlsLXd5MGNaVGFvNUJzRWNxVlZpUVBpc091cF9jRTk1OWZpS2hDTERneA?oc=5",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-23T12:05:46.000Z",
-      "summary": "源策未来发布控制器求逆框架ConVerse，实现机器人更换“小脑”后仍可用旧数据训练。",
-      "summaryZh": ""
-    },
-    {
       "title": "宇树机器人汽配产线多工种落地实践",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42bFp0YnhtNG5kRW1LZ1IzY2JadWRzdXlxQ0dLTmNydGU2LTFmaEl5SFFCNDJ6MFMycVJJM1NBcWFqLTYzcUFoTmczRXhNOUxPaTZrVk1NRXVLYU03TElYWFlkUkY?oc=5",
       "source": "中国经营网",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-23T12:16:00.000Z",
-      "summary": ""
+      "summary": "宇树机器人汽配产线实现多工种应用落地。",
+      "summaryZh": ""
     },
     {
       "title": "让AI自己研发AI！首程控股投资清华系创业团队，探索人工智能自进化",
@@ -80,23 +80,13 @@
       "summary": ""
     },
     {
-      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
-      "link": "https://www.qbitai.com/2026/12/518900.html",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-23T00:07:51.000Z",
-      "summary": "Claude Code之父Boris Cherny预测软件奇点到来，AI将超越人类编程速度。",
-      "summaryZh": ""
-    },
-    {
       "title": "Claude Code之父最新访谈：Anthropic现在百分百的代码由AI编写，我半年前就不看代码",
       "link": "https://www.tmtpost.com/8249038.html",
       "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-23T04:57:00.000Z",
-      "summary": "Anthropic程序员将代码编写全权交给AI Claude，自身编程工作大幅减少。",
+      "summary": "Anthropic代码全由AI编写，创始人半年前不再亲自看代码。",
       "summaryZh": ""
     },
     {
@@ -106,8 +96,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-23T05:26:58.000Z",
-      "summary": "中国互金协会发布两项团体标准，规范金融大模型应用和数据中台建设。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "人工智能带动数字文娱消费蓬勃发展，中国微短剧海外应用已突破300款",
@@ -136,7 +125,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-23T02:19:00.000Z",
-      "summary": "AI芯片板块领涨，安孚科技等股涨幅显著。",
+      "summary": "AI芯片领域近期市场活跃。",
       "summaryZh": ""
     },
     {
@@ -150,54 +139,32 @@
       "summaryZh": ""
     },
     {
-      "title": "机构：机器人将成为CES 2027焦点 预计2035年全球物理AI设备出货量超过3500万台",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HeWFHZXFQOUJCUzd0UVZfVWdKalRJWGl4bE5fdC1ybVRBakxaZC1xdXJPV1NHdHE0a2M1M1Z0a2MyVEpuUngtVFRELS10R2VXMFhZeTdhTlZBVW5FRV9JaQ?oc=5",
-      "source": "东方财富网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-23T05:56:22.000Z",
-      "summary": "CES 2027将聚焦机器人，预计2035年全球物理AI设备出货量超3500万台。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Verdant Robotics digitizes the farm down to the millimeter level",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0Ixal9Melc0dk9KYmlrbnVISGo2MVY4dHk0a29BWVRraWVWRVFaakxfMDNvVFhvX2ZmckgtX0lCR0dJckhMMVp3ZGxRQzV3MmNKWURDSFZZOXZpaFBsZGZPUnEzYVZMWVdFYU1JN09iSDNxMG5iUE9ra3dzdTA3Qk9aX2xYUVBadTd3Rnd0MUJ0UThJVVlVclVjTFY?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-23T17:17:56.000Z",
-      "summary": "",
-      "titleZh": "Verdant Robotics 将农场数字化至毫米级"
-    },
-    {
-      "title": "Serve Robotics begins autonomous commercial deliveries",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcG9MM3JHdWpWOTJDakZqdUdKUzRITmQ0OFNtNHJLSnk4NTFtVzU3RW44bGE0MmdhM2xZa0JnUDBXeFpFOFNWdlE0dUtYcWJRdjI5VmRxaUVReFVIbHFJOWQ2aEpNWWprd0ZrMUNwM3VrdUVsdXVUUDhrQmJ5cmh4bUVPMEs0Vmh1Zy04eXA5WQ?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-22T23:04:37.000Z",
-      "summary": "",
-      "titleZh": "Serve Robotics 开始自主商业交付"
-    },
-    {
-      "title": "成都东部新区释放20个低空产业合作项目 聚焦适航检测、无人机出海等领域",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfYlQwc0lYSlZVb0FLZFkyRzM5UGs3SEMzekNKQk1BX3BOeVFnUE52WHpwcVhtU3NwekEzZXg5UURWOGFpQTRoTjZoQlBlTG52R0I2ZDJSdXZIWWk3b0FjZDN3?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-23T12:29:00.000Z",
-      "summary": ""
-    },
-    {
       "title": "All this robot school needs is Will Smith.",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXV4RTEzLXk5X0ZOQ2QwUzBNVkpWRTlWU09KVjRuRW1FdHRlMER4TUFla2ozdlYzMzNnTldxZDhkQ3BqRnlYdmg4b0Y2V2RfNjllMllreTBOQkdwSWE1eEpMeGxBOUl2UTBLb0hwM1p3Rm5zYnRtbUFGVV9hWi0wQkFoQXN3UQ?oc=5",
       "source": "The Verge",
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-23T12:32:38.000Z",
-      "summary": "机器人学校展示最新人形机器人训练设施。",
-      "summaryZh": "",
-      "titleZh": "这所机器人学校需要的只是威尔·史密斯。"
+      "summary": "谷歌Home因自动查询保护无法处理请求。",
+      "summaryZh": ""
+    },
+    {
+      "title": "FANUC America to show robot arms and mobile platforms at MODEX 2026",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeFpYbVJGdlR5ZzJUdzAyTkxXTEFhYXJRQkx6WUpXd1lyeDNoRXV4TnRxcnlkaE0tV0RxZTNvNGhkbm04WTcyT2J3VHdxM29tVWVzWTUwSTBWSDZNZnZnRnNLZndlRnNMVnF0Q3M2S0lrRkItMjY2NkFQSmc1dkxsX1VaQ0VDY2ZlQkJjYXlNeGM4eGFkdzZ2eGw5aklNUGha?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-23T05:13:03.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXg3OHRWTUZuVWZiQzlPLWZDZl9TRV9WMFpjQ1FtYnJreGpVNDhYTFpyOG8xYkVKck10RkZlZkwxNV9ocXZpYTBIVmhIVk40RGZCZGdkSGRfdm9QSXdNb2ZhdnpHRmRPNmNNNXhwMGFYTHRiOGs4TGh5cGctMjZZdWVaV284UEtDbGdiRnhFb1pTRkJDUFR1TWFOaU5xckIxRUE?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-23T20:28:11.000Z",
+      "summary": ""
     },
     {
       "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
@@ -207,8 +174,7 @@
       "category": "robotics",
       "pubDate": "2026-12-23T18:56:00.000Z",
       "summary": "2026年供应链受关税、战争和自动化影响，面临多重挑战。",
-      "summaryZh": "",
-      "titleZh": "关税、战争和自动化：2026 年供应链可视化"
+      "summaryZh": ""
     },
     {
       "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
@@ -217,9 +183,18 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-23T21:55:01.000Z",
-      "summary": "SpaceX发现乌克兰大量未经授权使用其Starlink网络进行无人机操作。",
-      "summaryZh": "",
-      "titleZh": "SpaceX表示，在星链速度限制后，它发现乌克兰“广泛”未经授权使用无人机"
+      "summary": "SpaceX发现乌克兰在Starlink网络上有大量未经授权的无人机使用。",
+      "summaryZh": ""
+    },
+    {
+      "title": "Happy holidays robot videos",
+      "link": "https://robohub.org/happy-holidays-robot-videos/",
+      "source": "Robohub",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-23T08:36:23.000Z",
+      "summary": "Robohub发布多款机器人假期视频，展示机器人完成节日任务。",
+      "summaryZh": ""
     }
   ]
 }
