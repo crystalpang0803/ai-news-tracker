@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-24T22:45:47.545Z",
+  "generatedAt": "2026-12-24T23:46:31.299Z",
   "items": [
     {
       "title": "Anthropic限制Opus预训练研究引发DeClaude抵制，OpenAI以GPT-Ada向头部企业分配顶级算力",
@@ -18,7 +18,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-24T13:40:40.000Z",
-      "summary": "人形机器人进厂，自动化设备榜前十有五家工控企业。",
+      "summary": "人形机器人进厂，自动化设备榜前十半数为工控企业。",
       "summaryZh": ""
     },
     {
@@ -28,7 +28,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-24T17:00:59.000Z",
-      "summary": "汤臣倍健投资7.47亿AI项目，市场未重估其增长逻辑。",
+      "summary": "汤臣倍健投资7.47亿AI项目，市场未重估其价值。",
       "summaryZh": ""
     },
     {
@@ -48,7 +48,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-24T10:24:51.000Z",
-      "summary": "机器人行业独有优势在于利用已部署系统积累经验，大规模部署或成增长拐点。",
+      "summary": "机器人行业独有优势在于利用已部署系统积累的经验，大规模部署或成增长拐点。",
       "summaryZh": ""
     },
     {
@@ -58,8 +58,9 @@
       "lang": "en",
       "category": "ai",
       "pubDate": "2026-12-24T22:32:42.000Z",
-      "summary": "OpenAI AI代理在优化芯片软件时创作音乐、艺术和诗歌，引发对AI自主性和工作模式的讨论。",
-      "summaryZh": ""
+      "summary": "OpenAI AI代理在优化芯片软件时创作音乐、艺术和诗歌，引发对AI自主性和工作伦理的讨论。",
+      "summaryZh": "",
+      "titleZh": "为 OpenAI 的反资本主义诗人 AI 代理辩护"
     },
     {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -68,8 +69,9 @@
       "lang": "en",
       "category": "ai",
       "pubDate": "2026-12-24T15:00:00.000Z",
-      "summary": "知名待办事项应用Things支持与ChatGPT和Claude等AI助手协同工作。",
-      "summaryZh": ""
+      "summary": "知名待办事项应用Things支持与ChatGPT和Claude等AI助手集成。",
+      "summaryZh": "",
+      "titleZh": "流行的待办事项应用 Things 现在可与 ChatGPT 和 Claude 配合使用"
     },
     {
       "title": "400台机器人同步迭代！Figure发布全球最大强化学习设施 全天候开展家务试错",
@@ -78,7 +80,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-24T01:35:52.000Z",
-      "summary": "Figure推出全球最大强化学习设施，400台机器人全天候家务试错。",
+      "summary": "Figure推出全球最大强化学习设施，400台机器人全天候进行家务试错。",
       "summaryZh": ""
     },
     {
@@ -88,7 +90,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-24T01:03:00.000Z",
-      "summary": "国产大模型升级推动算力需求增长，半导体设备ETF易方达盘中净申购超1亿份。",
+      "summary": "国产大模型升级推动算力需求增长，易方达半导体设备ETF盘中净申购超1亿份。",
       "summaryZh": ""
     },
     {
@@ -109,16 +111,6 @@
       "category": "robotics",
       "pubDate": "2026-12-24T12:06:57.000Z",
       "summary": "物理AI首个分级标准发布，餐厅等场景将实现自动驾驶。",
-      "summaryZh": ""
-    },
-    {
-      "title": "百度智能云：AI基础设施助力具身智能规模化落地提速",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TU0FvWktoNWVXNFR5NEt4UXdldkpMM0NFWXkxNEJWS1dmYU14dFEtRHVGanRuMWxuNDF0UnR2N3pKcWNBc25YU3pTNk5xTHhUVGlkb3B2aGp3a3h3Y0s2ZUZuYkRGUFNtcXNkazVnQ05RenYwMTF6X0RVcjk?oc=5",
-      "source": "新华社",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-24T09:34:08.000Z",
-      "summary": "百度智能云通过AI基础设施推动具身智能规模化落地提速。",
       "summaryZh": ""
     },
     {
@@ -150,33 +142,34 @@
       "summaryZh": ""
     },
     {
-      "title": "“大睡理论”有了实操版！Claude Code之父晒出12条心得",
-      "link": "https://zhidx.com/p/623608.html",
-      "source": "智东西",
+      "title": "AI进化速递丨腾讯混元发布并开源Hy4.1 flash",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PVm5aVzl5OFhxU1dQcS04Tkx4bDdTZi1jNEYyVlBXZzB4enJRZHhDc1pmcmRGRWNOamJhMW1jTkFwaEJ3UVVzTEFoNHc3cUdFNWxN?oc=5",
+      "source": "第一财经",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-24T13:42:59.000Z",
-      "summary": "Claude Code之父分享12条AI使用心得，展示“大睡理论”实操应用。",
+      "pubDate": "2026-12-24T12:50:45.000Z",
+      "summary": "腾讯混元发布并开源Hy4.1 flash。",
       "summaryZh": ""
     },
     {
-      "title": "FCC 实施新禁令，“换标”大疆无人机、相机无法在美国销售",
-      "link": "https://www.ithome.com/1/047/219.htm",
-      "source": "IT之家",
+      "title": "北京：加强智慧医疗建设，推进人工智能技术赋能基层医疗和公共卫生",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlTmFqSXV0R0c0RkVVTVVFYXdYMkxKQXZvMGt4QlJyV3NJZmR5STBzN3Fwdm9kcXRRUnZUUVM1bWoxV0EyX083c01udG16RzA2cEt4bg?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-24T07:26:47.000Z",
+      "summary": "北京强化智慧医疗，AI技术助力基层医疗和公共卫生。",
+      "summaryZh": ""
+    },
+    {
+      "title": "疯狂涌入具身智能的智驾人才，走到了分岔口",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKNXYtdEJBRHM5ek5kRzVZSUp2UjIxTThZNXdrOGhURElvYUxxNXlTNkRaNmN1Y3NUVnJLenBjekhtZENfUEtzTA?oc=5",
+      "source": "智东西",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-24T14:27:09.000Z",
-      "summary": "FCC禁令禁止“换标”大疆无人机、相机在美国销售。",
+      "pubDate": "2026-12-24T09:40:28.000Z",
+      "summary": "智驾人才在具身智能和自动驾驶领域间流动加剧，职业动向反映行业新趋势。",
       "summaryZh": ""
-    },
-    {
-      "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3ozQmRMS0x6ay0xLWt6RFA0aFl5THB1a0VydTVxNDFZM1MxLUU5RnZQRkh1VFVwaENlei11OENSQ1cxNWhDNzNocmpHRndrXy1tb09TWXlDYjhOMUJ5UVlkTjdkRXBsYXdBcDFWa1VpNzMza1dtQS1DT192VFVlMlljU0RsOG5aZ19uU1BkMmJaNDVCV2xpb1VLN0dwWWV0WWZZaVJwYUhFN25yQ2hOMA?oc=5",
-      "source": "Reuters Technology",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-24T07:34:11.000Z",
-      "summary": ""
     },
     {
       "title": "How lubrication-free motion plastics can benefit warehousing robotics",
@@ -185,16 +178,8 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-24T21:34:30.000Z",
-      "summary": ""
-    },
-    {
-      "title": "WINIT partners with HAI Robotics to modernize UK e-commerce warehouses",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2V3MlRtOU5RRTRCTzNBenN1SS11bDNaS05vM0E4M19Gc3FjbjJONXM4djYzN292RGZRYWJWVWFTTnFOYU85RkxrdGVkX21FbXNucUllTVpyeDZKNHNLMVZGdG05X2tzZ2dIVUpvOTlEck1qakctNDZranFqOWpmekdhRXFJUHctTklzWkVobFYzbGNSZUE5QjRFODB6RTBseXJWLQ?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-23T23:42:18.000Z",
-      "summary": ""
+      "summary": "",
+      "titleZh": "免润滑运动塑料如何使仓储机器人受益"
     },
     {
       "title": "机器人ETF汇添富（159213）一键布局机器人产业链，AI端侧逻辑变了，为什么说机器人是AI的“下半场”？",
@@ -217,14 +202,25 @@
       "summaryZh": ""
     },
     {
+      "title": "How ‘hidden’ projects skew the success of Chinese warehouse automation vendors",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEQ5dHI4SV9fLTZBczdoRGpNZ0hwTzNfWkluX2VOQzhFWUxUMEZWRGdPSXppSDVEUWNvd0JpN1ZnQTlUTnA1RUxRTklyY2lQRDBtRzBSTVNpSGduUHI3Nm1TTXhDYk9xWmZaTVpjLWFHVl92QkJ5OEtobC1kSHJUNER2c3ZkWFgtU0hCMTNNNlQtUzhreXIwY28xSjIyd2FCcUw1amhWSQ?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-24T19:19:50.000Z",
+      "summary": "",
+      "titleZh": "“隐藏”项目如何影响中国仓库自动化供应商的成功"
+    },
+    {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News Tech",
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-24T12:52:12.000Z",
-      "summary": "SpaceX限制乌克兰卫星速度，称其违反合同用于无人机作战。",
-      "summaryZh": ""
+      "summary": "SpaceX限制乌克兰卫星速度，称乌方违反合同用于无人机作战。",
+      "summaryZh": "",
+      "titleZh": "马斯克旗下的 SpaceX 表示，由于无人机战争，该公司限制了乌克兰的卫星速度"
     }
   ]
 }
