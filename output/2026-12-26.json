@@ -1,7 +1,17 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T22:45:29.351Z",
+  "generatedAt": "2026-12-25T23:33:19.879Z",
   "items": [
+    {
+      "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
+      "link": "https://www.ithome.com/1/047/734.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-25T12:43:43.000Z",
+      "summary": "亚马逊与OpenAI、Meta洽谈AI智能体合作，谈判进展缓慢。",
+      "summaryZh": ""
+    },
     {
       "title": "优必选联手茉莉奶白开设机器人茶饮旗舰店，12月28日正式营业",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kRm4wN0FMUzhacFhZMDczN1N6SzZvdmVnZGhybk9JWWJ0elRnM0RxOWVMdHd6Y285VUVxcUJaNzcwOWt4YUFCNg?oc=5",
@@ -29,7 +39,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-25T15:13:09.000Z",
-      "summary": "Figure推出全球最大强化学习设施，400台机器人全天候进行家务试错。",
+      "summary": "Figure推出全球最大强化学习设施，400台机器人全天候家务试错。",
       "summaryZh": ""
     },
     {
@@ -39,17 +49,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T11:07:08.000Z",
-      "summary": "国银金租投资超10亿元购买AI算力设备，布局算力租赁市场。",
+      "summary": "国银金租投资超10亿元购买AI算力设备，布局金融租赁新领域。",
       "summaryZh": ""
     },
     {
-      "title": "沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”",
-      "link": "https://www.ithome.com/1/047/741.htm",
+      "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+      "link": "https://www.ithome.com/1/047/767.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-25T13:35:02.000Z",
-      "summary": "沐曦股份孙国梁称国产算力突破，2027年半导体供应链将紧张。",
+      "pubDate": "2026-12-25T22:59:49.000Z",
+      "summary": "马斯克团队20天内用22万台GB300训练完成3.6T循环Grok AI模型。",
       "summaryZh": ""
     },
     {
@@ -96,7 +106,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T10:10:24.000Z",
-      "summary": "阿里发布音乐生成大模型快乐虾米2.0，具备人声模仿和精细化编辑能力。",
+      "summary": "阿里发布音乐生成大模型快乐虾米2.0，具备人声模仿和精细化编辑功能。",
       "summaryZh": ""
     },
     {
@@ -106,7 +116,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T12:25:03.000Z",
-      "summary": "AI算力订单格局分化，英伟达、博通、AMD等品牌竞争加剧。",
+      "summary": "AI算力订单格局分化，英伟达、博通、AMD等竞争加剧。",
       "summaryZh": ""
     },
     {
@@ -116,7 +126,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T14:33:35.000Z",
-      "summary": "融安金桔产业大模型发布，助力产业数字化升级。",
+      "summary": "融安金桔产业大模型发布，推动产业智能化发展。",
       "summaryZh": ""
     },
     {
@@ -130,13 +140,13 @@
       "summaryZh": ""
     },
     {
-      "title": "AI原生成为企业级人工智能落地重要演进方向",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcGFQcG8zU3BNMTBWM2xpQ1VoOGRpM3NFcFE3a0lxcDRqTXM2ME1vQ2Nkcng2aFYxSTRXN0ZuTDFZUHZ6d3pUV1B1Z0J6WlZHWDRJaC1DQjdhQkFzRWo1c1phNHNqTHd2WXpjMUpUMDhNR2VQM3o3Q2lMakFLTVBBNmxqMktLNWc?oc=5",
-      "source": "新浪财经",
+      "title": "OpenAI数学新突破助力通向更强人工智能",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMzF6eGZnd1ZhdHB4blMyQjlORm5jY0tob1IwVG9zNmFTRmVJQy0ybnFFcEFwcEZIOG96UmtXZTVrTEVCNGhGZDNQcnk5QlAyN000d3lNa1ItVlhDT2hyUzFuRXJMRFBhczJ4WHV0eExJLTc2YmU0ajZLT1hheGxaQVdR?oc=5",
+      "source": "新华社",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-24T22:48:42.000Z",
-      "summary": "AI原生成为企业级人工智能落地重要演进方向，推动核心业务规模化应用。",
+      "pubDate": "2026-12-25T07:39:21.000Z",
+      "summary": "OpenAI证明矩阵乘法速度极限为9/4，对AI发展意义重大。",
       "summaryZh": ""
     },
     {
@@ -151,13 +161,23 @@
       "titleZh": "视频星期五：2026 年机器人假期快乐！"
     },
     {
+      "title": "Verdant Robotics digitizes the farm down to the millimeter level",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0Ixal9Melc0dk9KYmlrbnVISGo2MVY4dHk0a29BWVRraWVWRVFaakxfMDNvVFhvX2ZmckgtX0lCR0dJckhMMVp3ZGxRQzV3MmNKWURDSFZZOXZpaFBsZGZPUnEzYVZMWVdFYU1JN09iSDNxMG5iUE9ra3dzdTA3Qk9aX2xYUVBadTd3Rnd0MUJ0UThJVVlVclVjTFY?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-25T01:17:24.000Z",
+      "summary": "",
+      "titleZh": "Verdant Robotics 将农场数字化至毫米级"
+    },
+    {
       "title": "景区AI“旅游搭子”，懂服务更得懂人心",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvQVFnSWMwQ3VkNmduTFJhT05UbzllRHA4T1VXSFUwWkdFX1FGemVvekZWOU4zTkxnNENWY0NQSWd5eGs2VXIxc0N5OGdLY3ZzbU9FX0FZVUZUUEY5eDNhag?oc=5",
       "source": "澎湃新闻科技",
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-25T15:20:05.000Z",
-      "summary": "景区AI“旅游搭子”提升游客体验，推动文旅消费增长。",
+      "summary": "景区AI“旅游搭子”提升游客体验，助力文旅消费增长。",
       "summaryZh": ""
     },
     {
@@ -167,7 +187,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-25T06:26:46.000Z",
-      "summary": "2026年中国机器人多领域应用，展现新本领与精彩表现。",
+      "summary": "2026年中国机器人展现多领域应用，助力高质量发展。",
       "summaryZh": ""
     },
     {
@@ -187,7 +207,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-25T02:59:21.000Z",
-      "summary": "《2026年中国精密减速器行业发展白皮书》发布，指出国产替代进入“下半场”，消隙技术开辟高端突围新路径。",
+      "summary": "《2026年中国精密减速器行业发展白皮书》发布，指出国产替代进入下半场，消隙技术助力高端市场突破。",
       "summaryZh": ""
     },
     {
@@ -207,16 +227,8 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-25T07:33:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "江波龙：AI Storage Core已向全球知名机器人企业送样及导入",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTX2g5Yklrd1k1MkMyRVl6N2dsU1BuTmswT3dUQ3Z3dkE0U1E3LUlPTzdKaTM1clRRS0xzb0RHX25Felh5UDVxekRlQ3RLOUZlazBZcng4SDMweDhvcXc?oc=5",
-      "source": "同花顺财经",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T11:22:09.000Z",
-      "summary": "江波龙在投资者关系活动记录表中表示，公司以mSSD为高速核心存储介质，创新打造AI Storage Core，顺序读写速度远超SD与CFexpress Type B等常规存储卡产品。"
+      "summary": "AI中医机器人亮相上海，广东企业推出多用途理疗设备。",
+      "summaryZh": ""
     },
     {
       "title": "AI赋能，拓展多元文旅场景",
@@ -225,7 +237,7 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-25T02:10:51.000Z",
-      "summary": "无锡举办AI+文旅产业交流活动，推动AI与文旅融合应用。",
+      "summary": "无锡举办“人工智能+文化旅游”交流活动，推动AI与文旅产业融合。",
       "summaryZh": ""
     },
     {
