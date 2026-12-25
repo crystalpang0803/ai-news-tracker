@@ -1,64 +1,54 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T06:12:53.744Z",
+  "generatedAt": "2026-12-25T11:02:21.723Z",
   "items": [
     {
-      "title": "Anthropic限制Opus预训练研究引发DeClaude抵制，OpenAI以GPT-Ada向头部企业分配顶级算力",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCUi1DeU5lWElXYVFKVjgzaGhUV3ItbDYzYW9UUXhYeng3X1FxSm0zbGNKZTdQYkFEdU54SmJwU2REY1Jzb2FncnZ0OHRwOGhXNllqSA?oc=5",
-      "source": "虎嗅",
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "link": "https://www.qbitai.com/2026/12/519396.html",
+      "source": "量子位",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-24T06:59:23.000Z",
-      "summary": ""
+      "pubDate": "2026-12-25T03:44:33.000Z",
+      "summary": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，无网环境规划表现逼近GPT-6.3 Astra级。",
+      "summaryZh": ""
     },
     {
-      "title": "从OpenAI到Anthropic：头部大模型公司，正在成为AI安全博弈的中心",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMY3V3djVOUzJWam93a0dmUHIzMFFSMGg0bjlmcnY0bjRsYVk1M004LVpteVFlOThMa2lPa0pPN3o2NFJiWXNWdFVnMk43dw?oc=5",
+      "title": "科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53anUta1l4Mzl5am41US1aaG5FalA0Uy1Na05yZnZhdVJYWV9EdGgwclhxUUtqSDBwYXhMRVY0VkJhRDFEWmRaNHVKak0xZw?oc=5",
       "source": "36氪",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-24T08:26:00.000Z",
+      "category": "application",
+      "pubDate": "2026-12-24T17:19:00.000Z",
       "summary": ""
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-24T22:32:42.000Z",
-      "summary": "OpenAI AI代理在优化芯片软件时创作音乐、艺术和诗歌，引发对AI自主性的讨论。",
-      "summaryZh": "",
-      "titleZh": "为 OpenAI 的反资本主义诗人 AI 代理辩护"
+      "title": "小鹏集团副总裁于涛回应“高管减持 200 万股港股”：所得资金用于其个人参与小鹏机器人业务相关股份认购",
+      "link": "https://www.ithome.com/1/047/551.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-25T07:59:07.000Z",
+      "summary": "小鹏集团副总裁于涛表示，减持所得资金将用于个人认购小鹏机器人业务相关股份。",
+      "summaryZh": ""
     },
     {
-      "title": "独家｜算力中心试着绕开电网配绿电，离网试验的方案与订单首次披露",
-      "link": "https://www.tmtpost.com/8251111.html",
+      "title": "英矽智能停用头部大模型背后，AI制药到了真实临界点",
+      "link": "https://www.tmtpost.com/8252739.html",
       "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-25T01:10:00.000Z",
-      "summary": "算力中心首次尝试离网运行，测试绿电供电方案与订单。",
+      "pubDate": "2026-12-25T09:51:15.000Z",
+      "summary": "英矽智能停用大模型，AI制药行业面临临界点。",
       "summaryZh": ""
     },
     {
-      "title": "铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存",
-      "link": "https://www.ithome.com/1/047/337.htm",
+      "title": "国家算力互联互通科研行业节点在成都启动建设，将实现科研算力资源跨区域、跨机构、跨架构高效互联",
+      "link": "https://www.ithome.com/1/047/612.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-25T03:21:22.000Z",
-      "summary": "铭凡发布AI 6000半高单槽算力卡，240 TOPS算力，96GB内存。",
-      "summaryZh": ""
-    },
-    {
-      "title": "国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS",
-      "link": "https://www.ithome.com/1/047/306.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-25T02:16:25.000Z",
-      "summary": "福建国家算力互联互通区域节点启动试运行，接入15个算力中心，汇聚3.8EFLOPS智能算力。",
+      "pubDate": "2026-12-25T09:23:12.000Z",
+      "summary": "成都启动建设国家算力互联互通科研行业节点，实现跨区域、跨机构、跨架构高效互联。",
       "summaryZh": ""
     },
     {
@@ -72,73 +62,100 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI年薪270万元全球招校长！筹建AI转型学院 瞄准企业AI落地难题",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85T2JhSW5tUWZFNjN5dmZuTWhUX0VPNUdVaE81ejBuN3V2ZjlZQ0FTekRMdHRTUXc2V0pKSlBKVGV4T3UxeWRzSTZ0dDFNSFQ4dGJxNDdPcTVheWVrUXJjcl9MRlJNaDdsYVNvY2I1dEFDOXV1OU43UnFpZV9Ydlk?oc=5",
-      "source": "新浪财经",
+      "title": "网络安全成AI新算力：验证成本与运行时控制决定自主智能落地",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5panh4djRFQ0VmQ09ncGZhajdrblU5aENkYzNlc0lTRkZySTNXNHc5TmJtNHdXZzBYSkthOGN0cHpZNkswYzF3Y3FzcjNmNG1RZTI1ZA?oc=5",
+      "source": "虎嗅",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-25T00:52:41.000Z",
-      "summary": "OpenAI以年薪270万元全球招聘AI转型学院校长，旨在解决企业AI落地难题。",
-      "summaryZh": ""
+      "pubDate": "2026-12-25T03:13:06.000Z",
+      "summary": ""
     },
     {
-      "title": "AI原生成为企业级人工智能落地重要演进方向 预计2027年智能体普及率将达70%",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81MjFVdHgzaWhjYlkyZ0VKbUdaMlZSaVJkNGpfZW9WNUtWRFZ6eTYySnRtbXQ4N0NJb0tUMG5uNG5Qa3BJNVU0WVZsc3pMdjhLbEZ4SFRB?oc=5",
-      "source": "腾讯新闻",
+      "title": "Bites借ChatGPT绕开外卖平台：每单1美元接入13万家餐厅",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RMlVNTTF6MXZhVm1zc3J2TDBNeGJrTnpXNmJESUc5Y0hEeHFLVko1My1tQW5obVFBbDNIdmZKQTJCN2hlVHlRV0paajdMUWthZG5SSw?oc=5",
+      "source": "虎嗅",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-24T17:09:02.000Z",
-      "summary": "2027年预计智能体普及率将达70%，AI原生成企业级人工智能落地重要方向。",
-      "summaryZh": ""
+      "pubDate": "2026-12-24T11:18:19.000Z",
+      "summary": ""
     },
     {
-      "title": "能工智人大模型，一个月吸引2500万人",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LcmZLak52MURnQmdMblFxbW5xdVNpdGdIRW5ad1hQQkRJQVZ1Y1FfeU11N3I5OFlMYTBWWXJfNXpoYzEycFI5aGc2alBTQlV3WFpB?oc=5",
-      "source": "36氪",
+      "title": "用Claude三小时手搓“吃鸡”游戏，实测丝滑超预期，外媒给出4.5/5高分",
+      "link": "https://zhidx.com/p/623748.html",
+      "source": "智东西",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-24T11:52:00.000Z",
-      "summary": "“Your AI Slop Bores Me”一个月吸引2500万独立访客。",
+      "pubDate": "2026-12-25T09:36:59.000Z",
+      "summary": "AI游戏Tordam开发仅需3小时，外媒评价4.5/5分。",
       "summaryZh": ""
     },
     {
-      "title": "机器人ETF汇添富（159213）一键布局机器人产业链，AI端侧逻辑变了，为什么说机器人是AI的“下半场”？",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNamtJZW1sSkVOUk1tU1RuUDA5LWQtSWdzY3duU182VHhWUGg5SWNjWUVfYzNPSWJpWjdfckpOZlpJSTMwTW4yMWxuX0ZTd21LZ2psZmZTeGxqTDNrdC13YTVWZ1dhYTY3ZFJ5UGpEYVRSdFF3dHZucjJid2pkczc5U1RSejlyVUVtMzE4aA?oc=5",
-      "source": "21财经",
+      "title": "“大睡理论”有了实操版！Claude Code之父晒出12条心得",
+      "link": "https://zhidx.com/p/623608.html",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-24T13:42:59.000Z",
+      "summary": "Claude Code之父分享12条AI使用心得，展示AI工作流变化。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI芯片卖爆了？博通“报喜”：收入同比猛增245%，Q4业绩及指引均超预期！",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lc0FEcHEtdE1ibFJWQlg2NTJiNXlOWW1SU2VJdHBGY0RlMTBydVo5OWlEOWpqbFh0Q20teUJhQWhHcWMxLTRsYQ?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-25T08:45:34.000Z",
+      "summary": "博通Q4业绩超预期，AI芯片业务收入同比激增245%。",
+      "summaryZh": ""
+    },
+    {
+      "title": "全国首个“Token自由岛”落地浙江！上海发放词元补贴，地方竞逐AI创业新生态",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DYk0zcDBaT0JLZnlrZ2RtWG1PVE52aDNDd05lQ2hURV9SU0dQWUUzZHU1OWVsaWRGcS1ha196bnNQS24tamxLQW9YcTA4b0FETEp4bDVTdzVxU09SR3Iya1Y5dXhydw?oc=5",
+      "source": "每日经济新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-24T15:07:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "How lubrication-free motion plastics can benefit warehousing robotics",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYy00UlBDSDFWZGlFVzZ0TFJkM05JaldvbkIySHJLT1cyellDN3piM1F2VkFYdW9WYlhJaGlhTXhoclpRSlhIdkdDNEZuS3BMVzhvOXNJVGNOMlV6M1hfS0RhY09zZGtYRF9jQVV1WWt4VlNPOW1HSTVZaTJtM29ldGlBVUpycERMTUlWTkhyZ2kwLVMyNlRMSGY4LXhVdw?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-24T21:34:30.000Z",
+      "summary": "",
+      "titleZh": "免润滑运动塑料如何使仓储机器人受益"
+    },
+    {
+      "title": "Movu Robotics picks Jungheinrich as its preferred integrator",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmlDZ2xzRGhFN05ZVHVRT01UVTRpYjNkV1ZQMGp2TEVRTmluQ1ZXZ3hGWjhjTjZ4RlB2SzM0bC04Z0pVdDNsdVl5ZDZJUHFZT1JWZnRLM214MzNST0tkQmY1dzlRWk5fR1gtN1Rya0UxNjFhMHlMa3NVRTN3dk9TSXp6dGE2TGwtUkxxOWFoaVJDb2FFVHpR?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-24T23:16:16.000Z",
+      "summary": "",
+      "titleZh": "Movu Robotics 选择永恒力作为其首选集成商"
+    },
+    {
+      "title": "How ‘hidden’ projects skew the success of Chinese warehouse automation vendors",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEQ5dHI4SV9fLTZBczdoRGpNZ0hwTzNfWkluX2VOQzhFWUxUMEZWRGdPSXppSDVEUWNvd0JpN1ZnQTlUTnA1RUxRTklyY2lQRDBtRzBSTVNpSGduUHI3Nm1TTXhDYk9xWmZaTVpjLWFHVl92QkJ5OEtobC1kSHJUNER2c3ZkWFgtU0hCMTNNNlQtUzhreXIwY28xSjIyd2FCcUw1amhWSQ?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-24T19:19:50.000Z",
+      "summary": "",
+      "titleZh": "“隐藏”项目如何影响中国仓库自动化供应商的成功"
+    },
+    {
+      "title": "茉莉奶白与优必选合伙卖奶茶",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzbXFKS3dzX2hyQmxnZmxPQk5aNzRLV3E4RmFqUG1sMHdfa3RSWkNld0xJeVF4d1FLMGRiRTlYRHJjR0ZNRmZ3UHJZRThlZ1JGSzVYelNMRTlHdUY2dklxalp3?oc=5",
+      "source": "新京报",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-24T09:23:00.000Z",
-      "summary": "机器人ETF汇添富布局产业链，AI端侧逻辑转变，机器人成AI“下半场”核心。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI导盲机器人亮相山东烟台 科技助残拓宽残障群体生活边界",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wMzAwVWZOcU1wWHdHOHFhTkszdTJXRVhSUlNFNjNsdkZYYUFxZkl4X01ocUpFNmVjRGlWRHFMNTg1S1NYcDN0SlFQazdpd3B1YlN4WkpIaXN0N2ZHNnZId2c3dGM?oc=5",
-      "source": "中国新闻网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T02:17:00.000Z",
-      "summary": "山东烟台亮相AI导盲机器人，拓宽残障群体生活边界。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI赋能，拓展多元文旅场景",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzUlYtb0ZQc1B1THE5aXpxdS0wODdFWUhFVm82OU92bFl1UzNJUDVBTTBLMU9INzE0SmstR1I0UmtZT01qbWtYUlRVb0MxRTdPajMwenFaWk00NzZkSWtkdmVfZmMwWFVLMzZCSkFEajctUHJ4REVGag?oc=5",
-      "source": "新浪财经",
-      "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-24T23:14:00.000Z",
-      "summary": "无锡举办AI+文旅产业交流活动，推动AI与文旅融合应用。",
-      "summaryZh": ""
-    },
-    {
-      "title": "（乡村行·看振兴）AI选蛋机械臂装运 重庆“工厂化”养鸡破题效益农业",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLURzM2ZXdTU2djBJTHhZLXdUT0RMR3FTU0ZRd2ZLRkdSZ01zT1NMSDgxWmlTbm5USFFkQWVZQWdXOVJJT0lQR3NQVXJOektQUWg5bEcyLVJvMUhyY21NMFZPNXN1U3ZT?oc=5",
-      "source": "中国新闻网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-24T10:51:45.000Z",
-      "summary": "重庆黔江智能化养鸡场运用AI选蛋机械臂，实现工厂化养鸡提高效益。",
+      "pubDate": "2026-12-24T14:04:00.000Z",
+      "summary": "茉莉奶白与优必选合作开设智能机器人茶饮店。",
       "summaryZh": ""
     },
     {
