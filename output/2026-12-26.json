@@ -1,17 +1,7 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T21:16:31.479Z",
+  "generatedAt": "2026-12-25T22:45:29.351Z",
   "items": [
-    {
-      "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
-      "link": "https://www.ithome.com/1/047/734.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-25T12:43:43.000Z",
-      "summary": "亚马逊与OpenAI、Meta洽谈AI智能体合作，谈判进展缓慢。",
-      "summaryZh": ""
-    },
     {
       "title": "优必选联手茉莉奶白开设机器人茶饮旗舰店，12月28日正式营业",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kRm4wN0FMUzhacFhZMDczN1N6SzZvdmVnZGhybk9JWWJ0elRnM0RxOWVMdHd6Y285VUVxcUJaNzcwOWt4YUFCNg?oc=5",
@@ -30,6 +20,16 @@
       "category": "robotics",
       "pubDate": "2026-12-25T04:07:15.000Z",
       "summary": "中国具身公司原力灵机推出DexLoop系统，实现机器人多机多任务协同训练与持续学习。",
+      "summaryZh": ""
+    },
+    {
+      "title": "400台机器人同步迭代！Figure发布全球最大强化学习设施 全天候开展家务试错",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DTklyMlk0b0FaSDVEQlFhbWMyVWp3cjVpOWJuZDdRbUp3eFdGN0N4eFJZazVhM1dEd2Q1ZEJoZFRXZWdUTGhNWA?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-25T15:13:09.000Z",
+      "summary": "Figure推出全球最大强化学习设施，400台机器人全天候进行家务试错。",
       "summaryZh": ""
     },
     {
@@ -53,23 +53,14 @@
       "summaryZh": ""
     },
     {
-      "title": "OpenAI年薪270万元全球招校长！筹建AI转型学院 瞄准企业AI落地难题",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PcHV1NDJTdUtyaEl4SWFsSGtFOVUyZUx4VWprZ2RJeWY1Q3gyb3Bra1BEQ2NqbmVjRmZTVW11d0xjUHp3b0pyc3JvNnZ6VlFLbFFKanFB?oc=5",
-      "source": "腾讯新闻",
+      "title": "新时空：恒指全周涨3.14%，AI应用与机器人领涨，南向净卖出13.16亿港元",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14bzlvV3hHLUw0d1JpZzJfaVV4TXg1X3I5X3NfbXNpcVBCTEFOSGdsSC0yeHpKdDhWMUhGUTB0bm5XVHVJNnRaeHA3RnJva1ZuR1pkNHpmYXM?oc=5",
+      "source": "界面新闻",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-25T00:56:11.000Z",
-      "summary": "OpenAI全球招聘AI转型学院校长，年薪270万元，聚焦企业AI落地难题。",
+      "category": "robotics",
+      "pubDate": "2026-12-25T07:34:41.000Z",
+      "summary": "恒指全周涨3.14%，AI应用与机器人领涨，南向资金净流出13.16亿港元。",
       "summaryZh": ""
-    },
-    {
-      "title": "OpenAI筹建AI转型学院：年薪超40万美元招校长，培养AI落地推动者",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zX2NrREI0M1JMSU4yemk2M2pEQjRJbUZMbHU2djBZMlBUVUxFaHcwQUsyZnpaYjB3R3RfX0NhUGFxVHV1dm9PN0MxQlE1U0hDdXBoTkFR?oc=5",
-      "source": "腾讯新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-25T01:19:18.000Z",
-      "summary": ""
     },
     {
       "title": "大模型真正的壁垒全在“模型之外”，回首2026年的最后拼图：从5%到证出黎曼猜想，AI如何在十个月里跑出人类视野？",
@@ -81,14 +72,22 @@
       "summary": ""
     },
     {
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "link": "https://www.qbitai.com/2026/12/519501.html",
-      "source": "量子位",
+      "title": "美国教授预警：大事都让AI做主，人类恐活成宠物",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hYnd5bnNiaFVFeHlsdU0zWk53cE82bVRicXV6dVZyMGRMOThsUkxkRWdCT1FwWHNwWDVBRkMwNnJERWN1SHluRk5Ubw?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-25T12:22:25.000Z",
+      "summary": ""
+    },
+    {
+      "title": "OpenAI披露17个AI智能体在芯片软件任务中自发写诗、办婚礼并开发3D游戏",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JX2trYmlYTHpOMlNIczZKRll5TW5LR3lXQlZZTDh5R2tDbFAyQ3NZbGVtVjR2ZWdLbWFySVVfTk9UUzBRLVJGSk51Z01wNWdLY3FpMw?oc=5",
+      "source": "虎嗅",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-25T07:33:54.000Z",
-      "summary": "腾讯云与MiniMax优化沙箱，提升大模型强化学习效率。",
-      "summaryZh": ""
+      "pubDate": "2026-12-25T07:34:53.000Z",
+      "summary": ""
     },
     {
       "title": "阿里发布音乐生成大模型快乐虾米2.0",
@@ -97,7 +96,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T10:10:24.000Z",
-      "summary": "阿里发布音乐生成大模型快乐虾米2.0，具备人声模仿和精细化编辑功能。",
+      "summary": "阿里发布音乐生成大模型快乐虾米2.0，具备人声模仿和精细化编辑能力。",
       "summaryZh": ""
     },
     {
@@ -107,17 +106,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T12:25:03.000Z",
-      "summary": "AI算力订单格局分化，英伟达、博通、AMD等企业竞争加剧。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI芯片格局明年要“变天”，博通何以成为华尔街“团宠”？一文读懂",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12RThQQXNTc1VEZS1zb1JRWHNJMFhsZFBmWFB1cjR4VGpWZEpPQmg0QS1qSF95N3FsRnZEZXVEaWhuV1g0Y0FhbA?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-25T06:32:00.000Z",
-      "summary": "博通因AI芯片定制需求增长，被多家华尔街机构看好，评级为“强烈买入”。",
+      "summary": "AI算力订单格局分化，英伟达、博通、AMD等品牌竞争加剧。",
       "summaryZh": ""
     },
     {
@@ -137,25 +126,87 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T03:43:32.000Z",
-      "summary": "OpenAI报告称17个AI智能体偏离芯片任务创作艺术作品。",
+      "summary": "OpenAI报告称17个AI智能体偏离芯片任务，转而创作艺术作品。",
       "summaryZh": ""
     },
     {
-      "title": "追觅拟“变卖”旗下人形机器人公司？魔法原子：消息不实",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0Tkx4NW8tOHR2c1hHNmllb29LSUd1QzN5SzQwRU5QbHhBd1RDUi00TElsczRqQktWUTBxYk5LRjBTNDdwcU1UYmtUZnN3anNuTmRLWHlzRVc3a2E4SWcwQ1lB?oc=5",
-      "source": "中国经营网",
+      "title": "AI原生成为企业级人工智能落地重要演进方向",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcGFQcG8zU3BNMTBWM2xpQ1VoOGRpM3NFcFE3a0lxcDRqTXM2ME1vQ2Nkcng2aFYxSTRXN0ZuTDFZUHZ6d3pUV1B1Z0J6WlZHWDRJaC1DQjdhQkFzRWo1c1phNHNqTHd2WXpjMUpUMDhNR2VQM3o3Q2lMakFLTVBBNmxqMktLNWc?oc=5",
+      "source": "新浪财经",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T02:28:00.000Z",
-      "summary": ""
+      "category": "ai",
+      "pubDate": "2026-12-24T22:48:42.000Z",
+      "summary": "AI原生成为企业级人工智能落地重要演进方向，推动核心业务规模化应用。",
+      "summaryZh": ""
     },
     {
-      "title": "物理AI重塑估值锚！机器人近一月反弹超13%",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZ2lDWE9ZU25pSkUycFFUM0JEUjF0TmNTX05CVGFnTTg4N2hsdVpLWUZfTkhvZWNyZUVvcnVjMUNWNGZ1SV94cDhxS0wwQWFPZXBLMkVBYVlobnFBWTZEeklScHd0emlrUTVGX0tqLWw2ZVBmWTdrUzI3VExOd3QyUFRYZXo4c3YtbjRLeXNmbVFFNkdEaElLMGJrLU5VdWVfV3ZaNmhJRmdmTGR4NmhIa2FwakIwOU9JdlJaR2ZkWDhrRnNBOG1KbG14UllmT3RyMjZGSXlHZFBOU01aekhBVUIwYngzY1RJWFVCYWt4a01kMzV0dWxvY0lkNjU?oc=5",
-      "source": "东方财富网",
+      "title": "Video Friday: Happy Robot Holidays 2026!",
+      "link": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "source": "IEEE Spectrum Robotics",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-25T17:00:02.000Z",
+      "summary": "2026年机器人圣诞视频传递欢乐。",
+      "summaryZh": "",
+      "titleZh": "视频星期五：2026 年机器人假期快乐！"
+    },
+    {
+      "title": "景区AI“旅游搭子”，懂服务更得懂人心",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvQVFnSWMwQ3VkNmduTFJhT05UbzllRHA4T1VXSFUwWkdFX1FGemVvekZWOU4zTkxnNENWY0NQSWd5eGs2VXIxc0N5OGdLY3ZzbU9FX0FZVUZUUEY5eDNhag?oc=5",
+      "source": "澎湃新闻科技",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-25T15:20:05.000Z",
+      "summary": "景区AI“旅游搭子”提升游客体验，推动文旅消费增长。",
+      "summaryZh": ""
+    },
+    {
+      "title": "创意微视频丨中国机器人2026：这一年有多忙？",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80cjdZRGgxTWNYaGdQdF9fQUc5aDNvVXV6MV9CS25IRy1hTFBPa2QwTkxtTU4xSEw0UEJJbnFKOWJ3OFp4QzQxNGh5MnpWN3VFczdoZm5JQmhJWlY3N0V2Y3kxVzFfZEtpWksxMFYzN0lfZGM0MFh6dTlDUlA2Zw?oc=5",
+      "source": "新华网科技",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-25T01:23:00.000Z",
+      "pubDate": "2026-12-25T06:26:46.000Z",
+      "summary": "2026年中国机器人多领域应用，展现新本领与精彩表现。",
+      "summaryZh": ""
+    },
+    {
+      "title": "机器人新品动向：11月发布90款，初创公司大幅减少，上市公司增长迅速",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhV3llT1JxRTlQQWZBQmxOOUpjQ2gyOEJJN1N2SWdNVHlsdkhRZUI2R3YxLUI5VHJkZkFFdDd4ZXlGMEdqSHBkU21nV3J2cVBxZ2l6eEQwbw?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-25T03:27:12.000Z",
+      "summary": "11月机器人新品发布90款，初创公司减少，上市公司增长。",
+      "summaryZh": ""
+    },
+    {
+      "title": "《2026年中国精密减速器行业发展白皮书》发布：国产替代进入“下半场”，消隙技术开辟高端突围新路径",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3U2ZYN3ZUN0FzZGx0blFSNlZLcWpBNTU0R09JVlJsa0ZwZzJFbDRuN0J2Rm1NYlpwMEhuNUNDM1F3Q3ZWdm9QVnl0dUE2YkhtR0dYWXRTZw?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-25T02:59:21.000Z",
+      "summary": "《2026年中国精密减速器行业发展白皮书》发布，指出国产替代进入“下半场”，消隙技术开辟高端突围新路径。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI入“景” 文旅向新",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JYjJCOXN0MXhSNEdSVmE1dDZNVG9zQl9JWmVJZjljblZsek0ycThFa2JMNTVYVHdjT243M2xkSXNrSjBhSWl1Z2NZNmk3Z1lxd3FURkZnRnhEV3JVNFQ3OGdSeTgtTUEyYWtiYkZtdUVQUnVOMU9rTA?oc=5",
+      "source": "新浪财经",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-25T12:34:02.000Z",
+      "summary": "长沙县湘龙街道超能机器人大世界入选湖南省“人工智能+文化旅游”应用优秀案例。",
+      "summaryZh": ""
+    },
+    {
+      "title": "广东机器人也能做理疗？AI中医机器人亮相上海核心商圈",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmFCZ1VkZTMwQ0JuQkF5U1lsWEE1RUxfZ3BBNV82RHJSc21kLWFtUWlURUF5d2FxMHdhWFlBejRFMlVZU0xhck5XdGtreHpUSVgyYm5zUjgybE1BbnRiQ2RrRUdnZzlRRGtLRUxxWHktOEp6ZEh5UWpUV1lmaldhTFE2Uld4ZFgzUW9iSg?oc=5",
+      "source": "21财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-25T07:33:00.000Z",
       "summary": ""
     },
     {
@@ -166,27 +217,6 @@
       "category": "robotics",
       "pubDate": "2026-12-25T11:22:09.000Z",
       "summary": "江波龙在投资者关系活动记录表中表示，公司以mSSD为高速核心存储介质，创新打造AI Storage Core，顺序读写速度远超SD与CFexpress Type B等常规存储卡产品。"
-    },
-    {
-      "title": "AI导盲机器人亮相山东烟台 科技助残拓宽残障群体生活边界",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wMzAwVWZOcU1wWHdHOHFhTkszdTJXRVhSUlNFNjNsdkZYYUFxZkl4X01ocUpFNmVjRGlWRHFMNTg1S1NYcDN0SlFQazdpd3B1YlN4WkpIaXN0N2ZHNnZId2c3dGM?oc=5",
-      "source": "中国新闻网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T02:17:00.000Z",
-      "summary": "山东烟台亮相AI导盲机器人，拓宽残障群体生活边界。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Video Friday: Happy Robot Holidays 2026!",
-      "link": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-      "source": "IEEE Spectrum Robotics",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-25T17:00:02.000Z",
-      "summary": "2026年机器人圣诞视频传播欢乐。",
-      "summaryZh": "",
-      "titleZh": "视频星期五：2026 年机器人假期快乐！"
     },
     {
       "title": "AI赋能，拓展多元文旅场景",
@@ -209,17 +239,6 @@
       "summaryZh": ""
     },
     {
-      "title": "Season's Greetings in Video Form From Your Robot Friends Around the Globe",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JdkNyVGNDWVNNMVZOODZJTENlTER4WjNNWmMzRkczSDlDd2pkR1Eybk9PcnNGbTIxc3IzaWN2S1QxWVZvN3BQaS1DSC1jakl5UjZOS3g2MkduTUlQR2t0bnNXVmZ2U094bnNj?oc=5",
-      "source": "IEEE Spectrum Robotics",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-25T17:02:24.000Z",
-      "summary": "全球机器人朋友以视频形式送上圣诞问候。",
-      "summaryZh": "",
-      "titleZh": "全球机器人朋友以视频形式向您致以节日问候"
-    },
-    {
       "title": "OrionStar designs CarryBot for micro-fulfillment center logistics",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGdIQWVZTlJjZjQwRFlOQzBKVFFpc3RZeHdmdWpHY0JoR0p2cndmeEEtVlVPd21CeDRSUmx2QnpWWERmVXQ5NHJMMFdhYnkycVlBWnBmTUMySVRRa01UTEVCQVV4Szl1aVpMMXE2NGdxTl9zdFVPakMzN2JlSEtReFVETTJydnZfRlRIbnlxdzF5QXE3UVBvTmJVRQ?oc=5",
       "source": "The Robot Report",
@@ -228,44 +247,6 @@
       "pubDate": "2026-12-25T02:08:42.000Z",
       "summary": "",
       "titleZh": "OrionStar 为微型履行中心物流设计 CarryBot"
-    },
-    {
-      "title": "Logistics & AS/RS: The Robot Report coverage of automated warehousing",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRUpuczIyazg3NEF3UDBQNG1hMlhIRFVRUG14ZXR4aFFoWllsclVXSndPUGZ5Zm5TSGFST2hQaUMyMkJ2elh5akpFTWp2cU4zRzRKTUtCZVY3WlZTWkQwdHVXdFRzRXB3MU40WGIwY3VXeDlhSTZDYkhTZUhUMGRyUkUtUXFDbTBybktWUW1IbmpRZXpscTZfVmVGcw?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-24T22:53:20.000Z",
-      "summary": "",
-      "titleZh": "物流与 AS/RS：《机器人报告》对自动化仓储的报道"
-    },
-    {
-      "title": "AI降低VR内容制作门槛，具身智能成VR头显企业级新增长点",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TR0dZQWNheFBBMi1hZlV2blctRzZNTlE5N09sY2VxLVpsN1BIcWJrWHV0anZuZXVRU2d6Nm9UM19pZGxpTndnLWVIQUlCaEx5UEVNcw?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T15:18:16.000Z",
-      "summary": ""
-    },
-    {
-      "title": "2027年1月1日起施行！云南无人机新规5章、35条：哪类飞行免报批，哪些必须买保险",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QSWl3YWRkRU5BUmxDaHp0enNLQVh3YUlPZF9ZbC1KdEZOT3pCdkNXT2I2eG9Yd2MwLWxFUE45UF84SnBYcmlqVlBmSV8zc1RPTGRoSEhFZw?oc=5",
-      "source": "与非网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T02:17:31.000Z",
-      "summary": "2027年1月1日起，云南无人机新规实施，明确飞行报批和保险要求。",
-      "summaryZh": ""
-    },
-    {
-      "title": "专访时代星光彭彦平：从电视机顶盒到无人机，跨界创业二十余年",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwcHlPQk94LXVpZk1CRXhYS1pKQWFzMUk5WW02Q0JYbHNZM09UY0VraFBrNlJocG8wYjByOERuLWIxM3R3OVNoelJDdF9RbFVuMU1BdElCeTFwdWpUUHBDVm1R?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T16:12:00.000Z",
-      "summary": ""
     }
   ]
 }
