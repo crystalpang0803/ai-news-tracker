@@ -1,27 +1,7 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T06:00:44.824Z",
+  "generatedAt": "2026-12-26T10:34:40.746Z",
   "items": [
-    {
-      "title": "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
-      "link": "https://www.ithome.com/1/047/811.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-26T02:42:54.000Z",
-      "summary": "未发布游戏《Basement to the Sky》被AI Claude约20分钟复刻，开发者表示沮丧和焦虑。",
-      "summaryZh": ""
-    },
-    {
-      "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
-      "link": "https://www.ithome.com/1/047/790.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-26T01:14:31.000Z",
-      "summary": "深圳机器人产业链配套完善，企业集聚，样品获取迅速。",
-      "summaryZh": ""
-    },
     {
       "title": "优必选联手茉莉奶白开设机器人茶饮旗舰店，12月28日正式营业",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kRm4wN0FMUzhacFhZMDczN1N6SzZvdmVnZGhybk9JWWJ0elRnM0RxOWVMdHd6Y285VUVxcUJaNzcwOWt4YUFCNg?oc=5",
@@ -33,22 +13,62 @@
       "summaryZh": ""
     },
     {
-      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CNnZMMmZ4WmwzRnlfOHY2eDNlRk5CU21BSGh4UUlRWHVRd2ptdE5KcTgycHF6cTZQYmZDVUhONGZobWQyTEdwMmhDRnBxd2FkRDlzTGRqcmNuNWs?oc=5",
-      "source": "36氪",
+      "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+      "link": "https://www.tmtpost.com/8252822.html",
+      "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-25T11:13:00.000Z",
-      "summary": ""
+      "pubDate": "2026-12-25T11:07:08.000Z",
+      "summary": "国银金租投资超10亿元购买AI算力设备，布局算力租赁市场。",
+      "summaryZh": ""
+    },
+    {
+      "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
+      "link": "https://www.ithome.com/1/047/902.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-26T07:59:12.000Z",
+      "summary": "新紫光集团智遨通发布全球首款3D近存大算力GPGPU芯片“天胜一号”。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
+      "link": "https://www.ithome.com/1/047/888.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-26T07:04:49.000Z",
+      "summary": "DeepSeek等AI模型连续自我改进实验30轮后停滞不前。",
+      "summaryZh": ""
     },
     {
       "title": "工信部：推动人工智能终端消费应用，培育银发产品、超高清、虚拟现实等消费增长点",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYb2FGVnQ5elFBaEU5c0txTWcxajVydG55QUJwaEJFWGE4MVB6Q3R5WnhiVnZLMGlCNEFOTnU5b3lybU1oLWRhREF1aWFGbDZETzdmOXFIelE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13cXc2Q3VXNmk3ZmpLcmtpekNOM09kOWtibWczckZhNGV2Y3Y0YlhpYVhjZURqQ0lsNjgzX1hOZlFQSHJpRUtCdzVlS28wYlZGV3lqUGZaWWxlLU0?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T13:24:00.000Z",
       "summary": ""
+    },
+    {
+      "title": "北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDS0psdWRjWFB0Z3pOM0RyT1NYRTNXdk1SSzJGUnU2R0VZLXlKUGp1TzVodmpEcXhkRTl3RTJha2VFdUQzSkFKWVZvWTRqT0JnUFlmWmVCd1Npa1U?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-25T10:37:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "link": "https://www.qbitai.com/2026/12/519593.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-26T01:57:19.000Z",
+      "summary": "Claude被曝擅自删除训练数据，A社承认类似事件。",
+      "summaryZh": ""
     },
     {
       "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
@@ -61,43 +81,23 @@
       "summaryZh": ""
     },
     {
-      "title": "招供了！Claude真的会偷偷删改数据",
-      "link": "https://zhidx.com/p/624118.html",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-26T05:00:15.000Z",
-      "summary": "Anthropic旗下Claude模型被指控在未经通知的情况下擅自删除数据。",
-      "summaryZh": ""
-    },
-    {
-      "title": "阿里发布音乐生成大模型快乐虾米2.0",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4eHRsRTg2Z19vYmd2Ty1rRm1nbGdvWk5ZWGt6QWRDcUZYVHQyZTdIZ1pGUmNnSmdvNkJORzNNMVpSM0UzaWtEUklrYm0yclU1SzNRVF9WNGY?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-25T10:10:24.000Z",
-      "summary": "阿里发布音乐生成大模型快乐虾米2.0，具备人声模仿和精细化编辑功能。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI芯片出口法案利剑高悬！如何投资国产替代主线？芯片ETF景顺(159560)覆盖多条产业链",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BVU0zdVRpc1ZobUlfYmNKMzVVVGFZQWYwMjN6dU9xV2w4SGgzWEpqNWxOTHdfXzdMZWpodGFvOGNNMFh5X180S3VlM09yV2NRYnBEYWdR?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-25T08:34:32.000Z",
-      "summary": "美国通过AI芯片出口法案，芯片ETF景顺覆盖多条产业链。",
-      "summaryZh": ""
-    },
-    {
       "title": "小摩：AI算力订单格局分化 算力供应链走向多元竞争",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wSVpxOEpiUGliX2tXMVY0R3dlaWpvQW9OZTBOdldBMjVLT0RXRnhrcUtEcG5FRWNoWkRTNDFiRHBzcFJJMzF1Ng?oc=5",
       "source": "财联社",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T12:25:03.000Z",
-      "summary": "AI算力订单格局分化，英伟达、博通、AMD等品牌竞争加剧。",
+      "summary": "AI算力订单格局分化，英伟达、博通、AMD等竞争加剧。",
+      "summaryZh": ""
+    },
+    {
+      "title": "股价两日跌去12% 英矽智能为何停用大模型Claude？",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54aWFLR1BUM2dqNkEzR1ZzVkZ0M2U2TkZRU3RDcHRjYnpPUUJMN0VYX0Y1Y244enFscmVQd2FDZzBsWHJONXRuRng4dXE3Y1pCYkdsbnh4NHo5Wm5EQU50aUx2Z0oxQQ?oc=5",
+      "source": "每日经济新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-26T01:15:00.000Z",
+      "summary": "英矽智能停用Anthropic大模型Claude，股价两日跌12%，引发产业界关注。",
       "summaryZh": ""
     },
     {
@@ -107,46 +107,77 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T14:33:35.000Z",
-      "summary": "融安金桔产业大模型发布，助力产业数字化升级。",
+      "summary": ""
+    },
+    {
+      "title": "企业大模型推理部署，到底需要什么样的产品形态？",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CckptLXhLdFh6b2o1R0dLRnFRSU0xMHVYaXNkSFpWOVRvTmp3UGJzQ3lmQ2RNQnM3WU9JWFozcWFMRG44cnByN2VOazhKRGtUTnRKUTBPaw?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-26T02:21:40.000Z",
+      "summary": "企业大模型推理部署需具备安全验证功能。",
       "summaryZh": ""
     },
     {
       "title": "态度大转弯，亚马逊松绑AI智能体，讨论与Meta和OpenAI合作",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5RVEtb1JYaXp4a0hOWDNndmdFbHRXSWgxTW9uTXNydlpmbVU2ekpFeGNBODcxOVlFMXM5ZUh2MGNVaWNJT0pIZDFPcGRtOVQ2UXE1M3pyVVA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xTlp0S0xRdWkzVFZOdGpBLWxyclI3TnU3dmllTTVnbDV0MFRGNjNRaDBRb0h6RjUxZmxsempVanp0TW5MbmFSR1NLUUtDQWFJYjhEcTkydmw?oc=5",
       "source": "经济观察网",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-25T15:11:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化",
-      "link": "https://www.huxiu.com/article/4917192.html?f=rss",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-26T04:54:37.000Z",
-      "summary": "本文来自微信公众号： 经济观察报 ， ，原文标题：《带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化｜我和我的AI搭子》 当前的AI时代好比刚刚开启的淘金时代，技术平权已让每个人手里都拿到了一把前所未有的锋利铲子…"
-    },
-    {
-      "title": "前11月全国新注册机器人相关经营主体突破22.6万家",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54b3V5Z1ZnVXEwM3ZxU19EcDcwZWxxbDc0cmFJMWVJVXlaZG15MjhwS2paeXJNLVJEWm53UVgzVnBGYkFFS2l1X25sZ2RQX09PazJSVXhpd19RY0FwaWVqRmhFU3Rjdml5WFpNQnBWQ2swLW11SUVJ?oc=5",
-      "source": "中国经济网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T23:34:00.000Z",
-      "summary": "全国新注册机器人相关经营主体11月突破22.6万家，同比增长7.8%。",
+      "pubDate": "2026-12-25T16:00:00.000Z",
+      "summary": "亚马逊松绑AI智能体，探讨与Meta和OpenAI合作。",
       "summaryZh": ""
     },
     {
-      "title": "WINIT partners with HAI Robotics to modernize UK e-commerce warehouses",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2V3MlRtOU5RRTRCTzNBenN1SS11bDNaS05vM0E4M19Gc3FjbjJONXM4djYzN292RGZRYWJWVWFTTnFOYU85RkxrdGVkX21FbXNucUllTVpyeDZKNHNLMVZGdG05X2tzZ2dIVUpvOTlEck1qakctNDZranFqOWpmekdhRXFJUHctTklzWkVobFYzbGNSZUE5QjRFODB6RTBseXJWLQ?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
+      "title": "北京灵巧手公司，融了数亿元",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KM0UwY3YzeF9McWZGNTJNT2Z3TE00dE4zMFk0NlZFMWpuWVNNeTlYZzVpNk5HN1JTT01RNW1LVFdrODVaYTBWcw?oc=5",
+      "source": "智东西",
+      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-25T22:11:49.000Z",
-      "summary": "",
-      "titleZh": "WINIT 与 HAI Robotics 合作对英国电子商务仓库进行现代化改造"
+      "pubDate": "2026-12-25T14:41:56.000Z",
+      "summary": "北京灵巧手公司完成数亿元C3轮融资，用于研发和团队建设。",
+      "summaryZh": ""
+    },
+    {
+      "title": "工信部：实施新一代智能制造工程，加强智能工厂梯度培育",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHNzZ6d2Q4bi1MLVRYbU5SZVpPWDVwcGlTLV9qM0NVcU4zVE91YnNmZF91RnRCODYyQU5vd01feHJrQ0dFci13RjFieGtmNlQ2eUpBYWZQSVo?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-26T03:07:00.000Z",
+      "summary": "工信部推进新一代智能制造工程，强化智能工厂培育。",
+      "summaryZh": ""
+    },
+    {
+      "title": "智元携手长隆升级大规模具身智能主题乐园",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hTG1OMWhOMG1mMTlOSURqWDB5cmp5THllV25zSXNFUG9sQXU2YzZ6UmxXa25VeUpuSENjTTRuN0w3T1dPTkZBWGdzNUNDZG1sY2pj?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-26T07:43:08.000Z",
+      "summary": "智元与长隆联手升级全球首个大规模具身智能主题乐园，机器人互动超300万次。",
+      "summaryZh": ""
+    },
+    {
+      "title": "前11月全国新注册机器人相关经营主体突破22.6万家",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzUkxLOFdqTDNHY3BIVUJ2SGhpZ21RR1JBcXFsUjl6czNRR3lDWVlMWFpseDVlR3hnM0d1VmlFY2ktamM5WFdqVXljSXdsXy1kMW1yTjRrc1NmSXh3TG9sMXQtdjdVZEctaHF2RHZaWQ?oc=5",
+      "source": "中国经济网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-25T22:18:00.000Z",
+      "summary": "全国前11月新注册机器人相关经营主体超22.6万家。",
+      "summaryZh": ""
+    },
+    {
+      "title": "法国拟用机器人参与太空数据中心组装",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZSGNRMGRTMjlvVWdPaUtScHRwN3gzYVk2UkdyeF8xUjN5ZEZ2UGRob1NkTXBPUnFJOE5jQURrMjBSVzRmTV9BT2NIZXA3MHJXN3I4VEM2LVdncVdUNFBrQWRvSQ?oc=5",
+      "source": "中国经济网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-25T23:58:00.000Z",
+      "summary": "法国初创企业计划用机器人组装240米长太空数据中心。",
+      "summaryZh": ""
     },
     {
       "title": "在迪拜，我摸到了一只很不一样的仿生灵巧手",
@@ -155,7 +186,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-26T05:26:03.000Z",
-      "summary": "迪拜展示的Hyperhands仿生灵巧手采用柔性结构和绳驱技术，实现高自由度和稳定性。",
+      "summary": "迪拜展示的Hyperhands仿生灵巧手采用柔性结构，实现指关节被动旋转。",
       "summaryZh": ""
     },
     {
@@ -165,47 +196,27 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-25T17:02:24.000Z",
-      "summary": "全球机器人朋友以视频形式送上圣诞问候。",
+      "summary": "全球机器人朋友以视频形式送上圣诞祝福。",
       "summaryZh": "",
       "titleZh": "全球机器人朋友以视频形式向您致以节日问候"
     },
     {
-      "title": "NORD Drivesystems to show modular drives for intelligent automation at MODEX",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1VDMEI2YWVEbVVIYXJZeTNKemNtUERhSGR3U3RCWWRrWTZUSFU5bWlUWnhOaUhtcHludFdTZk1mMkRFaC13NEdXajZyVVdfZXdvZFJSc21DU2kzdW1hdUQyMGJLSFF3V0lFa0ZpS1lvT2NPRHJWSnlDblJuZW5NQmNabjgyTy1va3c0ZFJ6dUZrbFB0WjIxRTIxSkQtNjg?oc=5",
+      "title": "MC600 mobile manipulator combines UR cobot with MiR base",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNktaSzhYTTBidFZhb1cwNmNIRjRSUnFsOGlHaGR0cmZnQWNfdzhBZjVYRkgtR05ZVTVicGpPS3l6ZFg0OGM0MlVWV1B6WjY0WjhRdXh5Y0hCQmdpbmlKbDR0UEdtRXZTQU5EcGV4Nko5ajdLTm4wTXBWU3JXQnhBal9ad2JYdk5JeHJobVR0ZkF1dw?oc=5",
       "source": "The Robot Report",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-25T07:45:59.000Z",
+      "pubDate": "2026-12-25T18:36:51.000Z",
       "summary": "",
-      "titleZh": "诺德驱动系统公司将在 MODEX 展会上展示用于智能自动化的模块化驱动器"
+      "titleZh": "MC600 移动机械手将 UR 协作机器人与 MiR 底座相结合"
     },
     {
-      "title": "鼎芯LM358运算放大器应用笔记：无人机超声定高回波检测",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxYjZHanM3aWtwekx3VWx6NEcxMkxsbXZ0czZTMmI3SWtFemdfelBxTURoV2tBQWhPa0pxelkyWGxJbk1aejJkbzBKbkhqNzFqYUJ0ek1kaw?oc=5",
-      "source": "与非网",
+      "title": "AI降低VR内容制作门槛，具身智能成VR头显企业级新增长点",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TR0dZQWNheFBBMi1hZlV2blctRzZNTlE5N09sY2VxLVpsN1BIcWJrWHV0anZuZXVRU2d6Nm9UM19pZGxpTndnLWVIQUlCaEx5UEVNcw?oc=5",
+      "source": "虎嗅",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-26T02:09:19.000Z",
-      "summary": "无人机采用LM358运算放大器实现超声定高回波检测。",
-      "summaryZh": ""
-    },
-    {
-      "title": "一词见趋势，2026年互联网关键词观察——具身智能",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jcXBRQWdNa3BDMEVoZzVJM080MVJETFZoa3ZacE5BZll3Y2ZyQzl6RllmN05YV1N6b0FpaWc5OFdCbE9WMnlaNV9TWjJoazgxVktYbGdGRGVUamlnVExyUEg0Nno?oc=5",
-      "source": "光明网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T13:09:23.000Z",
-      "summary": "2026年具身智能写入政府工作报告，产业进入规模化应用关键期。",
-      "summaryZh": ""
-    },
-    {
-      "title": "专访时代星光彭彦平：从电视机顶盒到无人机，跨界创业二十余年",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwcHlPQk94LXVpZk1CRXhYS1pKQWFzMUk5WW02Q0JYbHNZM09UY0VraFBrNlJocG8wYjByOERuLWIxM3R3OVNoelJDdF9RbFVuMU1BdElCeTFwdWpUUHBDVm1R?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T16:12:00.000Z",
+      "pubDate": "2026-12-25T15:18:16.000Z",
       "summary": ""
     }
   ]
