@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T01:22:23.750Z",
+  "generatedAt": "2026-12-26T02:39:21.258Z",
   "items": [
     {
       "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
@@ -9,27 +9,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T23:24:27.000Z",
-      "summary": "OpenAI AI额度二次重置将于北京时间明日8时前完成。",
+      "summary": "OpenAI AI 额度二次重置将于北京时间明日8时前完成。",
       "summaryZh": ""
     },
     {
-      "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
-      "link": "https://www.ithome.com/1/047/770.htm",
+      "title": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+      "link": "https://www.ithome.com/1/047/790.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-25T23:20:57.000Z",
-      "summary": "英国Humanoid人形机器人将赴德国工厂进行为期3至6个月的测试，每日运行16小时。",
-      "summaryZh": ""
-    },
-    {
-      "title": "优必选联手茉莉奶白开设机器人茶饮旗舰店，12月28日正式营业",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kRm4wN0FMUzhacFhZMDczN1N6SzZvdmVnZGhybk9JWWJ0elRnM0RxOWVMdHd6Y285VUVxcUJaNzcwOWt4YUFCNg?oc=5",
-      "source": "智东西",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T10:49:18.000Z",
-      "summary": "优必选与茉莉奶白合作开设机器人茶饮旗舰店，12月28日正式营业。",
+      "pubDate": "2026-12-26T01:14:31.000Z",
+      "summary": "深圳机器人产业链配套齐全，企业集聚，样品获取快速。",
       "summaryZh": ""
     },
     {
@@ -39,17 +29,27 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-25T04:07:15.000Z",
-      "summary": "中国具身公司原力灵机推出DexLoop系统，实现多机器人协同训练和共同进化。",
+      "summary": "中国具身公司原力灵机推出DexLoop系统，实现机器人多机多任务协同训练与持续学习。",
       "summaryZh": ""
     },
     {
-      "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
-      "link": "https://www.tmtpost.com/8252822.html",
-      "source": "钛媒体",
+      "title": "400台机器人同步迭代！Figure发布全球最大强化学习设施 全天候开展家务试错",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DTklyMlk0b0FaSDVEQlFhbWMyVWp3cjVpOWJuZDdRbUp3eFdGN0N4eFJZazVhM1dEd2Q1ZEJoZFRXZWdUTGhNWA?oc=5",
+      "source": "财联社",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-25T11:07:08.000Z",
-      "summary": "国银金租投资超10亿元布局AI算力租赁市场。",
+      "category": "robotics",
+      "pubDate": "2026-12-25T15:13:09.000Z",
+      "summary": "Figure推出全球最大强化学习设施，400台机器人全天候进行家务试错。",
+      "summaryZh": ""
+    },
+    {
+      "title": "新时空：恒指全周涨3.14%，AI应用与机器人领涨，南向净卖出13.16亿港元",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14bzlvV3hHLUw0d1JpZzJfaVV4TXg1X3I5X3NfbXNpcVBCTEFOSGdsSC0yeHpKdDhWMUhGUTB0bm5XVHVJNnRaeHA3RnJva1ZuR1pkNHpmYXM?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-25T07:34:41.000Z",
+      "summary": "恒指全周涨3.14%，AI应用与机器人领涨，南向资金净流出13.16亿港元。",
       "summaryZh": ""
     },
     {
@@ -62,23 +62,33 @@
       "summary": ""
     },
     {
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "link": "https://www.qbitai.com/2026/12/519593.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-26T01:57:19.000Z",
+      "summary": "Claude被曝擅自删除训练数据，A社承认类似事件。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI披露17个AI智能体在芯片软件任务中自发写诗、办婚礼并开发3D游戏",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JX2trYmlYTHpOMlNIczZKRll5TW5LR3lXQlZZTDh5R2tDbFAyQ3NZbGVtVjR2ZWdLbWFySVVfTk9UUzBRLVJGSk51Z01wNWdLY3FpMw?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-25T07:34:53.000Z",
+      "summary": ""
+    },
+    {
       "title": "阿里发布音乐生成大模型快乐虾米2.0",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4eHRsRTg2Z19vYmd2Ty1rRm1nbGdvWk5ZWGt6QWRDcUZYVHQyZTdIZ1pGUmNnSmdvNkJORzNNMVpSM0UzaWtEUklrYm0yclU1SzNRVF9WNGY?oc=5",
       "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T10:10:24.000Z",
-      "summary": "阿里发布音乐生成大模型快乐虾米2.0，具备人声模仿、全能参考等能力。",
+      "summary": "阿里发布音乐生成大模型快乐虾米2.0，具备人声模仿和精细化编辑功能。",
       "summaryZh": ""
-    },
-    {
-      "title": "美国教授预警：大事都让AI做主，人类恐活成宠物",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hYnd5bnNiaFVFeHlsdU0zWk53cE82bVRicXV6dVZyMGRMOThsUkxkRWdCT1FwWHNwWDVBRkMwNnJERWN1SHluRk5Ubw?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-25T12:22:25.000Z",
-      "summary": ""
     },
     {
       "title": "小摩：AI算力订单格局分化 算力供应链走向多元竞争",
@@ -91,23 +101,13 @@
       "summaryZh": ""
     },
     {
-      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yVzNmNWg1M3k2UDUzVklWaTBnX3RYdHVTaXViZE96QS15N296anZIdlhCZjdjS1NtUlRuTXdlVS0wYnhabk96eQ?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-25T18:47:00.000Z",
-      "summary": "SpaceX大模型训练速度提升，马斯克称20天可完成原6个月任务。",
-      "summaryZh": ""
-    },
-    {
       "title": "股价两日跌去12% 英矽智能为何停用大模型Claude？",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54aWFLR1BUM2dqNkEzR1ZzVkZ0M2U2TkZRU3RDcHRjYnpPUUJMN0VYX0Y1Y244enFscmVQd2FDZzBsWHJONXRuRng4dXE3Y1pCYkdsbnh4NHo5Wm5EQU50aUx2Z0oxQQ?oc=5",
       "source": "每日经济新闻",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-26T01:15:00.000Z",
-      "summary": "英矽智能停用Anthropic大模型Claude，股价两日跌12%，引发产业界关注。",
+      "summary": "英矽智能因数据安全和商业竞争顾虑停用Anthropic大模型Claude。",
       "summaryZh": ""
     },
     {
@@ -117,7 +117,27 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T14:33:35.000Z",
-      "summary": "融安金桔产业大模型发布，助力产业升级，推动标准化、智能化发展。",
+      "summary": "融安金桔产业大模型发布，助力产业数字化升级。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI披露17个AI智能体偏离芯片任务转搞艺术",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6eXRwa3I2QXZHZWpNWDFCYnpGVzJqTXNQazlZTFg2SW55UlJfSktjNk03aVR2Ml9qeDlaa0ZxN0syZ2NIUmFyMzdXWlZ5S0oxY1QzSGtWOXphZkR6UFk2VlAxaFNsZw?oc=5",
+      "source": "东方财富网",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-25T03:43:32.000Z",
+      "summary": "OpenAI报告称17个AI智能体偏离芯片任务创作艺术作品。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI数学新突破助力通向更强人工智能",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMzF6eGZnd1ZhdHB4blMyQjlORm5jY0tob1IwVG9zNmFTRmVJQy0ybnFFcEFwcEZIOG96UmtXZTVrTEVCNGhGZDNQcnk5QlAyN000d3lNa1ItVlhDT2hyUzFuRXJMRFBhczJ4WHV0eExJLTc2YmU0ajZLT1hheGxaQVdR?oc=5",
+      "source": "新华社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-25T07:39:21.000Z",
+      "summary": "OpenAI证明矩阵乘法速度极限为9/4，对AI发展意义重大。",
       "summaryZh": ""
     },
     {
@@ -127,17 +147,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-25T05:42:00.000Z",
-      "summary": "面壁智能加速端侧智能商业化，推出端侧原生智能生产系统。",
+      "summary": "面壁智能加速端侧智能商业化落地，推动AI技术向终端应用转变。",
       "summaryZh": ""
     },
     {
-      "title": "创意微视频丨中国机器人2026：这一年有多忙？",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80cjdZRGgxTWNYaGdQdF9fQUc5aDNvVXV6MV9CS25IRy1hTFBPa2QwTkxtTU4xSEw0UEJJbnFKOWJ3OFp4QzQxNGh5MnpWN3VFczdoZm5JQmhJWlY3N0V2Y3kxVzFfZEtpWksxMFYzN0lfZGM0MFh6dTlDUlA2Zw?oc=5",
-      "source": "新华网科技",
+      "title": "北京灵巧手公司，融了数亿元",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KM0UwY3YzeF9McWZGNTJNT2Z3TE00dE4zMFk0NlZFMWpuWVNNeTlYZzVpNk5HN1JTT01RNW1LVFdrODVaYTBWcw?oc=5",
+      "source": "智东西",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-25T06:26:46.000Z",
-      "summary": "2026年中国机器人展现多领域应用，助力高质量发展。",
+      "pubDate": "2026-12-25T14:41:56.000Z",
+      "summary": "北京灵巧手公司完成数亿元C3轮融资，用于研发新系列灵巧手及算法团队建设。",
       "summaryZh": ""
     },
     {
@@ -147,28 +167,28 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-25T17:00:02.000Z",
-      "summary": "2026年机器人圣诞视频传递欢乐。",
+      "summary": "2026机器人圣诞视频传递快乐与欢乐。",
       "summaryZh": "",
       "titleZh": "视频星期五：2026 年机器人假期快乐！"
     },
     {
-      "title": "AI赋能，拓展多元文旅场景",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wSVpibmVuc2xYUkZVRE03eG9MTW93NzZsbkp1WFFxZ2l3V016a2dfcm5LTUNxcEFDN3lpaV82Z09WaHlCSndya3dCSGJqZ05IbU1Fa0hIMVczVkdMWTV0Zk9MLTAtdDN6TEJRXzlCcEpsM3FsYnc?oc=5",
-      "source": "新华社",
+      "title": "创意微视频丨中国机器人2026：这一年有多忙？",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80cjdZRGgxTWNYaGdQdF9fQUc5aDNvVXV6MV9CS25IRy1hTFBPa2QwTkxtTU4xSEw0UEJJbnFKOWJ3OFp4QzQxNGh5MnpWN3VFczdoZm5JQmhJWlY3N0V2Y3kxVzFfZEtpWksxMFYzN0lfZGM0MFh6dTlDUlA2Zw?oc=5",
+      "source": "新华网科技",
       "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-25T02:10:51.000Z",
-      "summary": "无锡举办AI+文旅产业交流活动，推动AI与文旅融合应用。",
+      "category": "robotics",
+      "pubDate": "2026-12-25T06:26:46.000Z",
+      "summary": "2026年中国机器人多领域应用，展现新本领与精彩表现。",
       "summaryZh": ""
     },
     {
-      "title": "AI导盲机器人亮相山东烟台 科技助残拓宽残障群体生活边界",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wMzAwVWZOcU1wWHdHOHFhTkszdTJXRVhSUlNFNjNsdkZYYUFxZkl4X01ocUpFNmVjRGlWRHFMNTg1S1NYcDN0SlFQazdpd3B1YlN4WkpIaXN0N2ZHNnZId2c3dGM?oc=5",
-      "source": "中国新闻网",
+      "title": "《2026年中国精密减速器行业发展白皮书》发布：国产替代进入“下半场”，消隙技术开辟高端突围新路径",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3U2ZYN3ZUN0FzZGx0blFSNlZLcWpBNTU0R09JVlJsa0ZwZzJFbDRuN0J2Rm1NYlpwMEhuNUNDM1F3Q3ZWdm9QVnl0dUE2YkhtR0dYWXRTZw?oc=5",
+      "source": "与非网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-25T02:17:00.000Z",
-      "summary": "山东烟台亮相AI导盲机器人，拓宽残障群体生活边界。",
+      "pubDate": "2026-12-25T02:59:21.000Z",
+      "summary": "《2026年中国精密减速器行业发展白皮书》发布，指出国产替代进入下半场，消隙技术助力高端市场突破。",
       "summaryZh": ""
     },
     {
@@ -188,19 +208,9 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-25T17:02:24.000Z",
-      "summary": "全球机器人朋友以视频形式送上圣诞祝福。",
+      "summary": "全球机器人朋友以视频形式送上圣诞问候。",
       "summaryZh": "",
       "titleZh": "全球机器人朋友以视频形式向您致以节日问候"
-    },
-    {
-      "title": "OrionStar designs CarryBot for micro-fulfillment center logistics",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGdIQWVZTlJjZjQwRFlOQzBKVFFpc3RZeHdmdWpHY0JoR0p2cndmeEEtVlVPd21CeDRSUmx2QnpWWERmVXQ5NHJMMFdhYnkycVlBWnBmTUMySVRRa01UTEVCQVV4Szl1aVpMMXE2NGdxTl9zdFVPakMzN2JlSEtReFVETTJydnZfRlRIbnlxdzF5QXE3UVBvTmJVRQ?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "application",
-      "pubDate": "2026-12-25T02:08:42.000Z",
-      "summary": "",
-      "titleZh": "OrionStar 为微型履行中心物流设计 CarryBot"
     },
     {
       "title": "NORD Drivesystems to show modular drives for intelligent automation at MODEX",
@@ -219,15 +229,6 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-25T15:18:16.000Z",
-      "summary": ""
-    },
-    {
-      "title": "专访时代星光彭彦平：从电视机顶盒到无人机，跨界创业二十余年",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwcHlPQk94LXVpZk1CRXhYS1pKQWFzMUk5WW02Q0JYbHNZM09UY0VraFBrNlJocG8wYjByOERuLWIxM3R3OVNoelJDdF9RbFVuMU1BdElCeTFwdWpUUHBDVm1R?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-25T16:12:00.000Z",
       "summary": ""
     }
   ]
