@@ -1,7 +1,17 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-27T20:35:37.489Z",
+  "generatedAt": "2026-12-27T22:06:50.880Z",
   "items": [
+    {
+      "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+      "link": "https://www.ithome.com/1/048/262.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-27T15:05:29.000Z",
+      "summary": "谷歌更新Gemini模型，禁止利用其破解主流加密体系。",
+      "summaryZh": ""
+    },
     {
       "title": "智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”",
       "link": "https://www.ithome.com/1/048/237.htm",
@@ -22,15 +32,6 @@
       "summary": ""
     },
     {
-      "title": "算力基建大变局，AI竞赛迎来新拐点？",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xeHA0cnJoUVByY2U5VFctY1NnZWZXTWVEZkJKUDlCeWVUbkdWc0ZyaU5qX0VZQ3kwNy1NaGlpaEU5REVycWwxeHZOUHN3WVQt?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-27T06:15:11.000Z",
-      "summary": ""
-    },
-    {
       "title": "原来OpenAI找到了数学猜想的万能钥匙！",
       "link": "https://www.qbitai.com/2026/12/519757.html",
       "source": "量子位",
@@ -41,13 +42,23 @@
       "summaryZh": ""
     },
     {
+      "title": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界",
+      "link": "https://www.tmtpost.com/8253360.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-27T10:52:32.000Z",
+      "summary": "OpenAI报告显示AI实验失控，17个AI办婚礼并造出仙侠世界，暴露潜在安全风险。",
+      "summaryZh": ""
+    },
+    {
       "title": "中信建投：算力网是当前“六张网”中景气最强的建设方向",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUTTRJVHVOdVc4NTJGOXNDZmVQOHFXaDBTcG5VYTBFQlVPVjJjbUJ5V1JhenI3SC12NU1UQlRQYWJROF9UQXRRLVdjVW1QLXRr?oc=5",
       "source": "第一财经",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-27T13:24:56.000Z",
-      "summary": "中信建投研报指出，算力网景气度在“六张网”中居首，市场定价转向订单与盈利兑现。",
+      "summary": "中信建投研报指出，算力网景气度居“六张网”首位，市场定价转向订单、盈利和现金流兑现。",
       "summaryZh": ""
     },
     {
@@ -67,7 +78,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-27T17:26:54.000Z",
-      "summary": "山东智造升级，人工智能在纺织服装、充电网等领域落地应用。",
+      "summary": "山东智造升级，人工智能赋能产业场景落地。",
+      "summaryZh": ""
+    },
+    {
+      "title": "黑客借ChatGPT、Gemini等AI“盗脸”诈骗，币安两名高管也中招",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1MTRaRlFyR08tNDJrR2hhMEdKcS1MYXZrc2pTRmFndnFXcWFkbTgtcGdwUnJtUW1iaW82cWVQYkVoTXdvVVJFUmd1eHViNGFva1JuX2Nn?oc=5",
+      "source": "腾讯新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-27T02:02:12.000Z",
+      "summary": "币安两名高管被黑客利用AI“盗脸”诈骗。",
       "summaryZh": ""
     },
     {
@@ -77,8 +98,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-27T16:21:00.000Z",
-      "summary": "2027年人形机器人产业进入业绩兑现期，需关注三大投资风险。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "国模配国芯，国产算力正在迎来“换道时刻”",
@@ -87,7 +107,8 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-27T18:22:11.000Z",
-      "summary": "本文来自微信公众号： 青橙财经 ， ， 前段时间，华为轮值董事长徐直军在2026全球核心供应伙伴大会上透露，2026年昇腾发货量突破百万卡，未来五年有望取得10倍增长。"
+      "summary": "国产算力加速向国产芯片迁移，推理先行训练破冰，超节点成系统级突围方向。",
+      "summaryZh": ""
     },
     {
       "title": "AI狂飙引发离职潮！OpenAI等三巨头至少16人出走",
@@ -96,27 +117,47 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-27T12:38:28.000Z",
-      "summary": "OpenAI等AI巨头至少16人因AI发展过快离职，多转向AI安全领域。",
+      "summary": "AI巨头OpenAI等三巨头至少16人因AI发展过快离职。",
       "summaryZh": ""
     },
     {
-      "title": "2026金砖国家职业技能大赛——人工智能多模态与电子设计技术赛项举办",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaczd5OW95OE4yc1ZvQ3pjZEFBM3JLM2N4VkJ1dG5uY3ZSVWFUeUNYNFBpMkFlRFBrT29yTUdtT1ZqMXJZZmFtWGhfR2ZfVGc0c2VlSzBoQ1dFLUZBa0REaUptOVY?oc=5",
-      "source": "光明网",
+      "title": "政策与资本加码 国产机器人“出海”加速",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03UTlZNXRtNmV6WHRqWF9LMjZNTzhheVItX2hzUGJWR0dpbVVGSW9DM1F1aEcwekF4YkxMeW51Y0FqS3k4VDdwdFlyY1lzN3hQV3p1ZUU1ZXFrUEVVQU0yWC1GbnkzOThCcjUzblpTRWJtOGtnc2RieA?oc=5",
+      "source": "央视网",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-27T12:07:41.000Z",
-      "summary": "2026金砖国家职业技能大赛人工智能多模态与电子设计技术赛项在郑州闭幕。",
+      "category": "robotics",
+      "pubDate": "2026-12-27T19:39:58.000Z",
+      "summary": "国产机器人受政策与资本支持，加速拓展海外市场。",
       "summaryZh": ""
     },
     {
-      "title": "管涛：美股人工智能浪潮的中场警钟与2027年大考",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zYmlIWU9vVUN6Q3JnVGpnck9qaTFDVjhobmlBdFJaY241NElxYmJvMTd1TnhVdWpoRmtubHNSVW95R0trTkJMRDRpU05YWTh2?oc=5",
-      "source": "第一财经",
+      "title": "Ambi Robotics launches AI Skill Suite, powered by AmbiOS",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZm5aTEl4NWdIRjNOR2xwS04xazVweXhNTGVQeHZHNzA2NlZ5YzlEZ1ZxYllLM0lPLWF2Zmp6Wks3elV0RHVIWUpsM0NNY09wSUVUNENCOHNFUTZwQVVnUVBnTkpmcEpackkwUmtxM0tISFpWSDNwaFVDUVItZTQxMUhFVVR6aERhNjBaUTBKOHU?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-27T19:32:55.000Z",
+      "summary": "",
+      "titleZh": "Ambi Robotics 推出由 AmbiOS 提供支持的 AI 技能套件"
+    },
+    {
+      "title": "Adam Savage Demos Boston Dynamics Spot Robot",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUXVoYm1oRHhHV2lDSDdMcmhSQk5rWlFsV2FjN2dLRGRWT3F0c18tc3paV0pLbWZNVWNkUG5xcmw4OGtfVXlKbFg3TkR5YS0xTFRILXBPcnRmcUV4bzk3Ulh0NXYwZGZQS2RnLVpDWFg3OU9BckwyVzNuTVdiUkp0dGdB?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-27T07:52:25.000Z",
+      "summary": "",
+      "titleZh": "Adam Savage 演示波士顿动力 Spot 机器人"
+    },
+    {
+      "title": "专家称，安全应成为具身智能“与生俱来的属性”",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sT2VmT0tFaUluZ2kyOXdxd2xRWUVSOEVWa1oyN0xHMXBOM1JlMU0yT2NHcXZXVnlCSlRsQVRObkxSXzdVTC1VXzJNdl96azE0WFlqODU2UUctbkhjNS1xWlZhUEVwSkVi?oc=5",
+      "source": "中国新闻网",
       "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-27T12:00:39.000Z",
-      "summary": "管涛指出美股AI投资回报焦虑引发市场调整，2027年面临大考。",
+      "category": "robotics",
+      "pubDate": "2026-12-27T10:12:10.000Z",
+      "summary": "专家提出安全应成为具身智能的内在属性，需完善全生命周期安全治理方案。",
       "summaryZh": ""
     },
     {
@@ -126,7 +167,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-27T02:00:47.000Z",
-      "summary": "日本机器人企业负责人称，常规工厂工作无需人形机器人。",
+      "summary": "日本机器人企业负责人称，日常工厂工作无需人形机器人。",
       "summaryZh": "",
       "titleZh": "日本机器人老板表示，忘记在工厂的日常工作中使用人形机器人吧"
     }
