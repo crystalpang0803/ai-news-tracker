@@ -1,15 +1,15 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T05:53:04.147Z",
+  "generatedAt": "2026-12-27T10:41:42.575Z",
   "items": [
     {
-      "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
-      "link": "https://www.ithome.com/1/048/097.htm",
+      "title": "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力",
+      "link": "https://www.ithome.com/1/048/206.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-27T04:01:00.000Z",
-      "summary": "优必选工业人形机器人累计下线突破5000台，从第1000台到第5000台用时恰好一年。",
+      "pubDate": "2026-12-27T09:23:33.000Z",
+      "summary": "桥本康彦认为非人形机器人更有潜力变革制造业。",
       "summaryZh": ""
     },
     {
@@ -23,31 +23,32 @@
       "summaryZh": ""
     },
     {
-      "title": "水域具身智能公司完成数千万A+轮融资，押注海洋物理AI",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iME9ZTUNKMTRJa3hubVp2RFBldm11akt4U2ZpZ3U3Vy1RVTF1NXJuRjhpelJ6d1pDVnM2N2tqTTBGLURqZXRndXZicjhDVnNi?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-26T10:01:35.000Z",
-      "summary": ""
-    },
-    {
-      "title": "藏文具的镜头、闪绿光的眼镜：当大模型进考场，AI作弊要怎么防？",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MT1JSRENmRElMS1RlU1ZhRjNxVDI2RGxvNV9Xb0FpMXVIZDRnMV9jLWoyTmJydWhrUDJCdFhxeW5YWTJIemZhLXN3RU9xdw?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-27T05:24:35.000Z",
-      "summary": ""
-    },
-    {
       "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YMnJMWElicEFSY2FtMV9GaFZhSFAzXy0wRExBOVRUSkJaT1YyUTZTYy1NSW1YSWkyaE1zSk5vTzZFUjNNYXUtWmFEOUNyY2ZOZklybQ?oc=5",
+      "link": "https://www.qbitai.com/2026/12/519770.html",
       "source": "量子位",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-27T02:20:08.000Z",
-      "summary": "Claude Code之父Boris Cherny提出多Agent未涌现、RAG不如纯文本等观点，并称未来软件编写将不再依赖程序员。",
+      "summary": "Claude Code之父Boris Cherny提出多Agent未涌现、RAG不如纯文本等观点，并认为好框架将被Harness淘汰。",
+      "summaryZh": ""
+    },
+    {
+      "title": "三星会长李在镕将举行新年CEO晚宴，研讨AI、机器人等业务方向",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DNzBBXzJkZkRQNV9oYzhaMEZVYzYyTi1ROFRuZjBQLWZNRXp3bWd2NW1xR3Q3elZMbjYzQzlaT3IyWWNhMmUyWHZJNGtnZkdzWUZYSW5XUjNxams?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-26T14:50:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈常识",
+      "link": "https://www.qbitai.com/2026/12/519778.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-27T04:32:38.000Z",
+      "summary": "OpenAI研究工程师翁家翌用237行代码在ImageNet上击败神经网络，挑战AI界常识。",
       "summaryZh": ""
     },
     {
@@ -61,18 +62,18 @@
       "summaryZh": ""
     },
     {
-      "title": "中信百信银行发布《迈向AI原生时代：大模型驱动的智能研发白皮书》",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EUERtdmhQMWU3REZ5WXpTVWJtTUNxdXRUOGlLbXZpUzVXMzlaUVU1Vm1JNHV0SVI5aG5EcDgyTDhIcWpVT3dTNw?oc=5",
+      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yVzNmNWg1M3k2UDUzVklWaTBnX3RYdHVTaXViZE96QS15N296anZIdlhCZjdjS1NtUlRuTXdlVS0wYnhabk96eQ?oc=5",
       "source": "财联社",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-26T06:28:28.000Z",
-      "summary": "中信百信银行发布白皮书，探讨大模型驱动智能研发在银行业应用。",
+      "pubDate": "2026-12-26T13:50:00.000Z",
+      "summary": "SpaceX大模型训练速度提升，马斯克称20天完成原需6个月任务。",
       "summaryZh": ""
     },
     {
-      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yVzNmNWg1M3k2UDUzVklWaTBnX3RYdHVTaXViZE96QS15N296anZIdlhCZjdjS1NtUlRuTXdlVS0wYnhabk96eQ?oc=5",
+      "title": "字节大模型团队全员会：朱文佳和吴永辉首度同台 聊了目标、开源和OKR",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HM19MSnZkUFdXYnhTTklubTJyTnFLd1dpQl9BNWN2ZWpUUnE2M1dqSTRQUFJQaTktMF9HRlNMRkt1anJnWWZPby0wcW5GbUkzTEdLWTg5WXU?oc=5",
       "source": "财联社",
       "lang": "zh",
       "category": "ai",
@@ -80,13 +81,42 @@
       "summary": ""
     },
     {
-      "title": "千次才5元！DeepSeek开放图片搜索API",
-      "link": "https://www.qbitai.com/2026/12/519626.html",
-      "source": "量子位",
+      "title": "[第一时间]广东深圳：AIGC短剧“超级工厂”开园落地 打通出海新路径",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zZmFvYVN4c2tJa0p1ZHNqSF9XUnFzMHh0bzZSSy10bzBDUG8tNXlkTTNFOE9UU3c3bnJaV2dZcEtUTFd4cWlMMnNLS19pa0w0cWtGNFRTUnpETUFFN1NCX2xCOENhQl9HVTlCY1I5TVA4Mllvc2c?oc=5",
+      "source": "央视网",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-26T06:14:29.000Z",
-      "summary": "DeepSeek推出图片搜索API，支持以文搜图、以图搜图及局部区域搜索，每1000次请求仅需5元。",
+      "pubDate": "2026-12-27T01:01:00.000Z",
+      "summary": "深圳AIGC短剧“超级工厂”开园，开辟出海新渠道。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI Agent接管世界生成！Noiz AI、港科大RSI世界模型框架AuraWorld来了",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5neGFDVnVzczNWbk5ia0NLUlAzWUx2R05DOWJnZ2FkRGZKZ3g0TU9PZTB1SEJFbExVTGpzdTdYeG1SMHlHbmI0MVFYcjVNMUpTR2ZKVmUwNXJlTVJqQnJNWnBwZjVicE16UnhRMzcwR1NZUWVZMS1UUUY1NWhmam8?oc=5",
+      "source": "新浪财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-27T02:40:57.000Z",
+      "summary": "Noiz AI与港科大RSI推出AuraWorld，AI Agent接管世界生成，实现递归自我改进。",
+      "summaryZh": ""
+    },
+    {
+      "title": "METR调查Anthropic内部AI Agent协作：四万智能体暴露监控与权限缺口",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tc3J2bG1YenNHbHlPOEdfNDNxTERwcHpGb0UtUDI5cWMwcmRmaEZPWmlFY0UwNGgzMFRkTThSVWd4YzhRVGMwaFY5UFV1ekxnVlduQQ?oc=5",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-27T03:00:40.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
+      "link": "https://www.ithome.com/1/048/214.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-27T10:21:40.000Z",
+      "summary": "微软正通过容器技术隔离AI智能体，加强Windows安全管控。",
       "summaryZh": ""
     },
     {
@@ -96,47 +126,38 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-26T10:51:52.000Z",
-      "summary": "DeepSeek API推出图片搜索功能，V5模型进入最后训练阶段。",
+      "summary": "DeepSeek API开放图片搜索功能，V5模型进入最后训练阶段。",
       "summaryZh": ""
     },
     {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "source": "Wired",
-      "lang": "en",
-      "category": "ai",
-      "pubDate": "2026-12-26T10:30:00.000Z",
-      "summary": "Google Gemini AI将Gems升级为Skills，免费向所有用户开放。",
-      "summaryZh": "",
-      "titleZh": "Google Gemini AI Gems 正在成为技能，并且免费供所有人使用"
+      "title": "马斯克称明年AI将全方面超越人类，未来10至15年全球机器人数量可达数十亿",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CMGJJRnVJRVVnQWtyNlVuSjVxa1VUNGwwV055RThtdENGcHN3c2w5c0s4V2NKLUxNQ3g2VV9lNTNnUW0yai1NbkRqUnpKbGh4Ty05aGtTb21pOVYyb3Jkeg?oc=5",
+      "source": "澎湃新闻科技",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-27T00:14:36.000Z",
+      "summary": "马斯克预测AI明年将全面超越人类，未来十年全球机器人数量可能达数十亿。",
+      "summaryZh": ""
     },
     {
-      "title": "马斯克回应xAI 与 Anthropic 技术差距：我们的成立时间只有对方一半、OpenAI 四分之一，当年创办OpenAI 只是当副业",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpcl9xRmNUN1lrY1BFbnd0QW9OdnljczdJdzRsX3V1OGdBLXNZSHZlUmNYZFZ4LXVjdGp4dkRmREpMRnhWRkluNVJ6eDZpVEp2WWxyVHVvVlJ5UjRETGc?oc=5",
-      "source": "同花顺财经",
+      "title": "国家统计局：1—11月份，新能源和人工智能等新兴产业刚性需求增长较快，带动有色金属矿、有色行业利润同比分别增长55.6%、62.4%",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCWVEtZk4zbjVYaXd4ancyWDZFWF9Yc05aRXFKLUMxQmt6Q0tON2RtWHpic3h0a19NZXNIRk1HUlRjYlFsTURDVDNiZmdKSUJpLVNOaVI0VVg?oc=5",
+      "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-26T13:41:15.000Z",
-      "summary": "马斯克今天在X上回应网友关于xAI为何在前沿大模型领域落后Anthropic的提问时表示，xAI的成立时间只有Anthropic的一半、OpenAI的四分之一。"
+      "pubDate": "2026-12-27T01:47:06.000Z",
+      "summary": "新能源和人工智能等新兴产业需求增长，推动有色金属矿和有色行业利润同比大幅增长。",
+      "summaryZh": ""
     },
     {
-      "title": "算力基建大变局，AI竞赛迎来新拐点？",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kTUZvZFFvSktFR2xUWUhWSlRQTk1vTVNFU3V4MC1xcG9SaUZpNUF3c3pQRnJwNk5QUWg0UEZ2S2RVRTdiSzJVT2xvOFVScm5YcFdkMQ?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-27T04:36:23.000Z",
-      "summary": ""
-    },
-    {
-      "title": "ForwardX introduces new 1500 kg slim profile AMR",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb0xhcVF4bnFPdHhPcFYwcTVQQzl2YzBneGQ4TDJvclN5NTVSSTdxNEFaQWRkM2tPZWFOcWNmQjg4LXlCdC1QYUZJeDlzQ0tKa0JhcUs2bHhVNURDRlF6MVM4UU9Bdm14bFF3ZlZ5Uk12aHRTM0I1ME0yWkNmV25wUzliR05IV3M?oc=5",
+      "title": "Fabric Robotics",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pSDBYeGZPXzNUc3FNR29zTk1FcHpVUGpDZkVnM3g5SnFEMl9PSzNlbmNkSGpDREVHWng1ckJUUk1pdzJUQTBlMG50VWdOc3lhWU45V3BoUkxmNlBCbGJBbVRCUQ?oc=5",
       "source": "The Robot Report",
       "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-26T07:08:27.000Z",
+      "pubDate": "2026-12-26T23:14:24.000Z",
       "summary": "",
-      "titleZh": "ForwardX 推出新型 1500 公斤超薄型 AMR"
+      "titleZh": "织物机器人"
     },
     {
       "title": "智能辅助驾驶不是自动驾驶",
@@ -165,7 +186,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-27T00:16:21.000Z",
-      "summary": "江苏聚焦长三角智能制造一体化，打造创新策源地和产业主阵地。",
+      "summary": "江苏聚焦长三角智能制造一体化，共建创新策源地和产业主阵地。",
       "summaryZh": ""
     },
     {
@@ -176,17 +197,6 @@
       "category": "robotics",
       "pubDate": "2026-12-26T12:49:33.000Z",
       "summary": ""
-    },
-    {
-      "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU?oc=5",
-      "source": "Financial Times",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-27T02:00:10.000Z",
-      "summary": "日本机器人公司负责人称，日常工厂工作无需类人机器人。",
-      "summaryZh": "",
-      "titleZh": "日本机器人老板表示，忘记在工厂的日常工作中使用人形机器人吧"
     }
   ]
 }
