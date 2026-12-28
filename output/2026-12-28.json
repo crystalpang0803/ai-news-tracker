@@ -1,25 +1,55 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T06:46:52.724Z",
+  "generatedAt": "2026-12-28T12:22:37.638Z",
   "items": [
     {
-      "title": "新版家用清洁机器人性能测试国家标准发布：不光看“能不能扫”，还要看“扫得准不准、覆盖全不全”",
-      "link": "https://www.ithome.com/1/048/332.htm",
-      "source": "IT之家",
+      "title": "谁在卖造人形机器人的机器？",
+      "link": "https://www.tmtpost.com/8255029.html",
+      "source": "钛媒体",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-28T02:43:13.000Z",
-      "summary": "新版家用清洁机器人性能测试国家标准发布，强调清扫精准度和全面性。",
+      "pubDate": "2026-12-28T11:40:29.000Z",
+      "summary": "特斯拉拟收购德国机床制造商埃马克部分资产，以制造人形机器人零部件。",
       "summaryZh": ""
     },
     {
-      "title": "CES 2027前瞻：物理AI走到台前，机器人迎来商业化落地大考",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TbzRlLUdsSURIYXU1NDJ6UWoyQXZJZ1dvemRlc29uZ2xmRndEY0IyM2dHMTh2eUJJZkVWd3hzOEVnc1ZyRzl6TUwtU2JrQlk?oc=5",
-      "source": "36氪",
+      "title": "2026美国机器人交易复盘：资本热潮之下，谁能兑现估值？",
+      "link": "https://www.tmtpost.com/8255428.html",
+      "source": "钛媒体",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-28T03:44:02.000Z",
+      "pubDate": "2026-12-28T11:40:15.000Z",
+      "summary": "2026年美国机器人交易复盘，聚焦资本热潮下企业估值兑现问题。",
+      "summaryZh": ""
+    },
+    {
+      "title": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+      "link": "https://www.ithome.com/1/048/648.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-28T09:59:07.000Z",
+      "summary": "宇树全开源Unitree Dex5-S转笔与遥操新技能，实现灵巧操作与视觉遥操。",
+      "summaryZh": ""
+    },
+    {
+      "title": "蚂蚁灵光、阿福已规模化应用真武AI芯片算力",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBic2pid2R5UDVnUFBIS2RYVTlUUHItU3JGVVpjdVVxR1ljck5rM0FaNzJEcEY2SEZmUEJjdEotY00zajAtZUNhc1NqZjBrakFjVEU2VEo4aWZWZ1VkS0E?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-28T12:20:58.000Z",
       "summary": ""
+    },
+    {
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "link": "https://www.qbitai.com/2026/12/519889.html",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-28T02:58:09.000Z",
+      "summary": "大模型Token预算分配问题引关注，腾讯云发布算账指南。",
+      "summaryZh": ""
     },
     {
       "title": "中国大模型调用量连续35周霸榜，DeepSeek一家占比超56%",
@@ -28,7 +58,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-28T04:14:44.000Z",
-      "summary": "DeepSeek一家大模型调用量连续35周超56%，中国大模型调用量领先美国。",
+      "summary": "DeepSeek一家大模型调用量连续35周超56%，中国大模型领先优势扩大。",
       "summaryZh": ""
     },
     {
@@ -38,27 +68,26 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-28T04:19:23.000Z",
-      "summary": "江西算力平台集中落地，助力“人工智能+”赋能千行百业。",
+      "summary": "江西算力平台集中落地，加速“人工智能+”赋能千行百业。",
       "summaryZh": ""
     },
     {
-      "title": "2026年大模型发展复盘：国产份额突破80% 使用成本内卷背后的核心逻辑",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fUzgxQW10QkJkN3o1amUwUWRvMTUtSTAtYWZ1ZWJQcmxzTU1RR0EzRnNDYzZLenpOQURlTTF4UG5Ha0N4OVQ3SkdveFNMS1ZHQXhz?oc=5",
+      "title": "2027年，大模型公司将上演生死时速",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqdlZzcGYzUWg2ZEJYNHh2RnhqVFQyODQ5WEs4S3V5dkhEWkxXUkh0SDRjSEJFNGl1QlFyYTBMYnJ6d2JFay1waVRidkhsQQ?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-27T08:59:00.000Z",
-      "summary": "2026年国产大模型市场份额突破80%，行业经历洗牌，资本转向关注实际效益。",
-      "summaryZh": ""
+      "pubDate": "2026-12-27T15:34:00.000Z",
+      "summary": ""
     },
     {
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tNE5pekxuZEZDMkh5SWJJZWJ4cHZhWVdRZW5YU0FrU2hnRE1YdFI3QkVlQ1dtaW5pM2g5S2d2NjdoTzFBS2VuRkJFY3kwRWxSWVBTSQ?oc=5",
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "link": "https://www.qbitai.com/2026/12/519945.html",
       "source": "量子位",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-28T02:58:09.000Z",
-      "summary": "大模型Token预算分配不均，企业AI应用成本与效果需平衡。",
+      "pubDate": "2026-12-28T07:32:44.000Z",
+      "summary": "谷歌对Gemini模型实施数学能力限制，禁止破解密码相关研究。",
       "summaryZh": ""
     },
     {
@@ -72,23 +101,23 @@
       "summaryZh": ""
     },
     {
-      "title": "中国移动：加快建强算力网能力，推进算力服务商业闭环",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PY1lFVFFiUG1IdENyUzJiZG9mVi1pSDRHUU1zLXlpdWp5S0ozQURvT1BWTktqbDI0dV9KdkR4ZTVTMTlhTjNQQXNjeHFqUi1OS1FF?oc=5",
-      "source": "第一财经",
+      "title": "英伟达重组AI芯片测试核心部门",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40WElIdWJHdUt3S3ZWV0NiZklrRVhDc0lSQ292MnRveXdNekV6ajRkTHlJOEFVbGJDYzQ1a0wtb1NxVmdpSTJiQWhTQ2w2MHl2cmxzdkc3UFE?oc=5",
+      "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-28T00:03:56.000Z",
-      "summary": "中国移动加速构建算力网络，推进算力服务商业化。",
+      "pubDate": "2026-12-28T11:52:32.000Z",
+      "summary": "英伟达重组AI芯片测试部门以应对设计复杂性提升。",
       "summaryZh": ""
     },
     {
-      "title": "感知AI芯片厂商中星微科创板IPO获受理 由中国工程院院士邓中翰创立 大基金、中网投等参投",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEV1o2M2txVXZEUnRXWXZCSTVSU1k4Z1I2Q19BX2syQmg5UzJfbmxYY3B6V0VLWkJmaC1mRmZfa3JnMmlBQm1nZQ?oc=5",
-      "source": "财联社",
+      "title": "奇安信上线“AI攻击风险雷达”，应对AI攻击从工具辅助向智能体自动化演进带来的安全挑战",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBob3pZdTRtSUNsYWphaDU5MHFoZm1qb1dYS0Zhdjd6bzh2aFB4TXZMZFJaNGVrRnY5c3RBd2Y0TFViUl9QTUxfSU5qQWFFenc2dWlfOE0wMmk?oc=5",
+      "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-27T12:07:00.000Z",
-      "summary": "感知AI芯片厂商中星微科创板IPO申请获受理，邓中翰创立，大基金等参投。",
+      "pubDate": "2026-12-28T06:15:06.000Z",
+      "summary": "奇安信推出“AI攻击风险雷达”应对AI攻击自动化趋势。",
       "summaryZh": ""
     },
     {
@@ -98,56 +127,39 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-28T01:15:00.000Z",
-      "summary": "山东智造升级，人工智能赋能产业创新。",
+      "summary": "山东智造升级，人工智能助力产业场景落地。",
       "summaryZh": ""
     },
     {
-      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03UlhlWjRwRzlXSDRZamxuRkx3Nk53UG1mUVEyY1BtU1BQeEJ6SERrU3hDemRsdWNqRHRUUVZEdi1nTUZPeGpzT0piQXR4SjhnV1Z5dA?oc=5",
-      "source": "量子位",
-      "lang": "zh",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "lang": "en",
       "category": "ai",
-      "pubDate": "2026-12-28T00:37:34.000Z",
-      "summary": "OpenAI发布8篇论文，完整证明BSD猜想，解题范围超原版要求。",
-      "summaryZh": ""
+      "pubDate": "2026-12-27T19:32:22.000Z",
+      "summary": "Google采取措施防止Gemini AI模型削弱加密技术。",
+      "summaryZh": "",
+      "titleZh": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学"
     },
     {
-      "title": "印度举国扶持的AI独角兽，做起了中国大模型的“安装商”",
-      "link": "https://www.huxiu.com/article/4917597.html?f=rss",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-28T05:37:48.000Z",
-      "summary": "本文来自微信公众号： 科工力量 ， 近日，印度政府公布了新一批研发创新基金支持项目。"
-    },
-    {
-      "title": "OpenAI GPT6.3 Astra医疗实测患者端满分，医生端75.42分，效率提升但可靠性仍存挑战",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aSmF3NXQ4UmVCdlcwWFhnSWZIVnFpcm41SXBxQjVqTWd4VGVJMlZ2c010OHQ3WGxlNjJfbnppR2twUVV3OWNXcENKbVdpa0l3Z1Fucw?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-28T03:06:35.000Z",
-      "summary": ""
-    },
-    {
-      "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
-      "link": "https://www.ithome.com/1/048/403.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-28T05:05:12.000Z",
-      "summary": "DeepSeek研究员刘胜预测AI明年底将强大到难以想象，称自己不能“大睡”，今年收到多张华为卡。",
-      "summaryZh": ""
-    },
-    {
-      "title": "报告丨2026中国陪伴机器人与AI玩具产业年度研究报告",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16TzFFMXc3MTdIWGZ5cnJEY09nQURmdVVSLVRiM1dxWXg0UzRscy03VTJBMWVXTWhRTV8zdWpzbEtsYkRpaGdvQ2RkUmtmM2VDb1MtOThB?oc=5",
-      "source": "腾讯新闻",
+      "title": "古巴外长驳斥美方“导弹无人机”指控 称美国才是威胁",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jTDNldXBHQjJMVlBWTEhuQUJSOUJTZXBQSnJHRDcxODlkcDBITnlkT0ZkT2lFclBQaDk4OEhjV3FHQzNWS1dfbFdhdXNCM1E2Yy1J?oc=5",
+      "source": "第一财经",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-27T12:30:23.000Z",
-      "summary": "2026年上半年中国AI玩具销售额8.5亿元，销量259.6万件，均价约327元。",
+      "pubDate": "2026-12-27T23:47:50.000Z",
+      "summary": "古巴外长驳斥美国导弹无人机指控，称美国才是威胁。",
       "summaryZh": ""
+    },
+    {
+      "title": "InVia Robotics deploys new fleet at Tobi",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIckU5UllXSDNMdXlqZG1UdHhaeVVhcmVyMURCaVlsNElRY0Y1WW5BelZCVFQyVGlaMEJwbmh5M2tVajd6akJ3TEMyVWM4NDdkOGFtSjh6OTNFdG1YcmlxQmlOamFWSmd0WVVCZ25hUWszcFlYWlBBVWg3c3k?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-28T05:43:01.000Z",
+      "summary": "",
+      "titleZh": "InVia Robotics 在 Tobi 部署新车队"
     },
     {
       "title": "Ambi Robotics launches AI Skill Suite, powered by AmbiOS",
@@ -160,33 +172,43 @@
       "titleZh": "Ambi Robotics 推出由 AmbiOS 提供支持的 AI 技能套件"
     },
     {
-      "title": "VIDEO: Fox Robotics Trailer Unloading",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KUVdsOUttX1pWc0dyOFVpOTFuU2tOTTNYQmEzeHAwWW1IdzkxcmZLVmRHYlR5dkxlekRIUmFUZlpuVldtem1xcmxWRWdTTmkxZlNZSHhVSktBaURFX3VvMEYtWXdCZVZwb2NXNnZ6QUhDWGlJOFpz?oc=5",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-27T20:19:38.000Z",
-      "summary": "",
-      "titleZh": "视频：福克斯机器人拖车卸载"
-    },
-    {
-      "title": "日本反击：7.1万亿日元，能否改写智能汽车与具身智能竞争格局？",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SUy1GWE9hVVZjRE9RZ0loV3k4SE5kWklrNDlQd2pESkFycUQ2dnJWN2pfd1d6LUlaWVlrb2FWODNEZDh4SHNVTDVvdjA4WWU2WGVxSjg4RQ?oc=5",
-      "source": "与非网",
+      "title": "AI网球机器人：网球运动新“搭子”",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeWQyX3I5ZDNIT3JGYWNIYWtQREktci1zaXc3Y2g5YUVpTEFFV2U1SU1GUmJMTFRHOW90bXAyZE55Qk8yQ2dxMi1ZTUZEbzZiVjd0Q3ptbWFQa2NTSThGaVhwQTdCSUlTS0ZUSDJKVjFoczNscmhpbVpmVjVwZXV4WUJhMzRycE0?oc=5",
+      "source": "新华网科技",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-28T01:37:19.000Z",
-      "summary": "日本投入7.1万亿日元发展智能汽车与具身智能，或影响竞争格局。",
+      "pubDate": "2026-12-28T02:46:02.000Z",
+      "summary": "深圳研发的AI网球机器人成为体育爱好者新训练伙伴。",
       "summaryZh": ""
     },
     {
-      "title": "具身智能治理的全球图景与中国实践",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1aEZkbjk1LWRiRjVoenZkLWd1RDFsbVBPNHNzdFJnT0Y3cFNIV3FzMmJvSXluWkM5eVEzMzZRQk5tWW9RTnNDNGthTy1kUFJtXzB3YW5iNEZCU0hmdktoWHJn?oc=5",
-      "source": "财新网",
+      "title": "[第一时间]科技上市公司观察 政策与资本加码 国产机器人“出海”加速",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44cnJsaFZvRHFvTnZaWk1KWWZTaE51dWF4VkZtN29XMGVuV2E4dENBbGxrVkJOM2I2N3JuVkF4bTVXOWMyUTRjV25KaGFITFdOMXpsUEdIVGZsRlVRTzFEYUZRVjh4Qmpld25ibUFxUDFySUxXX3c?oc=5",
+      "source": "央视网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-28T02:09:00.000Z",
+      "pubDate": "2026-12-27T23:37:00.000Z",
+      "summary": "政策与资本助力，国产机器人出口加速。",
+      "summaryZh": ""
+    },
+    {
+      "title": "理想汽车原自动驾驶负责人郎咸朋加盟无人物流车公司新石器",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlRXZIei1wWXNadXRuSlYxM2VwYWJHdHBSYXdCTzFaT2ljWUdIeHFOdDlMNjJPdVNrUlJkbEpZRXdnSlU0M01MNlZid21aS25zR2FQaGNQdDJrQ1RlS2h6NFM5aw?oc=5",
+      "source": "中国经营网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-28T07:25:00.000Z",
       "summary": ""
+    },
+    {
+      "title": "原力灵机发布并开源50亿参数通用机器人基础模型DM1-Flash",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WYnBGSmJkZklKTjZvbV9NYzM4TndhWVpLcDFPdDFUczZwcDRsMElIX25hN0FiaVRtNU5yVldPZ09Pay15dnp2V0VRUFJXdG9YRDBUbE1xRk53aWNScFZDN25aay0?oc=5",
+      "source": "新京报",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-28T07:58:00.000Z",
+      "summary": "原力灵机发布并开源50亿参数通用机器人基础模型DM1-Flash。",
+      "summaryZh": ""
     }
   ]
 }
