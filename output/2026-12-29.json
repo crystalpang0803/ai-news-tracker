@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T01:46:13.285Z",
+  "generatedAt": "2026-12-29T02:36:02.680Z",
   "items": [
     {
       "title": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席",
@@ -13,32 +13,43 @@
       "summaryZh": ""
     },
     {
+      "title": "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关",
+      "link": "https://www.ithome.com/1/048/880.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-29T02:15:30.000Z",
+      "summary": "上海推进具身智能软硬件攻关，加速产品研发和产业生态建设。",
+      "summaryZh": ""
+    },
+    {
       "title": "强烈推荐开启ChatGPT这项功能 提前体验AGI人工智能通用能力",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4ySHAzVy0zUXJUUERWZ0gzV1hHOXdkV3g2aUlJZG1hR1VjOG9MZldmbTh2cHNtNmp6VW56WEtPOU5CRW1oQWNjendJb1V4RURIWTNz?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-28T08:28:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值",
-      "link": "https://www.ithome.com/1/048/825.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-28T23:39:56.000Z",
-      "summary": "OpenAI需大幅提升营收以支撑其超万亿美元的潜在估值。",
+      "summary": "ChatGPT推出输入框预测功能，可提前体验AGI人工智能通用能力。",
       "summaryZh": ""
     },
     {
-      "title": "大模型产业竞争转向智能体落地：关键在组织能力而非部署数量",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zQ3JzcnFRMEtDQmVQYVh3UjJCOG9nbWExSGk2bDVMQlVlbWtvX3BJNXlwdl9UN1R1TUh0ZzRtbmtsNHp3aHg0SUJPT0VpUlhZaVRRNA?oc=5",
-      "source": "虎嗅",
+      "title": "法庭文件披露：OpenAI、Anthropic前员工指控公司降低AI安全标准以加快产品发布",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94Z0tpSDRtLXpPcVFfR0d0Y2tONTFhVjNVSGhhaFR4N3h6Y2FfZVJmR0EtdkJHS3diTXYwOEtROVdGZ2l4RWJhaVI2dEJaRWZIbm53WnM1a2JLaFk?oc=5",
+      "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-28T07:00:38.000Z",
+      "pubDate": "2026-12-28T23:53:12.000Z",
       "summary": ""
+    },
+    {
+      "title": "2026年，国产大模型企业的“大结果”",
+      "link": "https://www.tmtpost.com/8255748.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-29T01:10:17.000Z",
+      "summary": "2026年，国产大模型企业聚焦AI落地，实现从聊天到工位的应用转变。",
+      "summaryZh": ""
     },
     {
       "title": "十个月增至9倍，Anthropic背了9009亿美元算力账",
@@ -51,13 +62,32 @@
       "summaryZh": ""
     },
     {
-      "title": "法庭文件披露：OpenAI、Anthropic前员工指控公司降低AI安全标准以加快产品发布",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90bDU5UWYxR2FkeHVLZ2t4ZnBseGdkdDZMQUYtNHdRWjl3b2xmX2c3V1hsUzRUc0lPekpsVVlHMkJ2WjNLa1dMYmFmcHdNVDJjNnRlTmRINlg?oc=5",
+      "title": "手搓“豆包手机”iPhone版！40B模型本地可跑",
+      "link": "https://zhidx.com/p/624338.html",
+      "source": "智东西",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-28T12:13:50.000Z",
+      "summary": "美国开发者开源iPhone版“豆包手机”，支持本地运行40B模型。",
+      "summaryZh": ""
+    },
+    {
+      "title": "生成式人工智能与智能体技术发展加快，AI应用商业化重估，科创AIETF博时(588790)标的指数盘中涨超1%",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SdlZWWWZTS2Y5dF9zRW45NGxwdk5iaGVTT3FfaFNVZTFaUzJ6ZkU3SlFJeWY4OS1GbWYtV1YxNEpaZjVaMGJXUmh5Uk16bGRYaTlrWF93?oc=5",
       "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-28T23:28:22.000Z",
-      "summary": "OpenAI和Anthropic前员工指控公司降低AI安全标准以加快产品发布。",
+      "pubDate": "2026-12-29T01:50:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "上海：建设面向智能体的词元工厂，加大算力券、模型券等政策支持力度",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0MlIwU1FRNlhMdmJKa0F4RC1vamFTcHV3OWs3MmFaZ012SjI1MmRrdk1saE50VVB1dEp4X3RoWnN0dTROWHFsWlRObV90MkYwTno0?oc=5",
+      "source": "第一财经",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-29T02:12:15.000Z",
+      "summary": "上海打造词元工厂，加强算力券、模型券政策支持。",
       "summaryZh": ""
     },
     {
@@ -67,16 +97,18 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-28T04:56:00.000Z",
-      "summary": ""
+      "summary": "AI巨头OpenAI和Anthropic被指控为赶进度放宽安全测试标准。",
+      "summaryZh": ""
     },
     {
-      "title": "从卖模型到卖入口：2026年国产大模型行业的分层与账本",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJbUUtM1Jjb05fLUV3cW5Na2tSNHBRVjNHMS1saUI1V1VnLU9obGtKakZPd2hjOHU3ZndrNEpGOTNIM3R0ZEhYRHZLN2lidw?oc=5",
-      "source": "36氪",
+      "title": "DeepSeek等大模型巨头竞逐“物理AI”！2026年全球人形机器人出货量或达7万台，机构称2027年迎“实际部署”元年",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wNW9ycS1jTGtTMzZOdXNPZUJqWU1MbGVZV2VGT19XSmRDUUM0MWxLT1JCS3BWSEU5aHlINUR6Q3RSa1I1ZFdnc1Z4VFZEbjBKdVNsUDJ0dVBFWjlQcDdaUmdWdGxsZw?oc=5",
+      "source": "每日经济新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-28T08:42:00.000Z",
-      "summary": ""
+      "pubDate": "2026-12-28T07:57:00.000Z",
+      "summary": "DeepSeek等大模型巨头竞逐物理AI，2026年全球人形机器人出货量预计达7万台。",
+      "summaryZh": ""
     },
     {
       "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
@@ -89,33 +121,14 @@
       "summaryZh": ""
     },
     {
-      "title": "港股“大模型双雄”走弱，智谱跌超10%",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkZXZOWTQ5WWN5dTIzcllsUlJWUl9CMW9rM3VwNEVOdzhsRUc5UE4yXzFUMVBjNWN6bEMzenJPb1RKNFYxa2FjZG92NlZVdW5sMGRoSjZoZm4?oc=5",
+      "title": "龙头公司拟发布多项AI相关新产品，AI人工智能ETF平安(512930)标的指数涨近1%",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kdnJIRW4tRm1lUDZ4Ny1SbjJGV0xwUndBallfVkhTVUNBU1VmZF9PNUZyU28tVV9UeDNQTjZIX2dUMXhNY2QxZzhWRHZ0WlBMOG1Wb2VKUHA?oc=5",
       "source": "界面新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-28T05:17:56.000Z",
-      "summary": "智谱跌超10%，港股“大模型双雄”走弱。",
+      "pubDate": "2026-12-29T01:32:00.000Z",
+      "summary": "龙头公司发布AI新产品，AI人工智能ETF平安指数涨近1%。",
       "summaryZh": ""
-    },
-    {
-      "title": "AI进化速递丨中国大模型调用量连续35周霸榜",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsQU1YNG1ua1RIbmQ1NE9RWVNaRWxPOFZlcTVpMkZMNktZRk11dmozb3JDU0haTWJnTHNyMm1JU005S2hDZnJRUFNGX05LQlNmX1VR?oc=5",
-      "source": "第一财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-28T13:35:35.000Z",
-      "summary": "中国大模型调用量连续35周居全球首位。",
-      "summaryZh": ""
-    },
-    {
-      "title": "摩尔线程：拟发布多款AI新产品 其中MTTT1000可组建承载更大模型参数量的超节点",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBRUVOaXNiR3B3Sm5MN0xBOEgtdmdkRHF4RGhTUk9ZQXU5RnZNTFJobVprTlpVckNhOFdCWVlIcXRkQWpYYnVucnJveHZrVGFLSkJ6X2kxN2pnY083UDBDcWMxa3hXLTM0aDFKMA?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-28T13:24:13.000Z",
-      "summary": ""
     },
     {
       "title": "国产工业机器人规模化发展再上新台阶",
@@ -124,46 +137,28 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-28T10:08:56.000Z",
-      "summary": ""
-    },
-    {
-      "title": "10 most popular robotics stories of 2026",
-      "link": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-28T20:03:10.000Z",
-      "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.",
-      "titleZh": "2026 年 10 个最受欢迎的机器人故事"
-    },
-    {
-      "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
-      "link": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
-      "source": "The Robot Report",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-28T17:04:21.000Z",
-      "summary": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more.",
-      "titleZh": "2027 年机器人峰会演讲嘉宾征集将于 12 月 30 日结束"
-    },
-    {
-      "title": "自变量，要给造机器人的同行卖大脑了",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Pd0duTHE0NHhtNlNuaGIwYkdQUmd2bWdEekxnTXJvcEx2OWRyYm04LU5zUWhtQzc3Ym5KNjhuU0xPelF2Q3JUUmY3Y3Y?oc=5",
-      "source": "极客公园",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-28T10:54:06.000Z",
-      "summary": "自变量推出模型即服务，为机器人厂商提供具身大模型能力。",
+      "summary": "汇川技术南京智造基地下线40000台工业机器人，推动国产机器人规模化发展。",
       "summaryZh": ""
     },
     {
-      "title": "吴晓波台上多了个 88 厘米的分身，这个个人机器人已量产一万台",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CdlRoTTRzWHVZdGVQa1djUXV3SXNkemcyLVZvb3lZMTRXNVBzdEtETnZUVGxvQy1nekpNY3h3aGVrTDNvVjU1bjMyTXo?oc=5",
-      "source": "极客公园",
+      "title": "万华化学成立数智公司 含AI及机器人业务",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFeVNoV2JwSVl4NTRLdVJwS0VtdXZudTQtS2p6YUhZRFZ3SEtocjV5dS1GZzlhTUlyUVlxOWdHLXdXTlBLR3RNT1pBMncxa0JMOEFmZm1BVnprV1oxM2l2RE5n?oc=5",
+      "source": "同花顺财经",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-28T07:02:54.000Z",
-      "summary": ""
+      "pubDate": "2026-12-29T02:02:57.000Z",
+      "summary": "万华化学成立全资子公司万华数智，涉AI及机器人业务。",
+      "summaryZh": ""
+    },
+    {
+      "title": "让机器人看懂真实世界：泽景CES 2027展示AI视觉新进展",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kRnlHTTFLcmJQNXcwSWh2YVhWY29YSGFXTlM1TG5jNFNQWUJkWHhKY3VjeXJEcHNTT3FMMGx2UGd1TFlVYU8ybTFZV3NMR050?oc=5",
+      "source": "凤凰财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-28T07:04:53.000Z",
+      "summary": "泽景CES 2027展示AI视觉技术新进展，推动机器人理解真实世界。",
+      "summaryZh": ""
     },
     {
       "title": "云南启动两项AI赋能农文旅人才培育项目",
@@ -172,7 +167,18 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2026-12-29T01:17:37.000Z",
-      "summary": ""
+      "summary": "云南启动AI赋能农文旅人才培育项目，助力农业转型升级。",
+      "summaryZh": ""
+    },
+    {
+      "title": "他们在县城教机器人干活",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RTzh6RWNRbGlYWUVSSFE1bGdlekRqV0xLbUZJYUNnV1RxWTVRWm82aW1udmxTM0sxSVREM282UEJrUzJCZk4yUGtGOWdDNWVzYzNncThuVTJNVUJtVlVHdjRuRzBheXVkUWRoa2s1cnBaWWM?oc=5",
+      "source": "央广网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-29T01:12:56.000Z",
+      "summary": "县城引入机器人协助工作，提升数据采集效率。",
+      "summaryZh": ""
     },
     {
       "title": "Trump’s Cuban drone evidence hasn’t convinced these experts.",
@@ -181,8 +187,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-28T23:42:04.000Z",
-      "summary": "专家对特朗普提供的古巴无人机攻击证据表示怀疑。",
-      "summaryZh": "",
+      "summary": "",
       "titleZh": "特朗普的古巴无人机证据并没有让这些专家信服。"
     },
     {
@@ -192,8 +197,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-28T13:01:19.000Z",
-      "summary": "2026年，一款面部仿照埃隆·马斯克的机器人狗在旧金山街头亮相。",
-      "summaryZh": "",
+      "summary": "",
       "titleZh": "观看 2026 年精选影片：旧金山街头出现埃隆·马斯克头像的机器狗"
     },
     {
@@ -203,7 +207,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2026-12-28T09:57:47.000Z",
-      "summary": "欧盟发布全球机器人路线图，强调数据驱动协同策略。",
+      "summary": "欧盟发布全球机器人路线图，聚焦协调发展战略。",
       "summaryZh": "",
       "titleZh": "来自世界各地的机器人路线图成为本月的焦点：欧盟"
     },
