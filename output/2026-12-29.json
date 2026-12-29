@@ -1,7 +1,17 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T03:46:59.291Z",
+  "generatedAt": "2026-12-29T04:25:23.908Z",
   "items": [
+    {
+      "title": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+      "link": "https://www.ithome.com/1/049/001.htm",
+      "source": "IT之家",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-29T04:13:43.000Z",
+      "summary": "摩尔线程发布具身智能全栈平台MT LambdaX，搭载MTT E300模组的人形机器人亮相。",
+      "summaryZh": ""
+    },
     {
       "title": "强烈推荐开启ChatGPT这项功能 提前体验AGI人工智能通用能力",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4ySHAzVy0zUXJUUERWZ0gzV1hHOXdkV3g2aUlJZG1hR1VjOG9MZldmbTh2cHNtNmp6VW56WEtPOU5CRW1oQWNjendJb1V4RURIWTNz?oc=5",
@@ -29,27 +39,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-29T01:10:17.000Z",
-      "summary": "2026年，国产大模型企业聚焦AI落地应用，实现从聊天到工位的工作模式转变。",
-      "summaryZh": ""
-    },
-    {
-      "title": "十个月增至9倍，Anthropic背了9009亿美元算力账",
-      "link": "https://www.tmtpost.com/8254939.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-28T11:40:33.000Z",
-      "summary": "Anthropic算力账单10个月增至9009亿美元。",
-      "summaryZh": ""
-    },
-    {
-      "title": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
-      "link": "https://www.ithome.com/1/048/933.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-29T03:09:46.000Z",
-      "summary": "摩尔线程发布MTT C256超节点，算力达610 PFLOPS，面向10万亿级大模型训练。",
+      "summary": "2026年，国产大模型企业聚焦AI落地，腾讯、字节等八家巨头实现商业化突破。",
       "summaryZh": ""
     },
     {
@@ -59,7 +49,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-28T12:13:50.000Z",
-      "summary": "独立开发者开源iPhone版“豆包手机”，40B模型本地可运行。",
+      "summary": "独立开发者推出iPhone版“豆包手机”，支持本地运行40B模型。",
       "summaryZh": ""
     },
     {
@@ -79,7 +69,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-29T02:12:15.000Z",
-      "summary": "上海打造词元工厂，增强算力、模型券政策扶持。",
+      "summary": "上海推出词元工厂，增强算力、模型政策支持。",
       "summaryZh": ""
     },
     {
@@ -103,6 +93,16 @@
       "summaryZh": ""
     },
     {
+      "title": "OpenAI连发8篇论文，剑指世界七大数学难题之一",
+      "link": "https://www.tmtpost.com/8256147.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-29T03:42:45.000Z",
+      "summary": "OpenAI发布8篇论文，探索世界七大数学难题之一BSD猜想。",
+      "summaryZh": ""
+    },
+    {
       "title": "创业板人工智能ETF富国(159246)跟踪指数已处近1年估值低位",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nZVpST1I0eUtGdkEtTUFFd0t0U1NCNERNSWd0MUk2MHNGWWlqdUdCRGcwSjFudG9LTDR6QnpBdEI3WkVOZWJsN2RIMGlZSVowMGlOakhyc2s?oc=5",
       "source": "界面新闻",
@@ -123,14 +123,13 @@
       "summaryZh": ""
     },
     {
-      "title": "国产工业机器人规模化发展再上新台阶",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nbWZMWDg2QlVZVVFaVEFNY1JNVWNZeHVockN0Nm5xY2VnTExOdzVUcFdQWFVTOW1idFJDc19SVjVCTzJiczRRd0xYUTdjb1E2VHNuNTZFY3h6dDFFRVllSFdzcXdiSFBwc1dYcG9rZGk?oc=5",
-      "source": "科技日报",
+      "title": "摩尔线程：拟发布多款AI新产品 其中MTTT1000可组建承载更大模型参数量的超节点",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBRUVOaXNiR3B3Sm5MN0xBOEgtdmdkRHF4RGhTUk9ZQXU5RnZNTFJobVprTlpVckNhOFdCWVlIcXRkQWpYYnVucnJveHZrVGFLSkJ6X2kxN2pnY083UDBDcWMxa3hXLTM0aDFKMA?oc=5",
+      "source": "财联社",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-28T10:08:56.000Z",
-      "summary": "汇川技术南京智造基地下线40000台工业机器人，推动国产机器人规模化发展。",
-      "summaryZh": ""
+      "category": "ai",
+      "pubDate": "2026-12-28T13:24:13.000Z",
+      "summary": ""
     },
     {
       "title": "10 most popular robotics stories of 2026",
@@ -153,6 +152,36 @@
       "titleZh": "2027 年机器人峰会演讲嘉宾征集将于 12 月 30 日结束"
     },
     {
+      "title": "自变量，要给造机器人的同行卖大脑了",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Pd0duTHE0NHhtNlNuaGIwYkdQUmd2bWdEekxnTXJvcEx2OWRyYm04LU5zUWhtQzc3Ym5KNjhuU0xPelF2Q3JUUmY3Y3Y?oc=5",
+      "source": "极客公园",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-28T10:54:06.000Z",
+      "summary": "自变量推出模型即服务，为机器人行业提供现成“大脑”。",
+      "summaryZh": ""
+    },
+    {
+      "title": "吴晓波台上多了个 88 厘米的分身，这个个人机器人已量产一万台",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CdlRoTTRzWHVZdGVQa1djUXV3SXNkemcyLVZvb3lZMTRXNVBzdEtETnZUVGxvQy1nekpNY3h3aGVrTDNvVjU1bjMyTXo?oc=5",
+      "source": "极客公园",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-28T07:02:54.000Z",
+      "summary": "吴晓波个人机器人启元Q1量产一万台，主打便携陪伴。",
+      "summaryZh": ""
+    },
+    {
+      "title": "2027机器人工程化倒计时，供应链准备好了吗？",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qbGMwbmVKWUFvRk9yWHlIT2FoQTMxSXRmblhaQ0JOU09PdGZpLU5GTkxYUU85X2xvN1NxaTFhTUJjRnJ5TjB2VWx1Umwyc3pMaE9rdmpSTQ?oc=5",
+      "source": "与非网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-28T07:33:49.000Z",
+      "summary": "2027年机器人工程化临近，供应链安全验证正在进行。",
+      "summaryZh": ""
+    },
+    {
       "title": "[中国新闻]AI开物 首届智能机器人应用技能大展年度盛典即将启幕",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FMjJGckN1ekt1ZDFkVThud1RwNEJNdU13ei1PQkE5RjNfMEltQ2FYeFhDYTFWWWRpWFgyY0JMYTI0bm5hZllaa1FHU1djTFRfcl96SUNvTkp0ZzM5THhRZ1BybXpPZy1uV1lMdlNqU0V4UHZxUnc?oc=5",
       "source": "央视网",
@@ -163,23 +192,13 @@
       "summaryZh": ""
     },
     {
-      "title": "云南启动两项AI赋能农文旅人才培育项目",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfOWtkZ3JIeUFBOHp5UUFwUlNTazdNR204SGtTcTZ2ZVpKNVloU1JCQ3FqemhmZTV5N1Uyb1AzWmR4eVdxQ0FzRWlUQ2FLM3AyMC1jXzVqN2liVW9yRDlzV0Y1VHZUY01KZnlhMmlR?oc=5",
-      "source": "央广网",
-      "lang": "zh",
-      "category": "application",
-      "pubDate": "2026-12-29T01:17:37.000Z",
-      "summary": "云南启动AI赋能农文旅人才培育项目，助力农业转型升级。",
-      "summaryZh": ""
-    },
-    {
-      "title": "他们在县城教机器人干活",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RTzh6RWNRbGlYWUVSSFE1bGdlekRqV0xLbUZJYUNnV1RxWTVRWm82aW1udmxTM0sxSVREM282UEJrUzJCZk4yUGtGOWdDNWVzYzNncThuVTJNVUJtVlVHdjRuRzBheXVkUWRoa2s1cnBaWWM?oc=5",
-      "source": "央广网",
+      "title": "“向新而行”AI+机器人场景推介及供需对接会在京举办",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03WVMwM3BaZHhjVjdmUWhnbDBBaHNFMnJ4SGlvNjBIRWxseWhnVHpSdWZJNGlxWkJId3V1UWc4YXJ4dHY5LU1odVhDRW5JR1BpX3JxaTd0R1lvQ3VQOW80RWxyOWRlU3k4dlNRZk1BNDQ?oc=5",
+      "source": "科技日报",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-29T01:12:56.000Z",
-      "summary": "县城引入机器人协助工作，提升数据采集效率。",
+      "pubDate": "2026-12-29T03:21:23.000Z",
+      "summary": "“向新而行”AI+机器人场景推介及供需对接会在京举办，聚焦前沿技术成果展示。",
       "summaryZh": ""
     },
     {
@@ -192,17 +211,6 @@
       "summary": "专家对特朗普提供的古巴无人机攻击证据表示怀疑。",
       "summaryZh": "",
       "titleZh": "特朗普的古巴无人机证据并没有让这些专家信服。"
-    },
-    {
-      "title": "Watch Best of 2026: Robot Dog With Elon Musk's Face Spotted on Streets of San Francisco",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa3pCdFYxcUpodmt6eFB1blZlOERvOTZVTk4yOXNyS0Q1dVlBZnh4NTJ0VDNQT2o4cXI4cDZsUzhwS05XVmtTSXFJS1dKZVc2eFZ0TUhaYXJ3SE5Pd2lDMFRvWVMtdHNIWUlOSDVKNDR1T1N5SUtFX0FRN0tJaHBDR0VfNUR0QjFIYVNUa2NBTURDckdDdW43aGI0RkYzUHFUNmFCdmM1Wm1tbzlsa2YtMmpieGxjM0sybHU1MQ?oc=5",
-      "source": "Wired",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-28T13:01:19.000Z",
-      "summary": "2026年，一款面部仿照埃隆·马斯克的机器人狗在旧金山街头亮相。",
-      "summaryZh": "",
-      "titleZh": "观看 2026 年精选影片：旧金山街头出现埃隆·马斯克头像的机器狗"
     }
   ]
 }
