@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI & 机器人日报 · 2026-12-30</title>
+<style>
+  :root{color-scheme:light;--ink:#14171c;--muted:#6b7280;--line:#e7e9ec;--bg:#f2f3f5;--card:#ffffff;--accent:#e5484d;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  .topbar{background:#111418;color:#fff;border-bottom:3px solid var(--accent);}
+  .topbar-inner{max-width:1120px;margin:0 auto;padding:0.95rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  .brand{font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:0.5rem;}
+  .brand .dot{color:var(--accent);}
+  .masthead-meta{font-size:0.8rem;color:#a9afb8;font-variant-numeric:tabular-nums;}
+  .nav{max-width:1120px;margin:0 auto;padding:0.6rem 1.5rem;display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;font-size:0.82rem;}
+  .nav a,.nav input{background:#fff;border:1px solid var(--line);border-radius:8px;padding:0.35rem 0.85rem;color:#374151;font-weight:600;transition:all .15s;}
+  .nav a:hover{border-color:var(--accent);color:var(--accent);}
+  .nav .spacer{flex:1;}
+  .wrap{max-width:1120px;margin:0 auto;padding:1.4rem 1.5rem 3rem;}
+
+  .hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.7rem 1.9rem;box-shadow:0 1px 2px rgba(16,24,40,.05);}
+  .hero .kicker{display:inline-flex;align-items:center;gap:.4rem;font-size:0.72rem;font-weight:800;letter-spacing:.08em;color:#fff;background:var(--accent);padding:0.24rem 0.65rem;border-radius:6px;margin-bottom:0.9rem;}
+  .hero h2{font-size:1.75rem;line-height:1.25;font-weight:800;letter-spacing:-0.015em;}
+  .hero .trans{margin-top:0.5rem;}
+  .hero .head{margin-top:0.95rem;}
+
+  /* Sticky jump-tab bar */
+  .tabs{position:sticky;top:0;z-index:20;display:flex;gap:0.5rem;flex-wrap:wrap;background:var(--bg);padding:0.8rem 0 0.7rem;margin:0.8rem 0 0.2rem;border-bottom:1px solid var(--line);}
+  .tab{background:#fff;border:1px solid var(--line);border-radius:999px;padding:0.5rem 1.05rem;font-family:inherit;font-size:0.94rem;font-weight:700;color:#4b5563;cursor:pointer;display:flex;align-items:center;gap:0.5rem;transition:all .15s;}
+  .tab:hover{border-color:#c7cbd1;color:var(--ink);}
+  .tab .ic{font-size:1rem;}
+  .tab .n{font-size:0.72rem;font-weight:800;opacity:.65;font-variant-numeric:tabular-nums;}
+  .tab.active{color:#fff;border-color:transparent;box-shadow:0 2px 8px rgba(16,24,40,.12);}
+  .tab.active .n{opacity:.95;}
+  .tab[data-cat="ai"].active{background:#2563eb;}
+  .tab[data-cat="robotics"].active{background:#7c3aed;}
+  .tab[data-cat="application"].active{background:#0d9488;}
+
+  /* Stacked sections */
+  .section{scroll-margin-top:72px;margin-top:1.7rem;}
+  .sec-head{display:flex;align-items:center;gap:0.5rem;margin-bottom:0.95rem;font-size:1.18rem;font-weight:800;letter-spacing:-0.01em;}
+  .sec-head .bar{width:4px;height:1.2rem;border-radius:2px;flex:none;}
+  .sec-head .ic{font-size:1.15rem;}
+  .sec-head .n{margin-left:0.15rem;font-size:0.74rem;font-weight:800;color:var(--muted);background:#eceef1;border-radius:999px;padding:0.08rem 0.55rem;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;}
+
+  .item{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0.95rem 1.1rem;transition:border-color .15s,box-shadow .15s,transform .15s;}
+  .item:hover{border-color:#d3d6db;box-shadow:0 6px 18px rgba(16,24,40,.07);transform:translateY(-1px);}
+  .head{display:flex;align-items:center;gap:0.45rem;font-size:0.74rem;color:var(--muted);margin-bottom:0.5rem;}
+  .head .cdot{width:7px;height:7px;border-radius:50%;flex:none;}
+  .head .src{font-weight:700;color:#4b5563;}
+  .head .sep{color:#cbd0d6;}
+  .head .time{color:#9aa1ab;font-variant-numeric:tabular-nums;}
+  .title{font-size:1.02rem;font-weight:680;line-height:1.42;color:var(--ink);display:block;}
+  .item:hover .title{color:var(--accent);}
+  .trans{display:block;margin-top:0.4rem;font-size:0.85rem;line-height:1.5;color:#8b9199;font-style:italic;}
+  .trans b{font-style:normal;font-weight:700;color:#9aa1ab;background:#f1f2f4;padding:0.02rem 0.4rem;border-radius:4px;margin-right:0.45rem;font-size:0.72rem;letter-spacing:.02em;}
+  .desc{margin-top:0.5rem;font-size:0.85rem;line-height:1.55;color:#565d68;}
+  .hero .desc{font-size:0.98rem;color:#3a4150;margin-top:0.65rem;}
+
+  footer{max-width:1120px;margin:0 auto;padding:1.5rem;text-align:center;color:#9aa1ab;font-size:0.78rem;border-top:1px solid var(--line);}
+  @media(max-width:760px){.grid{grid-template-columns:1fr;}.hero h2{font-size:1.35rem;}.wrap{padding:1rem;}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+  <a href="../index.html" class="brand"><span class="dot">●</span> AI &amp; 机器人日报</a>
+  <span class="masthead-meta">2026-12-30 · 每日精选 25 条</span>
+</div></div>
+<div class="nav">
+  <a href="../index.html">🏠 首页</a>
+  <a href="2026-12-29.html">← 前一天</a>
+  <a href="2026-12-31.html">后一天 →</a>
+  <span class="spacer"></span>
+  <input type="date" value="2026-12-30" onchange="if(this.value)window.location.href=this.value+'.html'">
+</div>
+<div class="wrap">
+  <div class="hero"><span class="kicker">🔥 今日头条</span><h2><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mTjE5Mk5VZW5PaWRUM3hESE5DWExFTm9Ba081Mm9fNGtXMGg5V1JFTU9jdUtaSnJ6SWgwNUQwQ3hCQmxnVVVrLXdFNmZPWWNDNnhj?oc=5" target="_blank" rel="noopener">通用大模型闯入具身大脑腹地，机器人加速走向“ChatGPT时刻”？</a></h2><p class="desc">通用大模型与具身模型技术路线逼近，机器人智能加速发展。</p><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">第一财经</span><span class="sep">·</span><span class="time">2026-12-29</span></div></div>
+  <div class="tabs"><a class="tab active" data-cat="ai" href="#sec-ai"><span class="ic">🖥️</span>AI 人工智能<span class="n">11</span></a><a class="tab" data-cat="robotics" href="#sec-robotics"><span class="ic">🤖</span>机器人<span class="n">12</span></a><a class="tab" data-cat="application" href="#sec-application"><span class="ic">🏪</span>商业应用<span class="n">1</span></a></div>
+  <section class="section" id="sec-ai" data-cat="ai">
+      <div class="sec-head"><span class="bar" style="background:#2563eb"></span><span class="ic">🖥️</span>AI 人工智能<span class="n">11 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">量子位</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5NzdwdDVKT1Fka1YwX2kyVEtITElFbDJack5xaks3b3dIOUxpVHJXZ1RpV3lCdE9DTzRZSXl3NkFLcVZCT2czNEh3dW01blVoVUdoTA?oc=5" target="_blank" rel="noopener">OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码</a><p class="desc">OpenAI初代机器人负责人提出，大模型编程能力可替代传统机器人工程师，实现通用机器人。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">钛媒体</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://www.tmtpost.com/8255757.html" target="_blank" rel="noopener">大模型走过2026年：国产份额破八成，使用成本是怎么卷下来的？</a><p class="desc">2026年国产大模型份额超八成，行业经历洗牌，资本转向关注实际效益。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">智东西</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://zhidx.com/p/624896.html" target="_blank" rel="noopener">双榜开源第一！蚂蚁发新模型，让智能体边听边说边干活</a><p class="desc">蚂蚁开源新模型LLaDA3.0-Live，实现智能体边听边说边干活。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">财联社</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Vbm5CYjZ6UkMwUUJYcnRwMmREZmlvM0VxRXFRdGxWUi0yOGFIWlY1MDJQNjdTSHdleVFKMmNFSHQzN2h1S1E?oc=5" target="_blank" rel="noopener">谷歌两款Gemini 4模型代码失窃 尚未披露是否涉及模型权重</a><p class="desc">谷歌两款Gemini 4模型代码失窃，具体影响尚待评估。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFAybjV4LUhZemlob3lOU3ZQWDJScGJ5b0dOMHVZSi1yVUJwblhEd3VUdjZNeHdSQnhSRi1LMi04UG0yTl9IdUhwVlBieWhiOGVRTlJR?oc=5" target="_blank" rel="noopener">专访美美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么</a></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVUURkY1Y1T1cxV1FYNnlDc2N6UmVpa1k1Qk9paUMycmctTERqd1lvMjNlZ05kbHNHRWtwQmJrdTQ3LW9iUEJ0SnVucw?oc=5" target="_blank" rel="noopener">从卖模型到卖入口：2026年国产大模型行业的分层与账本</a></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">量子位</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DR0cwam5SQlUyeVNFOVo3NGhUM1o0SHdPSmgwbVNMRTFHVzlsaUhwenV4Z0Rad3M1SWlGMFEtY1hQUFljb1dZcUNwYm50MV84RmNtcw?oc=5" target="_blank" rel="noopener">周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系</a><p class="desc">360推出AI全自动防御体系，应对智能体主导的网络攻防挑战。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">智东西</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTFBMdzZLa2JLU1J1RllfU25pRGtmczFTUFBtNEFUdTA0c3o4YlkzUEJjNTVZSUhNenR6Mk11MVFDMnlsd0Noampnbg?oc=5" target="_blank" rel="noopener">当机器人开始规模化训练，OceanBase瞄准具身智能多模态数据底座</a><p class="desc">OceanBase与穹彻智能合作，共建具身智能多模态数据底座。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">界面新闻</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vamtvRHBrME83bTE5ZVZGX1FZeEdmVXZ3dEhlVGNuTjdTSy12Xy1USFNrc1hkZ19GVEFJcTB3VFYtTlByblNaRXp2YldQTmlZVWRZSGE5R2M?oc=5" target="_blank" rel="noopener">中国航天科工发布航天防务行业大模型</a><p class="desc">中国航天科工发布航天防务行业首个大模型，赋能全场景智能升级。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">界面新闻</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE80dVBzQnZlWjdOQ2ZLVl96RUc5aFg2NW5mb0FyWU1SWWtxekJONXd2bEtGNWRfTUZ6cktobzU4SWtDTUdzWXM1eThZYVJpUkxTd08xS212UFY?oc=5" target="_blank" rel="noopener">克而瑞深度智联启动百万地产人AI即战力计划，新产品同步三箭齐发：行业大模型2.0、小瑞工作助理、不动产AI行业一体机</a><p class="desc">克而瑞深度智联发布三款AI产品，助力地产人AI赋能。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">第一财经</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhZE02UUFtVU9Dc09WdmFrQVJCZnZ6dnVFSURPZTljWFRqdlpXUXdEeFNTSUhlZHNxWVJEMWN1THp3R1BNRGNvaVdrbUgwTlFCNkNZ?oc=5" target="_blank" rel="noopener">20家央企启动数据互联互通，绿色低碳大模型走向可信复用</a><p class="desc">20家央企推动绿色低碳大模型数据互联互通，助力可信复用。</p></div></div>
+    </section><section class="section" id="sec-robotics" data-cat="robotics">
+      <div class="sec-head"><span class="bar" style="background:#7c3aed"></span><span class="ic">🤖</span>机器人<span class="n">12 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://www.ithome.com/1/049/430.htm" target="_blank" rel="noopener">元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付</a><p class="desc">元点机器人宣布完成5000台消费级人形机器人量产交付。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://www.ithome.com/1/049/419.htm" target="_blank" rel="noopener">瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件</a><p class="desc">瑞莎发布2499元mcDuck开源双足机器人开发套件，含ZERO 3W主控和15颗TTL舵机。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">钛媒体</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://www.tmtpost.com/8256603.html" target="_blank" rel="noopener">机器人“教官”：时薪10元，宝妈是主力</a><p class="desc">机器人“教官”时薪10元，宝妈成主力军。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">央视网</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMieEFVX3lxTE9kLXIyaWQ5VWI4WUJwSU1ZNGRadnJwYU1jTUtPcWpvU0dHYjVhd3d0RU9qTGM0M2h4MXhkSXJ0RUJ0UHlNckkxLWNvLWc4ODJhX0RkcTVwZ1Bqb29xX3E4T25abkJFVXo5N1JFOG8wLWxMd1BoUlFESg?oc=5" target="_blank" rel="noopener">首届智能机器人应用技能大展启幕 产业对接助机器人落地应用</a><p class="desc">首届智能机器人应用技能大展开幕，推动产业对接与机器人应用落地。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">新华网科技</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMif0FVX3lxTFB2UENZSEJxZWdkN294TVgtTl9qbl9LY0ZGQlkzT2UzWWhjX0VDTm9uTWVTRm5BRVdkVF9FWU9nZk1WZlNXNThHWW5FMVN4blFZTHdydHFZN1RPWkFiLWMtbzhZdmZTa0NCTnY5bDJpa1Q5RmItUzRrZ0EyWlNPT0E?oc=5" target="_blank" rel="noopener">上海到2028年推动2万台具身智能机器人实景应用</a><p class="desc">上海计划到2028年推动2万台具身智能机器人实景应用。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">新华网科技</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE85ZDNxNnRESUUxYkU3TGpTVXFEQlpnb0JfT3RuYko5Q0EtcTFubHBMbmJoQ005QmpFYU1fUV9JSV83NWloeXhaNFJlMndtaFRjNi1POGktVXVNbjVIa0E2RFVXYTBfM0l2Q2FyQ21DMDZtZlJHUFFWaTJxZTZ2UQ?oc=5" target="_blank" rel="noopener">新华社旗下四大财经媒体看“十五五”开局成绩单｜一台机器人的进阶路——“十五五”开局之年具身智能产业破局记</a><p class="desc">“十五五”开局之年，具身智能产业实现商业化部署，人形机器人应用加速落地。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">与非网</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yaGlMSlM2UW0waEItbWQwMWVHLXNCbTlVcVZCbGhPMnEwRS10SW44dElXZUVxR0lnMFRVUDFPcFhwcTdWVm9nWG03QzlTSjZTQjVJUkxZcw?oc=5" target="_blank" rel="noopener">智能物流机器人通过技术验证，黑芝麻智能助力新加坡地铁车厂的无人化升级</a><p class="desc">黑芝麻智能技术助力新加坡地铁车厂实现智能物流机器人验证，推进无人化升级。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">The Robot Report</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOc1FOTlZUS2EwSTF5MGdBTUJCSmFCdFdvbHVMdTJ5d2syM2RkYTdGVGo5c3gzbDJCeUtCYWRSZFZudmJyc2FKYXlhQkJheUtUUGNKUTBFX3BRczl2ODA1U19jNXo5R1p4ZnhrdUJkZ0NJOXotdk5QeHFkclFNX295V2hn?oc=5" target="_blank" rel="noopener">Robotics Summit 2027 opens call for speakers</a><span class="trans"><b>中文翻译</b>2027 年机器人峰会开始招募演讲者</span></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">Robotics &amp; Automation News</span><span class="sep">·</span><span class="time">2026-12-30</span></div><a class="title" href="https://roboticsandautomationnews.com/2026/12/29/anyware-robotics-and-saddle-creek-introduce-multi-purpose-warehouse-robot-fleet/109495/" target="_blank" rel="noopener">Anyware Robotics and Saddle Creek introduce multi-purpose warehouse robot fleet</a><span class="trans"><b>中文翻译</b>Anyware Robotics 和 Saddle Creek 推出多功能仓库机器人车队</span><p class="desc">Anyware Robotics与Saddle Creek推出多功能仓库机器人车队。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">新浪财经</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMieEFVX3lxTE8tb3BiRkU2LTg1ZFZjWEZfRHRrMGZENGJRNS10TmF2dU5tZlpMd0cxaDR3WUEtY3A3N1NqOExQdzkzVGRuYnRIMGRCSmtYX1RpQzlSa2RwMHdYOVhhX0tNLVJFOExmUkpuOVYzU1Y3UE5UNEp2RXJnQg?oc=5" target="_blank" rel="noopener">陕西省西咸新区秦汉中学开展AI机器人主题公益活动</a><p class="desc">秦汉中学举办AI机器人主题公益活动，800余名师生参与。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">光明网</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUN0NmYWZ1ZWRybkIxcGIxVHJBXzRzdlVBTC1fRDJHNGZvTEdJYlpGbmRIanVsbWxrdEp6WGZYRE1QeC1fU1pNYjVkQU9UNHV0VFBWWjZ3MklYOTNVTFhUUFA5RzA?oc=5" target="_blank" rel="noopener">AI进入物理世界 个人机器人消费时代正在到来</a><p class="desc">个人机器人量产交付，AI进入物理世界消费时代来临。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">财新网</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GZGw5dUtfYVJuY3l6eGp3WmlwSXBQZzhGVkhhdUZ5cWpTdHVzY0QzWHNzZE9lTlFjdmtKV1ZyVGgtZXdmZnlqWnRkNE5CUTZsSFgwcWNDLU5ZazlWR0ZxaEFmczVlM1k?oc=5" target="_blank" rel="noopener">蚂蚁旗下机器人公司蚂蚁灵波完成60亿元A轮融资</a><p class="desc">蚂蚁灵波完成60亿元A轮融资，20余家机构参投。</p></div></div>
+    </section><section class="section" id="sec-application" data-cat="application">
+      <div class="sec-head"><span class="bar" style="background:#0d9488"></span><span class="ic">🏪</span>商业应用<span class="n">1 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#0d9488"></span><span class="src">新浪财经</span><span class="sep">·</span><span class="time">2026-12-29</span></div><a class="title" href="https://news.google.com/rss/articles/CBMieEFVX3lxTE43SG5Wc2YxVTBMMVlXNlRQUk5IdGZkUVdsVUU5RnpYWlJsTlBkVkZHZHZ3eHBHTjdybUl6N2tZNXE5bF9XckdBaWlOWGM4MThYajJGaG8wZzNxX1ZIYkpYOHY5WVVHNnd2YmlDWFdJN3FZdVV1QzRuSA?oc=5" target="_blank" rel="noopener">AI规模化落地趋势下存储底座怎么建？联想凌拓的答案是“管家”而非“重建”</a><p class="desc">联想凌拓提出“智能数据管家”方案，以连接企业数据资源与AI任务，实现数据从存储到AI就绪的转换。</p></div></div>
+    </section>
+</div>
+<footer>数据来源：80+ 中英文科技与产业媒体（中文优先）· 自动生成于 2026/12/30 06:10:41（北京时间）</footer>
+<script>
+  (function(){
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+    var map = {}; tabs.forEach(function(t){ map[t.getAttribute('data-cat')] = t; });
+    var secs = Array.prototype.slice.call(document.querySelectorAll('.section'));
+    if(!secs.length || !('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var cat = en.target.getAttribute('data-cat');
+          tabs.forEach(function(x){ x.classList.remove('active'); });
+          if(map[cat]) map[cat].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-72px 0px -55% 0px', threshold: 0 });
+    secs.forEach(function(s){ obs.observe(s); });
+  })();
+</script>
+</body>
+</html>
