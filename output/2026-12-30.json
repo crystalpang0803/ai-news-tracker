@@ -1,17 +1,7 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T01:57:24.494Z",
+  "generatedAt": "2026-12-30T03:01:31.800Z",
   "items": [
-    {
-      "title": "钛晨报2027年“两新”政策出炉，新购新能源车、家庭清洁机器人等纳入“国补”；事关央企稳市，国资委重磅发声；单抗类生物药首次全国集采，临床主流产品普遍中选",
-      "link": "https://www.tmtpost.com/8257030.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-29T23:20:00.000Z",
-      "summary": "2027年“两新”政策发布，新能源车等纳入“国补”，国资委强调央企稳市，单抗类生物药全国集采。",
-      "summaryZh": ""
-    },
     {
       "title": "通用大模型闯入具身大脑腹地，机器人加速走向“ChatGPT时刻”？",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mTjE5Mk5VZW5PaWRUM3hESE5DWExFTm9Ba081Mm9fNGtXMGg5V1JFTU9jdUtaSnJ6SWgwNUQwQ3hCQmxnVVVrLXdFNmZPWWNDNnhj?oc=5",
@@ -19,17 +9,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-29T11:25:01.000Z",
-      "summary": "通用大模型与具身模型技术路线相互逼近，机器人智能加速发展。",
+      "summary": "通用大模型挑战Google Home，机器人迈向ChatGPT时代。",
       "summaryZh": ""
     },
     {
-      "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
-      "link": "https://www.ithome.com/1/049/446.htm",
+      "title": "Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连送两天 AI 额度重置",
+      "link": "https://www.ithome.com/1/049/476.htm",
       "source": "IT之家",
       "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-29T23:22:37.000Z",
-      "summary": "小鹏汽车CEO何小鹏预测，三到四年后人形机器人业务将比汽车业务更盈利。",
+      "category": "ai",
+      "pubDate": "2026-12-30T01:54:43.000Z",
+      "summary": "OpenAI 对 Claude 间谍软件争议作出回应，并宣布为 ChatGPT 用户重置 AI 额度。",
       "summaryZh": ""
     },
     {
@@ -43,6 +33,15 @@
       "summaryZh": ""
     },
     {
+      "title": "2027年家电、数码产品不再以旧换新 新增适老改造、清洁机器人、壁挂炉换新等",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DdzNZQkYzTDhJSmhxZ1FjN3ZURVhXdjExZE5oejVKdHYybXpkb2UwOTZqbDF5c3F4UGlRdEI4T1N3ZkpXMnRvMXdwV1o0b0VseS1HWVE5YzRhOFVhbXdhQlRn?oc=5",
+      "source": "财新网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-29T12:45:00.000Z",
+      "summary": ""
+    },
+    {
       "title": "DeepSeek拿下半壁江山：中国大模型开始反攻",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TeUdnRWNucEZEUExUb0o1emNMUGNwQThUczVjMDZXUFFzeTVhWllvUUhhMlZQNVZ3ajZBN3gwQlVRcXE0SFF5LTIxRHNMUQ?oc=5",
       "source": "36氪",
@@ -52,13 +51,13 @@
       "summary": ""
     },
     {
-      "title": "大模型走过2026年：国产份额破八成，使用成本是怎么卷下来的？",
-      "link": "https://www.tmtpost.com/8255757.html",
-      "source": "钛媒体",
+      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81RGpjTjNtcF90VzhKdDJRU1hVd3dBdWJMU2JVWklOSGdHYkZzeXBqVHZEVVByQmhVVVc5MC0yM0drU1JvdVp5QlJ2Q0NEbXJqRnFlZw?oc=5",
+      "source": "量子位",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-29T11:52:11.000Z",
-      "summary": "2026年国产大模型市场份额突破八成，成本竞争加剧。",
+      "pubDate": "2026-12-29T09:20:50.000Z",
+      "summary": "A社涉嫌利用开源工具后封禁作者，AlphaFold2作者质疑Claude泄密。",
       "summaryZh": ""
     },
     {
@@ -68,7 +67,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-29T12:06:33.000Z",
-      "summary": "蚂蚁开源新模型LLaDA3.0-Live，实现智能体边听边说边干活。",
+      "summary": "蚂蚁开源全双工语音模型LLaDA3.0-Live，实现智能体边听边说边干活。",
       "summaryZh": ""
     },
     {
@@ -78,18 +77,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-29T10:21:57.000Z",
-      "summary": "刘强东启动“涅槃计划”，旨在AI机器人浪潮中保住员工岗位。",
-      "summaryZh": ""
-    },
-    {
-      "title": "首届智能机器人应用技能大展启幕 产业对接助机器人落地应用",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kLXIyaWQ5VWI4WUJwSU1ZNGRadnJwYU1jTUtPcWpvU0dHYjVhd3d0RU9qTGM0M2h4MXhkSXJ0RUJ0UHlNckkxLWNvLWc4ODJhX0RkcTVwZ1Bqb29xX3E4T25abkJFVXo5N1JFOG8wLWxMd1BoUlFESg?oc=5",
-      "source": "央视网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-29T08:17:44.000Z",
-      "summary": "首届智能机器人应用技能大展开幕，推动产业对接与机器人应用落地。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "谷歌芯片追击英伟达，7000亿AI算力星战开打",
@@ -107,7 +95,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-29T09:43:52.000Z",
-      "summary": "360推出AI全自动防御体系，应对智能体主导的网络攻防挑战。",
+      "summary": "360推出AI全自动防御体系，周鸿祎称智能体将成网络攻防主体。",
       "summaryZh": ""
     },
     {
@@ -117,47 +105,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-29T10:14:18.000Z",
-      "summary": "OceanBase与穹彻智能合作，共建具身智能多模态数据底座。",
-      "summaryZh": ""
-    },
-    {
-      "title": "中国航天科工发布航天防务行业大模型",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vamtvRHBrME83bTE5ZVZGX1FZeEdmVXZ3dEhlVGNuTjdTSy12Xy1USFNrc1hkZ19GVEFJcTB3VFYtTlByblNaRXp2YldQTmlZVWRZSGE5R2M?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-29T12:44:26.000Z",
-      "summary": "中国航天科工发布航天防务行业首个大模型，赋能装备全场景智能化。",
-      "summaryZh": ""
-    },
-    {
-      "title": "克而瑞深度智联启动百万地产人AI即战力计划，新产品同步三箭齐发：行业大模型2.0、小瑞工作助理、不动产AI行业一体机",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80dVBzQnZlWjdOQ2ZLVl96RUc5aFg2NW5mb0FyWU1SWWtxekJONXd2bEtGNWRfTUZ6cktobzU4SWtDTUdzWXM1eThZYVJpUkxTd08xS212UFY?oc=5",
-      "source": "界面新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-29T09:43:17.000Z",
-      "summary": "克而瑞深度智联发布三款AI产品，助力百万地产人提升AI应用能力。",
-      "summaryZh": ""
-    },
-    {
-      "title": "“做世界的太初”：太初元碁CEO杨晋喆谈国产算力的下一程",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ueUVkalBhdktDTkc5M3l6SWprTGl6Sms3NTRDdk1zNlNUMlJ6Vm9LN1JYWFRxNkNRTnlSMXF3UE40SzJsbXJEXw?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-29T08:40:00.000Z",
-      "summary": "太初元碁CEO杨晋喆谈国产算力商业化与生态构建，强调技术沉淀与产业协同共振。",
-      "summaryZh": ""
-    },
-    {
-      "title": "豆包工作，推进AI创新合作落地",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrazhEUUFmZ25DaVhKdGpMSG95TGNBa3c0dU9ER3NMel8zQ2JMMVBZdm5UVXZZLWU4bnFkYWpVbEFFWlNKZkVjaFlKd3JMMk5PS2pWNUQ1bTIxcHFNYjJBM0l3?oc=5",
-      "source": "同花顺财经",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-29T09:10:47.000Z",
-      "summary": "南京新百与飞书豆包工作签约，推进AI创新合作落地。",
+      "summary": "OceanBase与穹彻智能合作，打造具身智能多模态数据底座。",
       "summaryZh": ""
     },
     {
@@ -170,23 +118,51 @@
       "summary": "浩浩荡荡进厂，叮叮咣咣闯祸。"
     },
     {
-      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
-      "link": "https://www.qbitai.com/2026/12/519988.html",
-      "source": "量子位",
+      "title": "谷歌最强闭源大模型被盗了，还主打的“网络安全”",
+      "link": "https://www.huxiu.com/article/4918258.html?f=rss",
+      "source": "虎嗅",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-29T02:51:21.000Z",
-      "summary": "DeepSeek研究员刘胜与拒绝“大睡”，强调AI竞赛需持续投入。",
-      "summaryZh": ""
+      "pubDate": "2026-12-30T00:46:34.000Z",
+      "summary": "本文来自微信公众号： 量子位 ， ，原文标题：《离谱！"
     },
     {
-      "title": "上海到2028年推动2万台具身智能机器人实景应用",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2UENZSEJxZWdkN294TVgtTl9qbl9LY0ZGQlkzT2UzWWhjX0VDTm9uTWVTRm5BRVdkVF9FWU9nZk1WZlNXNThHWW5FMVN4blFZTHdydHFZN1RPWkFiLWMtbzhZdmZTa0NCTnY5bDJpa1Q5RmItUzRrZ0EyWlNPT0E?oc=5",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "lang": "en",
+      "category": "ai",
+      "pubDate": "2026-12-29T13:00:00.000Z",
+      "summary": "Claude办公套件标志着工作场所 slopification 的发展趋势。",
+      "summaryZh": "",
+      "titleZh": "克劳德的办公套件是朝着工作场所倾斜化迈出的合乎逻辑的一步"
+    },
+    {
+      "title": "新华社旗下四大财经媒体看“十五五”开局成绩单｜一台机器人的进阶路——“十五五”开局之年具身智能产业破局记",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85ZDNxNnRESUUxYkU3TGpTVXFEQlpnb0JfT3RuYko5Q0EtcTFubHBMbmJoQ005QmpFYU1fUV9JSV83NWloeXhaNFJlMndtaFRjNi1POGktVXVNbjVIa0E2RFVXYTBfM0l2Q2FyQ21DMDZtZlJHUFFWaTJxZTZ2UQ?oc=5",
       "source": "新华网科技",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-29T14:01:54.000Z",
-      "summary": "上海计划到2028年推动2万台具身智能机器人实景应用。",
+      "pubDate": "2026-12-29T14:37:53.000Z",
+      "summary": ""
+    },
+    {
+      "title": "谷歌预计2027年AI芯片产量追平英伟达Meta敲定TPU算力订单",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iX0dZWWlBV3hjQTlxZFE2QTFFbEFMNTN3ekFxYTRySEFrN3lmWms5ZGhkbXE1MEhuWUxpal8xQm5rajE4QUZLN3lYUXU4N3JwZFB2RHBsV3g?oc=5",
+      "source": "经济观察网",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-29T23:15:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "龙蜥Agentic OS生态全景图发布 龙蜥技术累计支撑超10亿次智能体运行",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wNUkydzNQcXpGblVXYXlSczJYamJqZm5JNzZOcFV4WnlPaF9TRHR6bDhaelktN09ibS0wRnpIUzA1Q3pPUURURmw1UHB4SVZWLUxOTUF6Z2dyaGJiSVFUOVNFMl9LeXd4ZkNHVkRFTQ?oc=5",
+      "source": "央广网",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-29T13:08:59.000Z",
+      "summary": "龙蜥Agentic OS生态全景图发布，累计支撑超10亿次智能体运行。",
       "summaryZh": ""
     },
     {
@@ -206,7 +182,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-29T11:56:00.000Z",
-      "summary": "灵波的大额融资与机器人公司在一级市场遇冷的情况形成鲜明对比。"
+      "summary": ""
     },
     {
       "title": "600台机器人上岗 厦门共性抛磨中心投运",
@@ -225,17 +201,6 @@
       "category": "robotics",
       "pubDate": "2026-12-29T08:27:00.000Z",
       "summary": ""
-    },
-    {
-      "title": "Watch Best of 2026: Staff Struggle to Restrain Robot That Won't Stop Dancing",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdEJHdHRmN3FFd2lWYjI0UEJxTzA4VnRlTVdzWHd3OUhCMGdpaVkzbVdST0VxaGloVFU5SjNjdDU2Z0dYQ0c5M0F3VlVjeFVad2ZOV3ZKN1p6YUV5MTFKRFRJZmNlUC15bmJhcHBnckVHTHpWRWZJaXVoQUZEb1JpTUtXUnJ1a2JjUF9LdzZqWlhFTmZXWUdfak43eU9Tcm9SRzllag?oc=5",
-      "source": "Wired",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-29T13:00:44.000Z",
-      "summary": "加州餐厅机器人跳舞失控，被员工强制关闭。",
-      "summaryZh": "",
-      "titleZh": "观看 2026 年精选影片：工作人员努力控制不停跳舞的机器人"
     }
   ]
 }
