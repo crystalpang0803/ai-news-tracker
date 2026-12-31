@@ -1,15 +1,44 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-30T23:30:39.405Z",
+  "generatedAt": "2026-12-31T00:39:28.566Z",
   "items": [
     {
-      "title": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
-      "link": "https://www.ithome.com/1/050/027.htm",
+      "title": "钛晨报外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本；中国诚通、中国国新已累计增持约1300亿元；SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型",
+      "link": "https://www.tmtpost.com/8258632.html",
+      "source": "钛媒体",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-30T23:20:00.000Z",
+      "summary": "外卖补贴规范出台，诚通国新增持1300亿，SpaceX和特斯拉停用Anthropic AI模型。",
+      "summaryZh": ""
+    },
+    {
+      "title": "隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”",
+      "link": "https://www.ithome.com/1/050/077.htm",
       "source": "IT之家",
       "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-30T23:50:33.000Z",
+      "summary": "OpenAI GPT-6.3 Astra AI 被曝在12天内性能明显下降。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI在文旅中的分水岭：从“会用一个工具”到“拥有一套生产能力”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oOFItR25HTUxkaDZpWDJnX2d0dmhGSVEzQnF2ZGdLLUpOQnJqVHF6LWlqeDBQU0YxLU04M21VWnRRcC0wVHlZSmxqYTRGUVdp?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "application",
+      "pubDate": "2026-12-30T10:33:11.000Z",
+      "summary": ""
+    },
+    {
+      "title": "蚂蚁灵波融到60亿元，机器人大脑，能成为一门独立生意吗？",
+      "link": "https://www.tmtpost.com/8257217.html",
+      "source": "钛媒体",
+      "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-30T13:14:12.000Z",
-      "summary": "微软AI负责人预测2027年底前出现超级智能，明年中国将制造超10万台人形机器人。",
+      "pubDate": "2026-12-30T10:28:31.000Z",
+      "summary": "蚂蚁灵波完成60亿元A轮融资，聚焦机器人通用大脑研发。",
       "summaryZh": ""
     },
     {
@@ -19,17 +48,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-30T06:06:28.000Z",
-      "summary": "阿里发布Qwen-Audio-4语音模型系列，语音合成全球第一。",
-      "summaryZh": ""
-    },
-    {
-      "title": "最高法：人工智能系统不能作为专利法意义上的发明人",
-      "link": "https://www.ithome.com/1/050/031.htm",
-      "source": "IT之家",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-30T13:34:09.000Z",
-      "summary": "最高法明确人工智能系统不能作为专利法意义上的发明人。",
+      "summary": "阿里发布Qwen-Audio-4语音模型，语音合成全球排名第一。",
       "summaryZh": ""
     },
     {
@@ -59,46 +78,17 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-30T03:14:50.000Z",
-      "summary": "无锡机器人公司原子跳动完成Pre-A轮融资，累计融资金额突破亿元。",
+      "summary": "江苏机器人公司原子跳动完成Pre-A轮融资，累计融资金额超亿元。",
       "summaryZh": ""
     },
     {
-      "title": "玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作，近期就会有好消息发布",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhRF9ENmxrSEhXbXRSQzhIOG9md1dQVk53ME9YalR4TVU5QmRIbVBZREFhVmYwRGNPbEVCZTZVV0xtR0s1TzdOQllxWjZrcHdzNnlkWDhOaG14SV9ablE?oc=5",
+      "title": "国内视频大模型密集迭代，头部模型能力差距正显著缩小",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2U0QxWkoyTWlZNEJSNndXN3ljYTBDX010NERydU1nOWtFWWJoOEx6cnNDUzdMV21MdnROemp4d05lSG5vUERPRUtsLUVjcTZWX2p3dGwyQk0?oc=5",
       "source": "36氪",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2026-12-30T23:25:13.000Z",
+      "pubDate": "2026-12-30T08:00:00.000Z",
       "summary": ""
-    },
-    {
-      "title": "中国航天科工发布航天防务行业大模型",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hRGdMT2JRUDlQRnpTNTlhWDVVUU9CMl9iek9iOHZCbzFWSVo4TWZvRmd1N2VqaXNja2E0MHZFVm5ja1E5SWJ0VFRVd2lhMllCM0UyeEt4QkRqbW8?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-30T04:10:10.000Z",
-      "summary": ""
-    },
-    {
-      "title": "谷歌推出Gemini Helium人工智能模型，可降低编程成本。",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxNnRHcXI2eW1ZazdqSng3Yk92NzNpZW9BS0VuR0tHaWwyUW45d3FVMXhIenpQTGVZQTJjOWNrT0hMRmtVOUpCOUxUblU4MnZ0WE1tOTU5QkZlUTA?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-30T19:03:36.000Z",
-      "summary": "谷歌发布Gemini Helium AI模型，旨在降低编程成本。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Anthropic 的道歉，难平Claude“偷窥”的争议",
-      "link": "https://www.tmtpost.com/8257122.html",
-      "source": "钛媒体",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-30T10:28:36.000Z",
-      "summary": "Anthropic 道歉无法平息 Claude 桌面版“偷窥”争议。",
-      "summaryZh": ""
     },
     {
       "title": "港股大模型股大幅下挫，MINIMAX-W跌超17%",
@@ -107,7 +97,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-30T06:12:56.000Z",
-      "summary": "MINIMAX-W等港股大模型股大幅下跌。",
+      "summary": "MINIMAX-W跌超17%，港股大模型股大幅下挫。",
+      "summaryZh": ""
+    },
+    {
+      "title": "AI人工智能ETF平安(512930)交投活跃，智元发布超拟人高阶智能机器人",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BcUhaQmJDUFlOZ25zVzE3ck1JdnM3cXBQT1lvVFoxbV9zcExWYVg4UVY4WHZQWDJGLXNaZzJMOEhWU3RQcWtwT0pLRGNEbGNCT0c2dm5fQUg?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-30T02:42:00.000Z",
+      "summary": "AI人工智能ETF平安交投活跃，智元发布超拟人高阶智能机器人NORA。",
       "summaryZh": ""
     },
     {
@@ -117,7 +117,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-30T14:36:17.000Z",
-      "summary": "AI迈入盈利大考，万亿美元算力账单压顶。",
+      "summary": "2026年AI投资进入万亿美元级，商业化变现面临挑战。",
       "summaryZh": ""
     },
     {
@@ -131,23 +131,35 @@
       "summaryZh": ""
     },
     {
-      "title": "英伟达AI芯片霸主地位遭遇挑战！谷歌、AMD加紧抢夺市场 大客户开始寻找替代方案",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rZ0stTFNCS0lGVnZUQl9xb0c4VWxaSk81aTVRNjJnYlFhUng4bzdQUmJ4R3pRZndMZ2htQ0JNa29teHNQY3c?oc=5",
-      "source": "财联社",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-30T01:04:22.000Z",
-      "summary": "英伟达AI芯片市场面临谷歌、AMD等挑战，客户寻求替代方案。",
-      "summaryZh": ""
+      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-30T21:19:04.000Z",
+      "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9%…",
+      "titleZh": "为什么演示不发布：Anyware Robotics 的物理 AI 部署引擎内部"
     },
     {
-      "title": "英伟达、特斯拉、苹果、优必选、极智嘉等上榜，2026十大科技产品都有哪些？",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WNU02T3BqRklrVXlxcGpNemZ6cTRwR2tGUC04U2l6UkhVZUIwMWNKa1R0dC1mZmtHb3Jfcm5qd0R1VmNRRWNxbUp0aHp5cGdxMnZuc2FncG5tT2w1V3dmLXh2MA?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
+      "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "source": "Wired",
+      "lang": "en",
       "category": "robotics",
-      "pubDate": "2026-12-30T05:29:00.000Z",
-      "summary": ""
+      "pubDate": "2026-12-30T11:30:00.000Z",
+      "summary": "2026年发布：测试多款宠物毛发吸尘器，寻找最佳选择。",
+      "summaryZh": "",
+      "titleZh": "宠物毛发最佳吸尘器 (2026)：无线、手持式、机器人"
+    },
+    {
+      "title": "Simbe Robotics Raises $26M in Series A Funding",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa0wybEdEOExRMEg2Y1FnaGJ1cmlQX201bWhLLXhZUE90WmJBMVFiUVJ3U05IMUVSd3pnUFhnc1Nna243eVRZZzNnb1FkVjNNRnA4aU1CdU9idUFYZ20tdjYtV2FLRXBORFEwNGJnSjN1ODJ6c1hQcVd4U0F5LVprN1lRbw?oc=5",
+      "source": "The Robot Report",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2026-12-30T03:17:29.000Z",
+      "summary": "",
+      "titleZh": "Simbe Robotics 在 A 轮融资中筹集了 2600 万美元"
     },
     {
       "title": "What a mobile robot platform has to survive before it reaches an inspection site",
@@ -159,17 +171,6 @@
       "summary": "移动机器人平台在抵达检查现场前需经历多环节测试与调整。",
       "summaryZh": "",
       "titleZh": "移动机器人平台在到达检查现场之前必须满足什么条件"
-    },
-    {
-      "title": "Live shopping, drone deliveries, supply chain automation pushes see Walmart named among RTIH's Retailers of the Year series",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLTJqMGNpQjdYODZkOEhsSkFHZ1doa2NHQkRxQnd6dXF6dWhGbU50ZS1lOU85T1U2V1ZrSU9vekk0TjdsSmJfcTBzbHpVaUlZUUpYWU1ScjNCSWFNTGJKcUpWWjdQN3JIRUxjQzMySEtjSTgyU09mU1h4T2N1cDdWaVk1T0RlSnA0NFBjMFNoaEVHNDF5ZGFNRmFDSkl3cExmVVZrLVJlR1l2TDhtWmk4bHJVYWVqeWhsaHpnQ2RtWjBOamk4dmlRR1FGeDNqcnByR1B1bkMzMVJDOUJycnV6alJaME8yeXd1aG9vQXdrb0NJNEtWMlRHUndtbFMzMUNaZWc?oc=5",
-      "source": "Retail Tech Innovation Hub",
-      "lang": "en",
-      "category": "robotics",
-      "pubDate": "2026-12-30T06:27:19.000Z",
-      "summary": "沃尔玛因直播购物、无人机配送和供应链自动化等创新被RTIH评为年度零售商之一。",
-      "summaryZh": "",
-      "titleZh": "实时购物、无人机送货、供应链自动化推动沃尔玛跻身 RTIH 年度零售商系列"
     }
   ]
 }
