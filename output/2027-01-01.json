@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T21:50:32.155Z",
+  "generatedAt": "2026-12-31T23:27:22.494Z",
   "items": [
     {
       "title": "三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》",
@@ -9,7 +9,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-31T08:29:49.000Z",
-      "summary": "《具身智能商业化落地白皮书》发布，揭示技术领先与商业价值间的差距。",
+      "summary": "《具身智能商业化落地白皮书》发布，揭示技术领先与商业价值之间的差距。",
       "summaryZh": ""
     },
     {
@@ -19,7 +19,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-31T10:02:00.000Z",
-      "summary": "Figure实验室通过400台机器人洗碗实验，探索规模化具身智能学习与迭代。",
+      "summary": "Figure的The Loop项目通过400台机器人洗碗，实现具身智能规模化学习和迭代。",
       "summaryZh": ""
     },
     {
@@ -49,7 +49,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-31T15:33:34.000Z",
-      "summary": "华为昇腾Atlas 650E单卡解码吞吐突破5000tokens/s，吞吐最高提升81.4%。",
+      "summary": "华为昇腾 Atlas 650E 单卡解码吞吐突破 5000 tokens/s，吞吐最高提升 81.4%。",
+      "summaryZh": ""
+    },
+    {
+      "title": "独家｜吉利汽车具身机器人EvaBot 拟于2027年实现特定场景使用",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBYekpvUk40WmloTFRMNXFJUGNQaW1uMDlnMG0yUU9sN1R5QTNoUnJJT2JaNGZTdE9sTHBfUVVCZzFaQlBXalE?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-31T01:05:12.000Z",
+      "summary": "吉利汽车EvaBot机器人拟2027年特定场景投入使用。",
       "summaryZh": ""
     },
     {
@@ -59,16 +69,6 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-31T12:35:00.000Z",
-      "summary": "光象科技张涛预测具身智能将加速在多元化场景落地。",
-      "summaryZh": ""
-    },
-    {
-      "title": "玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作，近期就会有好消息发布",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhRF9ENmxrSEhXbXRSQzhIOG9md1dQVk53ME9YalR4TVU5QmRIbVBZREFhVmYwRGNPbEVCZTZVV0xtR0s1TzdOQllxWjZrcHdzNnlkWDhOaG14SV9ablE?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-30T23:25:13.000Z",
       "summary": ""
     },
     {
@@ -78,7 +78,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-31T05:21:39.000Z",
-      "summary": "百曜科技发布RSI生命科学研发智能体Halo，在国际评测中取得领先成绩。",
+      "summary": "百曜科技发布RSI生命科学研发智能体Halo，在国际双榜中均获全球第一。",
       "summaryZh": ""
     },
     {
@@ -88,7 +88,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-31T12:33:26.000Z",
-      "summary": "大模型训练侵权争议持续，Anthropic与版权方达成15亿美元和解。",
+      "summary": "大模型训练侵权争议持续发酵，15亿美元和解案引发行业关注。",
       "summaryZh": ""
     },
     {
@@ -98,7 +98,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-31T01:32:19.000Z",
-      "summary": "本地部署AI大模型导致SSD写入量激增，或缩短硬盘寿命。",
+      "summary": "本地部署AI大模型导致SSD写入量激增，可能缩短硬盘寿命。",
       "summaryZh": ""
     },
     {
@@ -111,12 +111,21 @@
       "summary": ""
     },
     {
-      "title": "云深处科技IPO 人形机器人尚处商业化起步阶段",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5McV9fcDVTOUZpSy1PcTNLUk52N1pmRms0UDdrZXQ3cWt5ejBReklsRk1YZVE1VzRqMElyUzFQUUZsWW00S3hidUdBNWZqS1YxMmhVdGhRQzNPZlE4cmlRNG5R?oc=5",
+      "title": "减速器涨价叠加机器人业务进展 002048三天两板 盘中封单超3亿元",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5reDZpcXU5VEZ6eUd2ZWdmRU9HMEl6ODlTSW9kV1pCQWY1N2tCY0FrVXJBYm5lbVg0QXV3QnhJUkM5eEtYT09jel9pLUxRb1laMnBUMHp1b0UwUDhRV2RsOHJB?oc=5",
       "source": "中国经营网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-31T10:50:00.000Z",
+      "pubDate": "2026-12-31T05:15:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "看2027｜乐享科技郭人杰：人形机器人走进家庭，数据留在本地",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hbnl0RDdaaC02MmFkb3c3ZnVtdDVCUEo2a2N5YjB3Y1VYeDBLZGdDNU50eDM2UFByN2lnQkE1cjE0SUUxWUQtYUp3N2k1bW9DeGpnQjRsd21DZXZPX1R6akMyaWU?oc=5",
+      "source": "新京报",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-31T09:45:00.000Z",
       "summary": ""
     },
     {
@@ -135,7 +144,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-31T00:49:46.000Z",
-      "summary": "马斯克抨击媒体，Grok蒸馏Claude，MiniMax推网络安全方案，《变形金刚8》2027年开拍。",
+      "summary": "马斯克与媒体就AI数据使用争议，英伟达开发新一代旗舰大语言模型。",
       "summaryZh": ""
     },
     {
@@ -145,7 +154,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-31T00:38:43.000Z",
-      "summary": "中信证券建议中长期关注智能体、多模态AI应用渗透与商业化重估。",
+      "summary": "中信证券建议中长期关注AI应用端渗透与商业化重估。",
       "summaryZh": ""
     },
     {
@@ -159,13 +168,23 @@
       "summaryZh": ""
     },
     {
+      "title": "晰见科技XeeAGI时空稀疏视觉大模型发布",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kRGpaaDBZNk5hdEE0MHVwcXpVNFdjZUhfUjRhUUZkVXBJcUJxSWJtOTNtU0xiblZuZWxNeXVWdUJRcEVvUGtwZXBPWE9GNC03cmJ4ZjUzXzQ?oc=5",
+      "source": "经济观察网",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-31T04:32:00.000Z",
+      "summary": "晰见科技发布XeeAGI时空稀疏视觉大模型，支持4K 30FPS，提升AI视觉能力。",
+      "summaryZh": ""
+    },
+    {
       "title": "智能机器人时代，从一张\"身份证\"开始",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xLVprV3ZGcUZwcFJhZGoxUHB0RGZhSW9KTEpNcGJEcHNrdkQzNGtBemtfVi12c09UWjBOdmVDQ09mNjlJTnF5ckc4cGVnSzFjdGYwd1A5SQ?oc=5",
       "source": "与非网",
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-31T05:28:26.000Z",
-      "summary": "智能机器人时代，安全验证通过身份证即可快速完成。",
+      "summary": "智能机器人时代安全验证需通过身份证验证。",
       "summaryZh": ""
     },
     {
@@ -175,7 +194,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-31T10:20:10.000Z",
-      "summary": "字节推出首款世界模型，刷新李飞飞纪录，助力机器人训练。",
+      "summary": "字节推出首款世界模型，刷新李飞飞纪录，辅助机器人训练。",
       "summaryZh": ""
     },
     {
@@ -194,7 +213,17 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-31T02:57:11.000Z",
-      "summary": "科创200ETF鹏华涨超2.7%，AI数据等板块走强。",
+      "summary": "科创200ETF鹏华标的指数涨超2.7%，AI数据、网络安全等板块走强。",
+      "summaryZh": ""
+    },
+    {
+      "title": "个人机器人成为AI进入物理世界的新入口",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1za2dkNzZVaEFGbXoyU2RHcVNVWTk1bjJxVWpMVVAyY3R3MF83ei1PZXFHb19kZWNLSzM0eFRkOFlsZTFBdVlZQnhsV21vbHpGOGd4Zk8ybXFYOHJFWTUwY29zOEpQWTBsZEJzRkRtTE4?oc=5",
+      "source": "科技日报",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-31T11:38:28.000Z",
+      "summary": "个人机器人成为AI进入物理世界的新入口，推动科技消费新变化。",
       "summaryZh": ""
     },
     {
@@ -204,7 +233,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-31T06:43:03.000Z",
-      "summary": "国产仿真竞速机器人“训练场”助力物理AI提速。",
+      "summary": "国产仿真平台助力物理AI提速，机器人训练场技术突破。",
       "summaryZh": ""
     }
   ]
