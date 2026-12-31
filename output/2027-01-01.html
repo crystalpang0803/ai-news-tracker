@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI & 机器人日报 · 2027-01-01</title>
+<style>
+  :root{color-scheme:light;--ink:#14171c;--muted:#6b7280;--line:#e7e9ec;--bg:#f2f3f5;--card:#ffffff;--accent:#e5484d;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  .topbar{background:#111418;color:#fff;border-bottom:3px solid var(--accent);}
+  .topbar-inner{max-width:1120px;margin:0 auto;padding:0.95rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  .brand{font-size:1.4rem;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:0.5rem;}
+  .brand .dot{color:var(--accent);}
+  .masthead-meta{font-size:0.8rem;color:#a9afb8;font-variant-numeric:tabular-nums;}
+  .nav{max-width:1120px;margin:0 auto;padding:0.6rem 1.5rem;display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;font-size:0.82rem;}
+  .nav a,.nav input{background:#fff;border:1px solid var(--line);border-radius:8px;padding:0.35rem 0.85rem;color:#374151;font-weight:600;transition:all .15s;}
+  .nav a:hover{border-color:var(--accent);color:var(--accent);}
+  .nav .spacer{flex:1;}
+  .wrap{max-width:1120px;margin:0 auto;padding:1.4rem 1.5rem 3rem;}
+
+  .hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.7rem 1.9rem;box-shadow:0 1px 2px rgba(16,24,40,.05);}
+  .hero .kicker{display:inline-flex;align-items:center;gap:.4rem;font-size:0.72rem;font-weight:800;letter-spacing:.08em;color:#fff;background:var(--accent);padding:0.24rem 0.65rem;border-radius:6px;margin-bottom:0.9rem;}
+  .hero h2{font-size:1.75rem;line-height:1.25;font-weight:800;letter-spacing:-0.015em;}
+  .hero .trans{margin-top:0.5rem;}
+  .hero .head{margin-top:0.95rem;}
+
+  /* Sticky jump-tab bar */
+  .tabs{position:sticky;top:0;z-index:20;display:flex;gap:0.5rem;flex-wrap:wrap;background:var(--bg);padding:0.8rem 0 0.7rem;margin:0.8rem 0 0.2rem;border-bottom:1px solid var(--line);}
+  .tab{background:#fff;border:1px solid var(--line);border-radius:999px;padding:0.5rem 1.05rem;font-family:inherit;font-size:0.94rem;font-weight:700;color:#4b5563;cursor:pointer;display:flex;align-items:center;gap:0.5rem;transition:all .15s;}
+  .tab:hover{border-color:#c7cbd1;color:var(--ink);}
+  .tab .ic{font-size:1rem;}
+  .tab .n{font-size:0.72rem;font-weight:800;opacity:.65;font-variant-numeric:tabular-nums;}
+  .tab.active{color:#fff;border-color:transparent;box-shadow:0 2px 8px rgba(16,24,40,.12);}
+  .tab.active .n{opacity:.95;}
+  .tab[data-cat="ai"].active{background:#2563eb;}
+  .tab[data-cat="robotics"].active{background:#7c3aed;}
+  .tab[data-cat="application"].active{background:#0d9488;}
+
+  /* Stacked sections */
+  .section{scroll-margin-top:72px;margin-top:1.7rem;}
+  .sec-head{display:flex;align-items:center;gap:0.5rem;margin-bottom:0.95rem;font-size:1.18rem;font-weight:800;letter-spacing:-0.01em;}
+  .sec-head .bar{width:4px;height:1.2rem;border-radius:2px;flex:none;}
+  .sec-head .ic{font-size:1.15rem;}
+  .sec-head .n{margin-left:0.15rem;font-size:0.74rem;font-weight:800;color:var(--muted);background:#eceef1;border-radius:999px;padding:0.08rem 0.55rem;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;}
+
+  .item{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0.95rem 1.1rem;transition:border-color .15s,box-shadow .15s,transform .15s;}
+  .item:hover{border-color:#d3d6db;box-shadow:0 6px 18px rgba(16,24,40,.07);transform:translateY(-1px);}
+  .head{display:flex;align-items:center;gap:0.45rem;font-size:0.74rem;color:var(--muted);margin-bottom:0.5rem;}
+  .head .cdot{width:7px;height:7px;border-radius:50%;flex:none;}
+  .head .src{font-weight:700;color:#4b5563;}
+  .head .sep{color:#cbd0d6;}
+  .head .time{color:#9aa1ab;font-variant-numeric:tabular-nums;}
+  .title{font-size:1.02rem;font-weight:680;line-height:1.42;color:var(--ink);display:block;}
+  .item:hover .title{color:var(--accent);}
+  .trans{display:block;margin-top:0.4rem;font-size:0.85rem;line-height:1.5;color:#8b9199;font-style:italic;}
+  .trans b{font-style:normal;font-weight:700;color:#9aa1ab;background:#f1f2f4;padding:0.02rem 0.4rem;border-radius:4px;margin-right:0.45rem;font-size:0.72rem;letter-spacing:.02em;}
+  .desc{margin-top:0.5rem;font-size:0.85rem;line-height:1.55;color:#565d68;}
+  .hero .desc{font-size:0.98rem;color:#3a4150;margin-top:0.65rem;}
+
+  footer{max-width:1120px;margin:0 auto;padding:1.5rem;text-align:center;color:#9aa1ab;font-size:0.78rem;border-top:1px solid var(--line);}
+  @media(max-width:760px){.grid{grid-template-columns:1fr;}.hero h2{font-size:1.35rem;}.wrap{padding:1rem;}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+  <a href="../index.html" class="brand"><span class="dot">●</span> AI &amp; 机器人日报</a>
+  <span class="masthead-meta">2027-01-01 · 每日精选 21 条</span>
+</div></div>
+<div class="nav">
+  <a href="../index.html">🏠 首页</a>
+  <a href="2026-12-31.html">← 前一天</a>
+  <a href="2027-01-02.html">后一天 →</a>
+  <span class="spacer"></span>
+  <input type="date" value="2027-01-01" onchange="if(this.value)window.location.href=this.value+'.html'">
+</div>
+<div class="wrap">
+  <div class="hero"><span class="kicker">🔥 今日头条</span><h2><a href="https://www.tmtpost.com/8259185.html" target="_blank" rel="noopener">三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》</a></h2><p class="desc">《具身智能商业化落地白皮书》发布，揭示技术领先与商业价值间的差距。</p><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">钛媒体</span><span class="sep">·</span><span class="time">2026-12-31</span></div></div>
+  <div class="tabs"><a class="tab active" data-cat="ai" href="#sec-ai"><span class="ic">🖥️</span>AI 人工智能<span class="n">12</span></a><a class="tab" data-cat="robotics" href="#sec-robotics"><span class="ic">🤖</span>机器人<span class="n">8</span></a></div>
+  <section class="section" id="sec-ai" data-cat="ai">
+      <div class="sec-head"><span class="bar" style="background:#2563eb"></span><span class="ic">🖥️</span>AI 人工智能<span class="n">12 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://www.ithome.com/1/050/618.htm" target="_blank" rel="noopener">开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价</a><p class="desc">谷歌 Gemini 3.8 Flash 和 3.6 Flash API 明日起涨价 100%。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">量子位</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://www.qbitai.com/2026/12/520277.html" target="_blank" rel="noopener">200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了</a><p class="desc">小米XR-2具身模型在200+任务中实现零样本泛化，效率是GPT-Ada的89倍。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">IT之家</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://www.ithome.com/1/050/668.htm" target="_blank" rel="noopener">华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%</a><p class="desc">华为昇腾Atlas 650E单卡解码吞吐突破5000tokens/s，吞吐最高提升81.4%。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhRF9ENmxrSEhXbXRSQzhIOG9md1dQVk53ME9YalR4TVU5QmRIbVBZREFhVmYwRGNPbEVCZTZVV0xtR0s1TzdOQllxWjZrcHdzNnlkWDhOaG14SV9ablE?oc=5" target="_blank" rel="noopener">玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作，近期就会有好消息发布</a></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">量子位</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xQlJMQzJrdmZ0RHdkU2ppWnIwQ0l6VFBRMUozVUVxQWdIaHdxUHMwX1JlaTlQQkU2N1pBNmFYOXFWdUFQSXFCZ3dZMGtJUkhnd0ZVSQ?oc=5" target="_blank" rel="noopener">国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo</a><p class="desc">百曜科技发布RSI生命科学研发智能体Halo，在国际评测中取得领先成绩。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">第一财经</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE51T3hLLTJTLVJCd2pia2x2dnZTc1RLVk83VDJlTi1NbGlwWTJSNHdKb1hXblBORUhvdUR1aHQ4dnpPU0Y3Q00wNUYzU0JDUWhTNEY4?oc=5" target="_blank" rel="noopener">15亿美元和解、850吨碎书与倒下的“安娜”，大模型训练侵权争议将持续到2027年</a><p class="desc">大模型训练侵权争议持续，Anthropic与版权方达成15亿美元和解。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">新浪财经</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMif0FVX3lxTE0wOUE1MU9sWTRoSEtHMTd3MG5jVVdRZzM5Q3ZncnJVM3dGS2NabkZmVDZGRlA5MDBORk1pWDE5WllwUGdLWnlMT0M0dHpld0VIQllJZnRjellTck9kSmpOOTFLMHJYaThJdUJCdGdGUWRCREJ1eUo3UXUwX3pvbGc?oc=5" target="_blank" rel="noopener">本地部署AI大模型爆火，但你的硬盘可能撑不过一年</a><p class="desc">本地部署AI大模型导致SSD写入量激增，或缩短硬盘寿命。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">21财经</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHFBV2FpZ0trVzFyZUZSb2NOdkxJZ1lTai1iaVpRaVRMandQU0xJWEVocTRrSXJxcHpkSFJValFGSTBPYlVGWU44YWt6ZnBsaEpRZTc3bjFoRGM5WjVMYU9EV015bVhkUUtRNVJXNmlMMjF5WE13TEhtR18wTExycnFoR0JFaldha3Qzdg?oc=5" target="_blank" rel="noopener">以存强算：“人工智能基础设施提供商”顺为的全球布局与产业落地</a></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">36氪</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE44MDNjSGphTFJRVUJadFo2T1JDNGd2MUhNOGd6RU1KRFNJajhkTmlrdUVkSUx5LUptZzlNZFhJaHNMZDlMME04VTdabWs5T01POV9z?oc=5" target="_blank" rel="noopener">去印尼乡下收Claude账号，弯腰捡AI的钱？_精彩视频为您呈现</a></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">极客公园</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="http://www.geekpark.net/news/376183" target="_blank" rel="noopener">传 Grok蒸馏Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍</a><p class="desc">马斯克抨击媒体，Grok蒸馏Claude，MiniMax推网络安全方案，《变形金刚8》2027年开拍。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">第一财经</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE42ZXluMkZka19oV09EcGFMQ0xzM0pYVXJkQ3YxcDhGSTBUbGJqal9EX3FBNEVZY01jc1VTUTRmU0EwUm5USzhFUTB6X080UGpxd3JN?oc=5" target="_blank" rel="noopener">中信证券：中长期持续跟踪智能体、多模态等AI应用端的渗透与商业化重估</a><p class="desc">中信证券建议中长期关注智能体、多模态AI应用渗透与商业化重估。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#2563eb"></span><span class="src">每日经济新闻</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdmR4VHpmRzRWUWtHS1Rwdlg2ajNva2xYZWFuQWhUQ2FZek9LQ1poaXBva00yTXIzVlZ3WE9odG5LaVJDakVFRFVMYnNfOFA0bV9TbXFOWWR6b2NTWmNYa1J5YURvUQ?oc=5" target="_blank" rel="noopener">上海：推动人工智能、先进制造等在养老服务领域的协同应用，探索养老服务智能体建设</a><p class="desc">上海推动人工智能等技术在养老服务领域应用，探索智能养老服务体建设。</p></div></div>
+    </section><section class="section" id="sec-robotics" data-cat="robotics">
+      <div class="sec-head"><span class="bar" style="background:#7c3aed"></span><span class="ic">🤖</span>机器人<span class="n">8 条</span></div>
+      <div class="grid"><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">钛媒体</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://www.tmtpost.com/8258722.html" target="_blank" rel="noopener">400台机器人，“洗”出了2027具身智能分水岭</a><p class="desc">Figure实验室通过400台机器人洗碗实验，探索规模化具身智能学习与迭代。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">新京报</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyanZKVGl2bGtQMWtocHhfa0EyUDNkNVQ4U2Vxc1BBdUN1aVdsY1ZkZkxVbDZCV0ZsNFkxRmlJUzh4andZbUNqZkYyM3FsNEJhRWxGekpYb3BZWnMwdHUwNmxwQm4?oc=5" target="_blank" rel="noopener">看2027｜光象科技张涛：具身智能将加速在多元化场景落地</a><p class="desc">光象科技张涛预测具身智能将加速在多元化场景落地。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">中国经营网</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE5McV9fcDVTOUZpSy1PcTNLUk52N1pmRms0UDdrZXQ3cWt5ejBReklsRk1YZVE1VzRqMElyUzFQUUZsWW00S3hidUdBNWZqS1YxMmhVdGhRQzNPZlE4cmlRNG5R?oc=5" target="_blank" rel="noopener">云深处科技IPO 人形机器人尚处商业化起步阶段</a></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">与非网</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xLVprV3ZGcUZwcFJhZGoxUHB0RGZhSW9KTEpNcGJEcHNrdkQzNGtBemtfVi12c09UWjBOdmVDQ09mNjlJTnF5ckc4cGVnSzFjdGYwd1A5SQ?oc=5" target="_blank" rel="noopener">智能机器人时代，从一张&quot;身份证&quot;开始</a><p class="desc">智能机器人时代，安全验证通过身份证即可快速完成。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">与非网</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJaEN4WEdQelZ0ZnlvcHY2T2RoUF94c1BITjN3UHE3VDdiTE5CcXA1cHNsOHNndk9panUyVWlfd25rMXJjOHBld29YbmVMRzNPc0Y1M3ByNA?oc=5" target="_blank" rel="noopener">字节首款世界模型来了！打破李飞飞纪录，还能辅助训练机器人</a><p class="desc">字节推出首款世界模型，刷新李飞飞纪录，助力机器人训练。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">21财经</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQbEdjcWlVSF9KVkdEQmxXdUZsUFNnRXRBVUlwbTZQQXd0aEpudmliR3V1RmxTNlNvdWNDVHNpZl9tZXFSTmc2bVNPN3dZaC1IaDVJdWpXU1ZqM1daNXFsSVJiZG00VFFuTEZqaGpJWWVuRXlET1h1eU5KUmdkWjlxZ3ZHYm1fc0tJY3pHVQ?oc=5" target="_blank" rel="noopener">京东CEO许冉：推进物理AI业务，布局80余个机器人产业基地</a></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">腾讯新闻</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2VVl5OFdzQ0pmN19XRDJQZGhpMlV3djBXQWxZU2UzdE1GNEYyOUdDcXpKMDBPS1ZXYk9keTNWZlY2NHlwZnRfX1lDbmN4RmZWcnR5b2dR?oc=5" target="_blank" rel="noopener">科创200ETF鹏华(588240)标的指数涨超2.7%，AI数据、网络安全、半导体、机器人等多板块走强</a><p class="desc">科创200ETF鹏华涨超2.7%，AI数据等板块走强。</p></div><div class="item"><div class="head"><span class="cdot" style="background:#7c3aed"></span><span class="src">科技日报</span><span class="sep">·</span><span class="time">2026-12-31</span></div><a class="title" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE02YUkxT1VLWG5OWFBKaU92U19ha1BtS19iLWx6NDZHX3J3bWZMeVFPRXRsVDJtd29sYWFNczBJbVl5NEI2VWZVaXdSWEdqSFpfclRCXzA5Q1FRMXJQcVBrb1JJYjJnSkFfbGJuMjlveTE?oc=5" target="_blank" rel="noopener">物理AI提速，国产仿真竞速机器人“训练场”</a><p class="desc">国产仿真竞速机器人“训练场”助力物理AI提速。</p></div></div>
+    </section>
+</div>
+<footer>数据来源：80+ 中英文科技与产业媒体（中文优先）· 自动生成于 2027/1/1 05:50:32（北京时间）</footer>
+<script>
+  (function(){
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+    var map = {}; tabs.forEach(function(t){ map[t.getAttribute('data-cat')] = t; });
+    var secs = Array.prototype.slice.call(document.querySelectorAll('.section'));
+    if(!secs.length || !('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var cat = en.target.getAttribute('data-cat');
+          tabs.forEach(function(x){ x.classList.remove('active'); });
+          if(map[cat]) map[cat].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-72px 0px -55% 0px', threshold: 0 });
+    secs.forEach(function(s){ obs.observe(s); });
+  })();
+</script>
+</body>
+</html>
