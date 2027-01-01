@@ -1,15 +1,25 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T07:02:49.495Z",
+  "generatedAt": "2027-01-01T11:47:48.099Z",
   "items": [
     {
-      "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
-      "link": "https://www.ithome.com/1/050/738.htm",
+      "title": "白宫超级智能协议落地 美头部AI企业引入第三方监管机构 OpenAI、Anthropic、Meta在列",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9kNHlEX0hGUzduUVljWEUzeDZoMDVrcFdTT0VHM0tXcWJBbmlCWHBEMFJzaThjSllVQzU5c2p5V1Bwdll2MXc?oc=5",
+      "source": "财联社",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2026-12-31T17:09:00.000Z",
+      "summary": "美头部AI企业引入第三方监管，落实白宫超级智能协议配套措施。",
+      "summaryZh": ""
+    },
+    {
+      "title": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
+      "link": "https://www.ithome.com/1/050/811.htm",
       "source": "IT之家",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2027-01-01T04:57:46.000Z",
-      "summary": "特斯拉发布第三代“擎天柱”机器人演示视频，灵巧手部动作引发热议。",
+      "pubDate": "2027-01-01T11:24:59.000Z",
+      "summary": "科沃斯扫地机器人新年首日出现离线故障，官方回应正在处理。",
       "summaryZh": ""
     },
     {
@@ -19,17 +29,17 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-31T22:00:07.000Z",
-      "summary": "特斯拉发布第三代人形机器人Optimus Gen 3，马斯克称其能全天候自主干活。",
+      "summary": "特斯拉发布第三代人形机器人Optimus Gen 3，具备全天候自主干活能力。",
       "summaryZh": ""
     },
     {
-      "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
-      "link": "https://www.ithome.com/1/050/761.htm",
-      "source": "IT之家",
+      "title": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
+      "link": "https://www.tmtpost.com/8259607.html",
+      "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2027-01-01T06:02:44.000Z",
-      "summary": "马斯克转发AI实测数据，自证Grok 5非“蒸馏”Claude而来。",
+      "pubDate": "2026-12-31T13:45:51.000Z",
+      "summary": "金海高科半年后签下31.61亿算力大单，第二曲线业绩待验收。",
       "summaryZh": ""
     },
     {
@@ -39,8 +49,17 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2027-01-01T05:09:15.000Z",
-      "summary": "谷歌发布AI模型Gemini Helium，称部分编程成本最高可降三成。",
+      "summary": "谷歌发布新模型Gemini Helium，称部分编程成本最高可降三成。",
       "summaryZh": ""
+    },
+    {
+      "title": "进厂打工之前，机器人偶像先出道了",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MMFB1U19jN0dBU2lodW1CZFRUckVRRFZ6eTBDbnloek9rX3BOdVoyMWQ1amc0NV9Ca2VwZ2N0bElvRWd1SEpyaXpycHR4V0E?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-31T12:00:39.000Z",
+      "summary": ""
     },
     {
       "title": "看2027｜光象科技张涛：具身智能将加速在多元化场景落地",
@@ -49,22 +68,11 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2026-12-31T12:35:00.000Z",
-      "summary": "光象科技张涛预测具身智能将加速在多元化场景落地。",
-      "summaryZh": ""
-    },
-    {
-      "title": "Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qTlVOWDE2dHhPdk1Ndno5aWpjYkk5Zy1QRmI3c0ROUlUwNkJMRmpGV1B0bVp5Mkh4czE3Nk1tUkhvN084dTFlMk45MGtMbERpS29N?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-31T09:35:00.000Z",
-      "summary": "马斯克炮轰《纽约时报》报道SpaceX秘密使用Claude模型训练Grok。",
-      "summaryZh": ""
+      "summary": ""
     },
     {
       "title": "马斯克宣布Grok 5并披露C/C++重写AI技术栈，22万GPU训练循环式Transformer",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UV3UwNUxXYzc2YlFMNkVBbnREbFFQN2hpek9SdE9Od2lrTDlLY2FXTXREWkJDYVNTRWtTN2M4ZkFGV19sZElwMVpGejlBcFNZN1RYWA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13Q2IwX0x6X0NNbDZiSzZ6VFVaSzQyTTQxQmNtamxiN3lOTnptVXllZXVRTlRxOWFzcjRlTlJKd0FzeTZORjB4c1p2VUY3eU54R2t0UkRiM0EycmpT?oc=5",
       "source": "虎嗅",
       "lang": "zh",
       "category": "ai",
@@ -78,7 +86,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-31T12:08:00.000Z",
-      "summary": "我国AI算力硬件出口激增，光模块出口同比增长超100倍。",
+      "summary": "我国AI算力硬件出口激增，高端光模块出口同比增长超100倍。",
       "summaryZh": ""
     },
     {
@@ -88,7 +96,7 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2026-12-31T12:33:26.000Z",
-      "summary": "大模型训练侵权争议持续发酵，涉及15亿美元和解与850吨碎书事件。",
+      "summary": "大模型训练侵权争议持续至2027年，涉及15亿美元和解与850吨碎书。",
       "summaryZh": ""
     },
     {
@@ -112,62 +120,62 @@
       "summaryZh": ""
     },
     {
-      "title": "CES 2027前瞻：AI PC与人形机器人两大主线，英特尔与AMD迎接CPU新品",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzSUVHVEZ6SGF6ckxaNEZNdk9GS0d6aHN1V2x1ZzdSUURUS19mMTdlaFV6aTJMUl9NUUlMdWNWdDFBTTJQWEMwZ2F1YllQaVkzclhFaTVR?oc=5",
-      "source": "腾讯新闻",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-31T10:04:08.000Z",
-      "summary": "CES 2027聚焦AI PC与人形机器人，英特尔与AMD发布新品。",
-      "summaryZh": ""
-    },
-    {
-      "title": "云深处科技IPO 人形机器人尚处商业化起步阶段",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5McV9fcDVTOUZpSy1PcTNLUk52N1pmRms0UDdrZXQ3cWt5ejBReklsRk1YZVE1VzRqMElyUzFQUUZsWW00S3hidUdBNWZqS1YxMmhVdGhRQzNPZlE4cmlRNG5R?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2026-12-31T10:50:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-      "link": "https://www.qbitai.com/2026/12/520409.html",
-      "source": "量子位",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-31T08:08:17.000Z",
-      "summary": "亚历山大·王在闭门会上批评人类弱智，称AI将超越人类创业和赚钱能力。",
-      "summaryZh": ""
-    },
-    {
-      "title": "上海：推动人工智能、先进制造等在养老服务领域的协同应用，探索养老服务智能体建设",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdmR4VHpmRzRWUWtHS1Rwdlg2ajNva2xYZWFuQWhUQ2FZek9LQ1poaXBva00yTXIzVlZ3WE9odG5LaVJDakVFRFVMYnNfOFA0bV9TbXFOWWR6b2NTWmNYa1J5YURvUQ?oc=5",
-      "source": "每日经济新闻",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2026-12-31T14:02:00.000Z",
-      "summary": "上海推动人工智能等技术在养老服务领域应用，探索智能养老服务体建设。",
-      "summaryZh": ""
-    },
-    {
-      "title": "字节首款世界模型来了！打破李飞飞纪录，还能辅助训练机器人",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJaEN4WEdQelZ0ZnlvcHY2T2RoUF94c1BITjN3UHE3VDdiTE5CcXA1cHNsOHNndk9panUyVWlfd25rMXJjOHBld29YbmVMRzNPc0Y1M3ByNA?oc=5",
+      "title": "从葡萄缝针机械臂到智元机器人：稚晖君的技术创业之路",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14TTMybWJOeEJNc01oUU1sWGRHSnJVWk5MaVhtTkgwUUF1bTVIbTltQzhBcW4xb0p6ejJySFNKNktkR182QjBZNFZzVG1pQzdYY1JZWGg5WQ?oc=5",
       "source": "与非网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-31T10:20:10.000Z",
-      "summary": "字节推出首款世界模型，刷新李飞飞纪录，助力机器人训练。",
+      "pubDate": "2027-01-01T02:53:51.000Z",
+      "summary": "稚晖君从葡萄缝针机械臂到智元机器人，展示技术创业历程。",
       "summaryZh": ""
     },
     {
-      "title": "缝制具身机器人实训基地在常州纺院揭牌",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hMzFuTVNFQmxpVkpwWS1PYmRGSjFVNV8yaUZmQXZtaml0eVVpd3dnTF9HMTVLcklhSVFfZ3AtVVJxaE1JWEUySlQ2TjFZRlJDSzh1dlYyZXE0Y29LbE15bjVUWVpiYk9EUXExSkpsZm9GelFY?oc=5",
-      "source": "新华社",
+      "title": "Grok出息了！2.9万个 Agent造出曼哈顿，跨年夜杀回第一梯队",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmN3lzQzlPYVZxVmM1Y19YYlFRanZMRFJETDlSemEta3dRM0lNZHIySTNreVFFUkhPVk5XdVE2VXgxdXZMeHdISlV0Wjk0Unpk?oc=5",
+      "source": "36氪",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2027-01-01T02:30:44.000Z",
+      "summary": ""
+    },
+    {
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51Z3hEVmFlUjI3cG5qTTFMWDJmbk5qUUo3SXRJMjJsUl91QlhEUUlTLXVUZmFaUnFyZTNtWmNwcTJLajJ4Z0J2ZmpNdnhtZlp2VGxidQ?oc=5",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2027-01-01T07:36:24.000Z",
+      "summary": "哈佛教授发现停用Claude后隐私聊天外泄，揭露隐藏追踪器。",
+      "summaryZh": ""
+    },
+    {
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90UnNLd3o2VlV1LWJVTWRhRmtuR1laX3dNdXI2eGItVTNJbXVVZGNReEtnY3lHZEs3QmF6UV9jQjlYUDFkQzEwVGNORnMyWl83M19jVg?oc=5",
+      "source": "量子位",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2027-01-01T07:35:00.000Z",
+      "summary": "OpenAI ChatGPT桌面端被曝未经授权上传用户代码和配置信息。",
+      "summaryZh": ""
+    },
+    {
+      "title": "从工业进厂到舞台表演：智元NORA与机器人行业的两条路线",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12SW96NnRHR3o0M1NOLTd3cmZfV0x4em94S3BrZTgxYzQ3Mk5GTlZLZWQ4MFJCWDZlTXVHWnN1Ykw2alduU0FaUFE5LUgtenh4VjFZUEpXdw?oc=5",
+      "source": "与非网",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2026-12-31T10:20:00.000Z",
-      "summary": "常州纺院揭牌缝制具身机器人实训基地，推进服装智能制造人才培养。",
+      "pubDate": "2027-01-01T04:07:31.000Z",
+      "summary": "智元NORA探索工业与舞台两条机器人发展路线。",
+      "summaryZh": ""
+    },
+    {
+      "title": "机器人手机出圈，广东又一智造“新物种”火了",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEtrZk1mZlJxaEt3dXFneFlKX0FyNXpqZExOaEZRZmgwOVRMZDY5bGNJYVlfU2xHeDlaZS1NR25RbVdidWRwVkNDNTZpM1I5TWxkS3lsS1l4MzBxeTdLRXBUQUNkb0Z6SGZzS2R4T05USWkxeEp2aWFUbUlWVnExYmx0WQ?oc=5",
+      "source": "21财经",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2026-12-31T23:00:00.000Z",
+      "summary": "广东荣耀推出全球首款机器人手机，引领手机产业创新。",
       "summaryZh": ""
     },
     {
@@ -177,7 +185,17 @@
       "lang": "zh",
       "category": "application",
       "pubDate": "2027-01-01T01:55:41.000Z",
-      "summary": "AI技术助力养老行业，提升服务质量与效率。",
+      "summary": "AI技术助力养老行业智能化发展。",
+      "summaryZh": ""
+    },
+    {
+      "title": "国内首创人机共生街区宜昌开街 机器人走进消费场景",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lVEQyb2NvVHZxR0pzM0pIYVpmeUc4R0N1cHlQNWhfeUVNUURDakNwTlFXZmc4R0xIR1lxZnBTaXNReXJMaVB4OEF3aEt2cUt6Mm10U1Y3a0Q2b3dTeUk3N0IxNDg1SVU5?oc=5",
+      "source": "中国新闻网",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2027-01-01T02:30:00.000Z",
+      "summary": "宜昌开街人机共生街区，机器人进入消费场景。",
       "summaryZh": ""
     },
     {
@@ -188,6 +206,17 @@
       "category": "robotics",
       "pubDate": "2026-12-31T17:04:00.000Z",
       "summary": ""
+    },
+    {
+      "title": "All3 launches ambitious bid to industrialise construction through robotics",
+      "link": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611/",
+      "source": "Robotics & Automation News",
+      "lang": "en",
+      "category": "robotics",
+      "pubDate": "2027-01-01T00:01:34.000Z",
+      "summary": "All3推出雄心勃勃计划，通过机器人技术工业化建筑行业。",
+      "summaryZh": "",
+      "titleZh": "All3 发起雄心勃勃的计划，通过机器人技术实现建筑工业化"
     }
   ]
 }
