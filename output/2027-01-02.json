@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T02:02:35.233Z",
+  "generatedAt": "2027-01-02T02:56:33.595Z",
   "items": [
     {
       "title": "产品观察：AI按摩机器人解压新赛道 商业化落地已实现盈利",
@@ -9,7 +9,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2027-01-01T08:59:00.000Z",
-      "summary": "AI按摩机器人商业化落地，实现盈利。",
+      "summary": "AI按摩机器人商业化落地实现盈利，成为解压新赛道。",
       "summaryZh": ""
     },
     {
@@ -19,7 +19,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2027-01-02T01:52:13.000Z",
-      "summary": "特斯拉工程师透露Optimus机器人发展方向，指向全身运控与多机协同。",
+      "summary": "特斯拉Optimus机器人展示足球技能，工程师透露2027年行业趋势：全身运控与多机协同。",
       "summaryZh": ""
     },
     {
@@ -29,7 +29,7 @@
       "lang": "zh",
       "category": "robotics",
       "pubDate": "2027-01-01T15:34:59.000Z",
-      "summary": "奕境总经理曾清林强调L3自动驾驶升级需遵循法规、标准和准入审查。",
+      "summary": "奕境总经理曾清林强调现售车型升级L3自动驾驶需遵循法规、标准和准入审查。",
       "summaryZh": ""
     },
     {
@@ -39,17 +39,8 @@
       "lang": "zh",
       "category": "ai",
       "pubDate": "2027-01-02T01:08:13.000Z",
-      "summary": "Relay发布AI智能体遥控器Relay Q，主打按键式语音交互，可按住说话松开直接发邮件。",
+      "summary": "Relay发布AI智能体遥控器Relay Q，主打按键式语音交互。",
       "summaryZh": ""
-    },
-    {
-      "title": "马斯克：机器人AI真正难题在于海量视觉信息的实时处理",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1a0ZUalpxQzFtaUhrQmUzdVhjMmpWNGpJN3kycUg2NnFYRnhFWUhmSno4SjQxTVlBWi1HRXQ3ZE5TaThPbTNGRXhydGRaOWVYaUNyaVBYbGRKTzFNVVE?oc=5",
-      "source": "36氪",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2027-01-02T01:24:14.000Z",
-      "summary": ""
     },
     {
       "title": "博匠机器人聘任港科大双首席科学顾问，构筑智能建造产学研创新高地",
@@ -62,13 +53,24 @@
       "summaryZh": ""
     },
     {
+      "title": "独家｜章鱼动力中试产线开工，正规划高自由度绳驱灵巧手超级工厂",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91WU5CdXlEa0xFWjZFemtBMnQ3V2pERl9rRVoyVUcwMWJGTDdGbFUwZUJ5TDc2dXFZTTdYVEpleXdOc2pjd0V6RWloWlZubkliTTNrc1pub3U?oc=5",
+      "source": "界面新闻",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2027-01-01T04:12:18.000Z",
+      "summary": "章鱼动力中试产线开工，规划高自由度绳驱灵巧手超级工厂。",
+      "summaryZh": ""
+    },
+    {
       "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiZ1ZnaFVoX1pMZGVsVGJQTzYwbFFnNjRiZFNyMVFHVlpWR3lWWVNNQ0lJVXllTVdEelNXSjVjSW9MazhRaHJ6ejZqOGRSckdJWVdybQ?oc=5",
       "source": "量子位",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2027-01-01T14:33:22.000Z",
-      "summary": ""
+      "summary": "爱思科技发布Agnes 3.1系列大模型，强化3D建模、编程能力。",
+      "summaryZh": ""
     },
     {
       "title": "英伟达AI芯片霸主地位遭遇挑战！谷歌、AMD加紧抢夺市场 大客户开始寻找替代方案",
@@ -81,6 +83,15 @@
       "summaryZh": ""
     },
     {
+      "title": "国模算力收紧，先卡了老年大学的脖子",
+      "link": "https://www.huxiu.com/article/4919195.html?f=rss",
+      "source": "虎嗅",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2027-01-02T02:44:21.000Z",
+      "summary": "本文来自微信公众号： 经济观察报 ， 步入老年之后，世界的变化持续加速。"
+    },
+    {
       "title": "算力美元：美元霸权的新形态，私人信用的新风险",
       "link": "https://www.huxiu.com/article/4919170.html?f=rss",
       "source": "虎嗅",
@@ -90,42 +101,23 @@
       "summary": "本文来自微信公众号： 爱中 谭 ， ｜ivan泇鸣 按2027年1月2日计，距美国商务部产业安全局给既有远程访问数据中心留下的90天逐案授权窗口关闭，还有46天。"
     },
     {
-      "title": "B站UP主OpenHex推出AI智斗综艺《AI智斗》，豆包等大模型同台博弈",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ILTdZTkxqNkFVbHBZNXhJRWVtSHlmVFVhMkE4QnJtZzJkSGxRdUdaUHlTMDF0MXViUXRfQWFfUlQ2dmowcVNFRkI5Yl9PSnJOb3lxVw?oc=5",
-      "source": "虎嗅",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2027-01-01T09:34:00.000Z",
-      "summary": ""
-    },
-    {
       "title": "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌",
       "link": "https://www.tmtpost.com/8260199.html",
       "source": "钛媒体",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2027-01-02T01:05:56.000Z",
-      "summary": "马斯克以27%成本推出Grok 5，在AI领域取得重要进展。",
+      "summary": "马斯克以27%成本推出Grok 5，在AI领域取得显著进步。",
       "summaryZh": ""
     },
     {
-      "title": "纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkUkp5RmZ4QU9SNnRjMEozNDdiVXFXank4ZFpPWUo0Z3pOd1JtSXhHSlllMUV6dWpwZ0VtMHJxWWtrTGh5RXc?oc=5",
-      "source": "财联社",
+      "title": "AI芯片公司Cerebras盘初跌超5%",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yb0VoVnJBMzk3emc1WWV0SWN4TUpfRW02SEhkUXEwSnRDV2NmaGdzbVM3NDVoaTJLVFplTkloYnBjTEt2UEw1MDM2TlF2RDlxbE5lMTlNNXdjOEh2TTFSaWI1VGwwUQ?oc=5",
+      "source": "每日经济新闻",
       "lang": "zh",
       "category": "ai",
-      "pubDate": "2027-01-01T02:31:00.000Z",
-      "summary": "纽约州AI安全新规生效，要求AI巨头72小时内报告重大事故。",
-      "summaryZh": ""
-    },
-    {
-      "title": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单)",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43N3JSREdLYm1HckoxMF92Y2s4WWZONTRtZ1VaSHJpOWh0aTN6b3MtSFpxam9SODVXUnZrWGpMVHBmd3VsQnVJT0R1NzNNMGh6Vy1qUzJEM3FfdDFITzVEcA?oc=5",
-      "source": "东方财富网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2027-01-01T04:20:26.000Z",
-      "summary": "人形机器人NEO首批交付，量产提速，多股获资金抢筹。",
+      "pubDate": "2027-01-01T19:00:50.000Z",
+      "summary": "Cerebras盘初跌超5%，上市以来累计跌幅达40%。",
       "summaryZh": ""
     },
     {
@@ -135,7 +127,7 @@
       "lang": "en",
       "category": "robotics",
       "pubDate": "2027-01-01T17:00:00.000Z",
-      "summary": "机器人制造商纷纷利用SPAC上市融资。",
+      "summary": "2026年，多家机器人公司通过SPACs上市，融资途径多样化。",
       "summaryZh": "",
       "titleZh": "SPAC 回来了，机器人制造商正在排队使用它们"
     },
@@ -160,13 +152,33 @@
       "summaryZh": ""
     },
     {
+      "title": "中国在数字健康领域发展迅速：中医诊疗迈进大模型时代",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTE9hb0l5dkpBZ2RtMHZRWEVwTmMxYXRDSGFhY21zYTB3YW9YcTkxeDMyZDJhUWxKQlRDZHJPLTJ5bUZpN1p4TUlDMkplUWpaM3JGamlEeDRGR3EyTjVLSmhmVHJ5MnVsVHp0NDJEVnJRS3U3d0NJSWhMVU1nVUQ1LXZn?oc=5",
+      "source": "新华网科技",
+      "lang": "zh",
+      "category": "ai",
+      "pubDate": "2027-01-01T03:39:43.000Z",
+      "summary": "中国中医诊疗应用大模型技术，迈向数字健康领域新阶段。",
+      "summaryZh": ""
+    },
+    {
+      "title": "航海主题具身智能产教融合文博创新联合体发布",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObDB2N1p6czV0YVppOUREdUtJOENnSHBwYmtzbWtqTExJeU1DbXJLcDd3bXFwNzVJOV9wazNBT29tRDB0MEZIcmU5RUtKOXVlcVczM2RlbXVoVmk3dU5oeFByR1JMd3hmZGV1Y3VhWTB4WlFjQnZ3alRqU0g3clNYajdn?oc=5",
+      "source": "新华网科技",
+      "lang": "zh",
+      "category": "robotics",
+      "pubDate": "2027-01-02T00:43:24.000Z",
+      "summary": "中国航海博物馆等三方成立具身智能产教融合文博创新联合体。",
+      "summaryZh": ""
+    },
+    {
       "title": "2026人工智能未来设计赛成果发布会在东莞举行",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU2p5R1B0V2lSRTUtM0c2RE9oVVlldUxnclpROEZRN1BIM2ZVQ3hlR21ncmQ2ZE1sYkNjTkVHUkpTZTJkb2hHcUNTem1HdXozU1lEckN2N3gxdFdvV3BaSXkzZWpma1dyQ29kcEQ5d1NjZ1hWMTZzc3RtU3d1djNPdEZzbGJSZzJwZUluag?oc=5",
       "source": "21财经",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2027-01-01T08:49:24.000Z",
-      "summary": "2026人工智能未来设计赛在东莞发布获奖作品，推动设计成果转化。",
+      "summary": "2026人工智能未来设计赛在东莞发布获奖成果，推动设计创新与产业转化。",
       "summaryZh": ""
     },
     {
@@ -180,42 +192,24 @@
       "summaryZh": ""
     },
     {
-      "title": "马斯克转发雷达图自证Grok5未蒸馏Claude网友质疑对比难排除可能",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91SlJSb3dOZ1VwbHU0dkVJOXA5NWdNMkFsSkRKaS02RktWaHlpc0N4UjJoSV9uaUhvaWhIbkpXS3pLRjNVRGJPblhrdGRBeUd1Y1ZUam5lQnk?oc=5",
-      "source": "经济观察网",
-      "lang": "zh",
-      "category": "ai",
-      "pubDate": "2027-01-01T12:48:00.000Z",
-      "summary": "马斯克转发分析图支持Grok5未蒸馏Claude，网友仍存质疑。",
-      "summaryZh": ""
-    },
-    {
       "title": "纽约州AI安全法生效：算力供应商为何不在义务名单",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aY3cyYmo1eFloNXFXS3VtTU52X3c3S1gyUEJCWnpGb01RQ1NZOHI2bHJzTmR6V1I4SkZXTXV5MmNVQmNvLXFLT1BOc2Y4VEROckczd0QzMGFqbzlPZ3djWg?oc=5",
       "source": "同花顺财经",
       "lang": "zh",
       "category": "ai",
       "pubDate": "2027-01-01T23:24:16.000Z",
-      "summary": "纽约州AI安全法生效，算力供应商未列入义务名单，引发合规压力与责任归属争议。",
+      "summary": "纽约州AI安全法生效，算力供应商未列入义务名单，引发合规争议。",
       "summaryZh": ""
     },
     {
-      "title": "灵境智源孙博：机器人企业正从研发公司走向量产公司",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lcmxJMjJPaFRGTS00UHc2U3VOTUhsa3puakdPMUxSUFY5UjhVNUxzYVZhT0txYWxxcGFCd3FpNEpNNFB6dEZTdk5Mcjg2a3RSZEpGTWhRRFBudWd1RmlEb0Z4MlI?oc=5",
-      "source": "中国经营网",
+      "title": "回顾与展望 | 2026年，具身智能告别估值狂热",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XcERVQzNVaWZNSGl0ajVYTFpCZnkxTDRxNXhUZElGbThUUUh0RVF6QVdBQzZ6b1RHSEk3a2J0TFRxQUNDaVZVZVBPZTNMTWVQ?oc=5",
+      "source": "凤凰财经",
       "lang": "zh",
       "category": "robotics",
-      "pubDate": "2027-01-01T19:52:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "灵巧智能朱豪华：具身智能进厂 难在灵巧操作的“最后一厘米”",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53d3NGaG9EVGZjeEw3dUVxTU5QaDB6bUdZWXpUUVlzWk8xLVByWWE1aUx1bnpycGU2b1V6b0Y1OHRKdTQ4ZmdodGxBM01nLTRvazRESnNtaUxVSGE3eDgzcExaa18?oc=5",
-      "source": "中国经营网",
-      "lang": "zh",
-      "category": "robotics",
-      "pubDate": "2027-01-01T19:49:00.000Z",
-      "summary": ""
+      "pubDate": "2027-01-01T08:01:45.000Z",
+      "summary": "2026年具身智能行业融资降温，估值回归理性。",
+      "summaryZh": ""
     }
   ]
 }
